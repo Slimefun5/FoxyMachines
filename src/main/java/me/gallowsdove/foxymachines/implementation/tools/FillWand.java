@@ -7,6 +7,7 @@ import io.github.thebusybiscuit.slimefun5.libraries.dough.protection.Interaction
 import me.gallowsdove.foxymachines.FoxyMachines;
 import me.gallowsdove.foxymachines.Items;
 import me.gallowsdove.foxymachines.abstracts.AbstractWand;
+import me.gallowsdove.foxymachines.utils.MaterialCompat;
 import org.bukkit.block.Block;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
@@ -35,7 +36,7 @@ public class FillWand extends AbstractWand {
 
     @Override
     protected boolean blockPredicate(Player player, Block block) {
-        return block.getType().isAir() && Slimefun.getProtectionManager().hasPermission(player, block, Interaction.PLACE_BLOCK);
+        return MaterialCompat.isAir(block.getType()) && Slimefun.getProtectionManager().hasPermission(player, block, Interaction.PLACE_BLOCK);
     }
 
     @Override
