@@ -38,6 +38,17 @@ public class GhostBlock extends SlimefunItem {
     public static final Set<Material> EXCLUDED = Collections.unmodifiableSet(new HashSet<>(Arrays.asList(MaterialCompat.safe(XMaterial.BARRIER), MaterialCompat.safe(XMaterial.SPAWNER), MaterialCompat.safe(XMaterial.COMMAND_BLOCK),
             MaterialCompat.safe(XMaterial.STRUCTURE_BLOCK), MaterialCompat.safe(XMaterial.REPEATING_COMMAND_BLOCK), MaterialCompat.safe(XMaterial.CHAIN_COMMAND_BLOCK), MaterialCompat.safe(XMaterial.JIGSAW))));
 
+    /**
+     * @implNote Before 1.13 a lit block is its own material with no item form, so its ghost block could not be
+     *           crafted and would share its name with the idle block's.
+     */
+    private static final Set<String> LEGACY_LIT_STATES = Collections.unmodifiableSet(new HashSet<>(Arrays.asList(
+            "BURNING_FURNACE", "GLOWING_REDSTONE_ORE", "REDSTONE_LAMP_ON")));
+
+    public static boolean isLegacyLitState(@Nonnull Material material) {
+        return LEGACY_LIT_STATES.contains(material.name());
+    }
+
     public static final Set<UUID> BLOCK_CACHE = new HashSet<>();
 
     @Nonnull
