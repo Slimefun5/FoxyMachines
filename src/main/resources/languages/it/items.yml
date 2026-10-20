@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eAcri Arcum'
+  name: 'Acri Arcum'
   stats:
   - '&7Danno III'
   - '&7Perforazione dell''Armatura II'
   type:
   - '&7&oArma'
 AQUATIC_HELMET:
-  name: '&bElmo Acquatico'
+  name: 'Elmo Acquatico'
   stats:
   - '&7Respirazione Subacquea'
   - '&7Visione Notturna'
   type:
   - '&7&oArmatura'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bLingotto di Netherite Acquatico'
+  name: 'Lingotto di Netherite Acquatico'
   type:
   - '&7&oRisorsa'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Rimuove le spine dai cespugli di bacche dolci.'
-  name: '&ePotatore di Cespugli di Bacche Dolci'
+  name: 'Potatore di Cespugli di Bacche Dolci'
   type:
   - '&7&oStrumento'
 BLOOD:
-  name: '&cSangue'
+  name: 'Sangue'
   type:
   - '&7&oRisorsa'
 BLOOD_INFUSED_SKULL:
-  name: '&cTeschio Intriso di Sangue'
+  name: 'Teschio Intriso di Sangue'
   type:
   - '&7&oRisorsa'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Supporta 2.5x la velocità.'
-  name: '&fRotaia di Attivazione Potenziata'
+  name: 'Rotaia di Attivazione Potenziata'
   type:
   - '&7&oMacchina'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Supporta 2.5x la velocità.'
-  name: '&fRotaia a Sensore Potenziata'
+  name: 'Rotaia a Sensore Potenziata'
   type:
   - '&7&oMacchina'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Supporta 2.5x la velocità.'
-  name: '&fRotaia Alimentata Potenziata'
+  name: 'Rotaia Alimentata Potenziata'
   type:
   - '&7&oMacchina'
 BOOSTED_RAIL:
   description:
   - '&7Supporta 2.5x la velocità.'
-  name: '&fRotaia Potenziata'
+  name: 'Rotaia Potenziata'
   type:
   - '&7&oMacchina'
 BUCKET_OF_BLOOD:
-  name: '&cSecchio di Sangue'
+  name: 'Secchio di Sangue'
   type:
   - '&7&oRisorsa'
 CELESTIAL_SHARD:
   description:
   - '&7Materiale di fabbricazione'
   - '&7Azzererà una Missione se gettata in un Altare...'
-  name: '&eScheggia Celeste'
+  name: 'Scheggia Celeste'
   type:
   - '&7&oRisorsa'
 CELESTIAL_SWORD:
-  name: '&eSpada Celeste'
+  name: 'Spada Celeste'
   stats:
   - '&7Castigo Divino II'
   - '&7Penetrazione dell''Armatura V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Mantiene il chunk caricato.'
-  name: '&bCaricatore di Chunk'
+  name: 'Caricatore di Chunk'
   type:
   - '&7&oMacchina'
 COMPRESSED_SPONGE:
-  name: '&fSpugna Compressa'
+  name: 'Spugna Compressa'
   type:
   - '&7&oRisorsa'
 CURSED_RABBIT_PAW:
-  name: '&cZampa di Coniglio Maledetta'
+  name: 'Zampa di Coniglio Maledetta'
   type:
   - '&7&oRisorsa'
 CURSED_SHARD:
   description:
   - '&7Materiale di fabbricazione'
   - '&7Azzererà una Missione se gettata in un Altare...'
-  name: '&cScheggia Maledetta'
+  name: 'Scheggia Maledetta'
   type:
   - '&7&oRisorsa'
 CURSED_SWORD:
   description:
   - '&7Confonde i nemici. Aumenta il danno.'
   - '&7Può colpire negativamente chi la impugna.'
-  name: '&cSpada Maledetta'
+  name: 'Spada Maledetta'
   stats:
   - '&7Furto di Vita I'
   - '&7Penetrazione dell''Armatura I'
   type:
   - '&7&oArma'
 DAMIENIUM:
-  name: '&aDamienium'
+  name: 'Damienium'
   type:
   - '&7&oRisorsa'
 DEMONIC_INGOT:
-  name: '&cLingotto Demoniaco'
+  name: 'Lingotto Demoniaco'
   type:
   - '&7&oRisorsa'
 DEMONIC_PLATE:
-  name: '&cPiastra Demoniaca'
+  name: 'Piastra Demoniaca'
   type:
   - '&7&oRisorsa'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Scatena l''inferno.'
-  name: '&4Bastone Elettrico del Fuoco'
+  name: 'Bastone Elettrico del Fuoco'
   stats:
   - '&8⇨ &e⚡ &7100 J di Buffer'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Fuoco, fuoco, fuoco!'
-  name: '&4Bastone Elettrico del Fuoco &7- &eII'
+  name: 'Bastone Elettrico del Fuoco II'
   stats:
   - '&8⇨ &e⚡ &7200 J di Buffer'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Raffina la Polvere d''Oro in lingotti d''oro.'
-  name: '&bRaffineria Elettrica d''Oro'
+  name: 'Raffineria Elettrica d''Oro'
   stats:
   - '&8⇨ &e⚡ &736 J/s'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Cavalca il vento.'
-  name: '&bBastone Elettrico del Vento'
+  name: 'Bastone Elettrico del Vento'
   stats:
   - '&8⇨ &e⚡ &7100 J di Buffer'
   type:
   - '&7&oStrumento'
 ELUCIDATOR:
-  name: '&bElucidator'
+  name: 'Elucidator'
   stats:
   - '&7Danno III'
   - '&7Furto di Vita II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oArma'
 EQUANIMOUS_GEM:
-  name: '&aGemma Equanime'
+  name: 'Gemma Equanime'
   type:
   - '&7&oRisorsa'
 FIERY_LEGGINGS:
-  name: '&cGambali Infuocati'
+  name: 'Gambali Infuocati'
   stats:
   - '&7Aura di Fuoco II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Materiale di fabbricazione'
-  name: '&fTelaio dei Gambali Infuocati'
+  name: 'Telaio dei Gambali Infuocati'
   type:
   - '&7&oRisorsa'
 FILL_WAND:
-  name: '&eBacchetta di Riempimento'
+  name: 'Bacchetta di Riempimento'
   stats:
   - '&8⇨ &e⚡ &71000 J di Buffer'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Quando è alimentata, crea una barriera protettiva'
   - '&7con un raggio di 32 blocchi.'
   - '&7Torna allo stato originale se privato di potenza o rotto'
-  name: '&4Cupola di Campo di Forza'
+  name: 'Cupola di Campo di Forza'
   stats:
   - '&8⇨ &e⚡ &76000 J/s'
   type:
   - '&7&oMacchina'
 FORCEFIELD_ENGINE:
-  name: '&fMotore del Campo di Forza'
+  name: 'Motore del Campo di Forza'
   type:
   - '&7&oRisorsa'
 FORCEFIELD_STABILIZER:
-  name: '&fStabilizzatore del Campo di Forza'
+  name: 'Stabilizzatore del Campo di Forza'
   type:
   - '&7&oRisorsa'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7Un blocco intangibile.'
-  name: '&fBlocco Fantasma: &6%material%'
+  name: 'Blocco Fantasma (%material%)'
   type:
   - '&7&oAggeggio'
 GHOST_BLOCK_REMOVER:
-  name: '&eRimuovi Blocchi Fantasma'
+  name: 'Rimuovi Blocchi Fantasma'
   type:
   - '&7&oStrumento'
   usage:
   - '&7Clic destro per rimuovere un Blocco Fantasma.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cUovo Generatore del Cavaliere Senza Testa'
+  name: 'Uovo Generatore del Cavaliere Senza Testa'
   type:
   - '&7&oVarie'
 HEALING_BOW:
   description:
   - '&8Finalmente un''arma di supporto.'
-  name: '&4Arco Curativo'
+  name: 'Arco Curativo'
   stats:
   - '&cGuarigione II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Materiale di fabbricazione'
-  name: '&fTelaio dell''Elmo Acquatico'
+  name: 'Telaio dell''Elmo Acquatico'
   type:
   - '&7&oRisorsa'
 HUMAN_SKULL:
-  name: '&cTeschio Umano'
+  name: 'Teschio Umano'
   type:
   - '&7&oRisorsa'
 IMPROVEMENT_CORE:
   description:
   - '&7Combinalo con uno strumento nella Forgia di Miglioramento per migliorarlo.'
-  name: '&aNucleo di Miglioramento'
+  name: 'Nucleo di Miglioramento'
   type:
   - '&7&oRisorsa'
 IMPROVEMENT_FORGE:
   description:
   - '&7Usata per migliorare strumenti, armi e armature Slimefun.'
-  name: '&bForgia di Miglioramento'
+  name: 'Forgia di Miglioramento'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMacchina'
 LIGHT_BOOTS:
-  name: '&eStivali Leggeri'
+  name: 'Stivali Leggeri'
   stats:
   - '&7Salto I'
   - '&7Velocità I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Materiale di fabbricazione'
-  name: '&fTelaio degli Stivali Leggeri'
+  name: 'Telaio degli Stivali Leggeri'
   type:
   - '&7&oRisorsa'
 MAGIC_LUMP_4:
-  name: '&6Grumo Magico &7- &eIV'
+  name: 'Grumo Magico IV'
   stats:
   - '&c&oLivello: IV'
   type:
   - '&7&oRisorsa'
 MAGIC_LUMP_5:
-  name: '&6Grumo Magico &7- &eV'
+  name: 'Grumo Magico V'
   stats:
   - '&c&oLivello: V'
   type:
   - '&7&oRisorsa'
 MAGMA_ESSENCE:
-  name: '&cEssenza di Magma'
+  name: 'Essenza di Magma'
   type:
   - '&7&oRisorsa'
 NUCLEAR_SALT:
-  name: '&aSale Nucleare'
+  name: 'Sale Nucleare'
   stats:
   - '&a☢&7 Livello di radiazioni: &cMOLTO ALTO'
   type:
   - '&7&oRisorsa'
 PARROT_FEATHER:
-  name: '&aPiuma di Pappagallo'
+  name: 'Piuma di Pappagallo'
   type:
   - '&7&oRisorsa'
 PIXIE_DUST:
-  name: '&ePolvere di Folletto'
+  name: 'Polvere di Folletto'
   stats:
   - '&7Forza IV'
   type:
   - '&7&oCibo'
 PIXIE_QUEEN_HEART:
-  name: '&4Cuore della Regina dei Folletti'
+  name: 'Cuore della Regina dei Folletti'
   type:
   - '&7&oRisorsa'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aUovo Generatore della Regina dei Folletti'
+  name: 'Uovo Generatore della Regina dei Folletti'
   type:
   - '&7&oVarie'
 POLAR_FOX_HIDE:
-  name: '&fPelle di Volpe Polare'
+  name: 'Pelle di Volpe Polare'
   type:
   - '&7&oRisorsa'
 POSEIDONS_BLESSING:
-  name: '&bBenedizione di Poseidone'
+  name: 'Benedizione di Poseidone'
   type:
   - '&7&oRisorsa'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Può pescare oggetti speciali.'
-  name: '&bCanna da Pesca di Poseidone'
+  name: 'Canna da Pesca di Poseidone'
   stats:
   - '&7Benedizione di Poseidone'
   type:
   - '&7&oStrumento'
 POSITION_SELECTOR:
-  name: '&eSelettore di Posizione'
+  name: 'Selettore di Posizione'
   stats:
   - '&8⇨ &e⚡ &7200 J di Buffer'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Usato per miscelare le pozioni.'
-  name: '&bMiscelatore di Pozioni'
+  name: 'Miscelatore di Pozioni'
   stats:
   - '&8⇨ &e⚡ &728 J/s'
   type:
   - '&7&oMacchina'
 PURE_BONE_DUST:
-  name: '&bPolvere d''Osso Pura'
+  name: 'Polvere d''Osso Pura'
   type:
   - '&7&oRisorsa'
 PURIFIED_BONE:
-  name: '&bOsso Purificato'
+  name: 'Osso Purificato'
   type:
   - '&7&oRisorsa'
 REINFORCED_STRING:
-  name: '&bFilo Rinforzato'
+  name: 'Filo Rinforzato'
   type:
   - '&7&oRisorsa'
 REMOTE_CONTROLLER:
   description:
   - '&7Ti permette di controllare la tua Cupola di Campo di Forza a distanza.'
-  name: '&cTelecomando'
+  name: 'Telecomando'
   stats:
   - '&8⇨ &e⚡ &71000 J di Buffer'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Associalo con Shift + Clic Destro.'
 RESISTANT_CHESTPLATE:
-  name: '&aCorazza Resistente'
+  name: 'Corazza Resistente'
   stats:
   - '&7Resistenza I'
   - '&7Rigenerazione I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Materiale di fabbricazione'
-  name: '&fTelaio della Corazza Resistente'
+  name: 'Telaio della Corazza Resistente'
   type:
   - '&7&oRisorsa'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Usato come parte dell''Altare Sacrificale.'
-  name: '&fMattoni di Pietranera Sacrificali'
+  name: 'Mattoni di Pietranera Sacrificali'
   type:
   - '&7&oMacchina'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Usato come parte dell''Altare Sacrificale.'
-  name: '&fScala di Mattoni di Pietranera Sacrificale'
+  name: 'Scala di Mattoni di Pietranera Sacrificale'
   type:
   - '&7&oMacchina'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Usato come parte dell''Altare Sacrificale.'
-  name: '&fMuretto di Mattoni di Pietranera Sacrificale'
+  name: 'Muretto di Mattoni di Pietranera Sacrificale'
   type:
   - '&7&oMacchina'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Usato come parte dell''Altare Sacrificale.'
-  name: '&fTappeto Sacrificale'
+  name: 'Tappeto Sacrificale'
   type:
   - '&7&oMacchina'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Usato come parte dell''Altare Sacrificale.'
-  name: '&fTorcia delle Anime Sacrificale'
+  name: 'Torcia delle Anime Sacrificale'
   type:
   - '&7&oMacchina'
 SPONGE_WAND:
-  name: '&eBacchetta Spugna'
+  name: 'Bacchetta Spugna'
   stats:
   - '&8⇨ &e⚡ &72000 J di Buffer'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7Un materiale stabile.'
-  name: '&bBlocco Ardente Stabilizzato'
+  name: 'Blocco Ardente Stabilizzato'
   type:
   - '&7&oRisorsa'
 SWEETENED_SWEET_INGOT:
-  name: '&eLingotto Dolce Zuccherato'
+  name: 'Lingotto Dolce Zuccherato'
   type:
   - '&7&oRisorsa'
 SWEET_INGOT:
-  name: '&eLingotto Dolce'
+  name: 'Lingotto Dolce'
   type:
   - '&7&oRisorsa'
 TROPICAL_FISH_SCALE:
-  name: '&bScaglia di Pesce Tropicale'
+  name: 'Scaglia di Pesce Tropicale'
   type:
   - '&7&oRisorsa'
 UNBREAKABLE_RUNE:
-  name: '&7Runa Antica &8&l[&2&lIndistruttibile&8&l]'
+  name: 'Runa Antica (Indistruttibile)'
   type:
   - '&7&oVarie'
   usage:
   - '&eGetta questa runa su un oggetto a terra per'
   - '&erenderlo &2indistruttibile'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cOsso Empio di Scheletro del Wither'
+  name: 'Osso Empio di Scheletro del Wither'
   type:
   - '&7&oRisorsa'
 VILE_PUMPKIN:
-  name: '&cZucca Immonda'
+  name: 'Zucca Immonda'
   type:
   - '&7&oRisorsa'
 VILE_SEEDS:
-  name: '&cSemi Immondi'
+  name: 'Semi Immondi'
   stats:
   - '&7Aumento Salute V'
   type:
   - '&7&oCibo'
 WIRELESS_TRANSMITTER:
-  name: '&fTrasmettitore Senza Fili'
+  name: 'Trasmettitore Senza Fili'
   type:
   - '&7&oRisorsa'

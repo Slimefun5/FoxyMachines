@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eАкрі Аркум'
+  name: 'Акрі Аркум'
   stats:
   - '&7Шкода III'
   - '&7Пробиття броні II'
   type:
   - '&7&oЗброя'
 AQUATIC_HELMET:
-  name: '&bВодний шолом'
+  name: 'Водний шолом'
   stats:
   - '&7Дихання під водою'
   - '&7Нічний зір'
   type:
   - '&7&oБроня'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bВодний незеритовий злиток'
+  name: 'Водний незеритовий злиток'
   type:
   - '&7&oРесурс'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Видаляє колючки з кущів солодких ягід.'
-  name: '&eОбрізувач кущів солодких ягід'
+  name: 'Обрізувач кущів солодких ягід'
   type:
   - '&7&oІнструмент'
 BLOOD:
-  name: '&cКров'
+  name: 'Кров'
   type:
   - '&7&oРесурс'
 BLOOD_INFUSED_SKULL:
-  name: '&cЧереп, просочений кров''ю'
+  name: 'Череп, просочений кров''ю'
   type:
   - '&7&oРесурс'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Підтримує швидкість у 2.5 раза вищу.'
-  name: '&fПосилена рейка-активатор'
+  name: 'Посилена рейка-активатор'
   type:
   - '&7&oМашина'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Підтримує швидкість у 2.5 раза вищу.'
-  name: '&fПосилена рейка-детектор'
+  name: 'Посилена рейка-детектор'
   type:
   - '&7&oМашина'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Підтримує швидкість у 2.5 раза вищу.'
-  name: '&fПосилена силова рейка'
+  name: 'Посилена силова рейка'
   type:
   - '&7&oМашина'
 BOOSTED_RAIL:
   description:
   - '&7Підтримує швидкість у 2.5 раза вищу.'
-  name: '&fПосилена рейка'
+  name: 'Посилена рейка'
   type:
   - '&7&oМашина'
 BUCKET_OF_BLOOD:
-  name: '&cВідро крові'
+  name: 'Відро крові'
   type:
   - '&7&oРесурс'
 CELESTIAL_SHARD:
   description:
   - '&7Матеріал для крафту'
   - '&7Скине завдання, якщо кинути у Вівтар...'
-  name: '&eНебесний уламок'
+  name: 'Небесний уламок'
   type:
   - '&7&oРесурс'
 CELESTIAL_SWORD:
-  name: '&eНебесний меч'
+  name: 'Небесний меч'
   stats:
   - '&7Божественна кара II'
   - '&7Пробиття броні V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Тримає чанк завантаженим.'
-  name: '&bЗавантажувач чанків'
+  name: 'Завантажувач чанків'
   type:
   - '&7&oМашина'
 COMPRESSED_SPONGE:
-  name: '&fСтиснена губка'
+  name: 'Стиснена губка'
   type:
   - '&7&oРесурс'
 CURSED_RABBIT_PAW:
-  name: '&cПроклята кроляча лапка'
+  name: 'Проклята кроляча лапка'
   type:
   - '&7&oРесурс'
 CURSED_SHARD:
   description:
   - '&7Матеріал для крафту'
   - '&7Скине завдання, якщо кинути у Вівтар...'
-  name: '&cПроклятий уламок'
+  name: 'Проклятий уламок'
   type:
   - '&7&oРесурс'
 CURSED_SWORD:
   description:
   - '&7Спантеличує ворогів. Збільшує шкоду.'
   - '&7Може негативно впливати на власника.'
-  name: '&cПроклятий меч'
+  name: 'Проклятий меч'
   stats:
   - '&7Крадіжка життя I'
   - '&7Пробиття броні I'
   type:
   - '&7&oЗброя'
 DAMIENIUM:
-  name: '&aДам''єній'
+  name: 'Дам''єній'
   type:
   - '&7&oРесурс'
 DEMONIC_INGOT:
-  name: '&cДемонічний злиток'
+  name: 'Демонічний злиток'
   type:
   - '&7&oРесурс'
 DEMONIC_PLATE:
-  name: '&cДемонічна пластина'
+  name: 'Демонічна пластина'
   type:
   - '&7&oРесурс'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Створіть пекло.'
-  name: '&4Електричний посох вогню'
+  name: 'Електричний посох вогню'
   stats:
   - '&8⇨ &e⚡ &7Буфер: 100 Дж'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Вогонь, вогонь, вогонь!'
-  name: '&4Електричний посох вогню &7- &eII'
+  name: 'Електричний посох вогню II'
   stats:
   - '&8⇨ &e⚡ &7Буфер: 200 Дж'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Очищує золотий пил до золотих злитків.'
-  name: '&bЕлектричний очисник золота'
+  name: 'Електричний очисник золота'
   stats:
   - '&8⇨ &e⚡ &736 Дж/с'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Осідлайте вітер.'
-  name: '&bЕлектричний посох вітру'
+  name: 'Електричний посох вітру'
   stats:
   - '&8⇨ &e⚡ &7Буфер: 100 Дж'
   type:
   - '&7&oІнструмент'
 ELUCIDATOR:
-  name: '&bЕлюсидатор'
+  name: 'Елюсидатор'
   stats:
   - '&7Шкода III'
   - '&7Крадіжка життя II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oЗброя'
 EQUANIMOUS_GEM:
-  name: '&aНезворушний самоцвіт'
+  name: 'Незворушний самоцвіт'
   type:
   - '&7&oРесурс'
 FIERY_LEGGINGS:
-  name: '&cВогняні поножі'
+  name: 'Вогняні поножі'
   stats:
   - '&7Вогняна аура II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Матеріал для крафту'
-  name: '&fКаркас вогняних поножів'
+  name: 'Каркас вогняних поножів'
   type:
   - '&7&oРесурс'
 FILL_WAND:
-  name: '&eЖезл заповнення'
+  name: 'Жезл заповнення'
   stats:
   - '&8⇨ &e⚡ &7Буфер: 1000 Дж'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Коли живиться, створює захисний бар''єр'
   - '&7радіусом 32 блоки.'
   - '&7Повернеться у початковий стан, коли живлення зникне або блок буде зламано'
-  name: '&4Купол силового поля'
+  name: 'Купол силового поля'
   stats:
   - '&8⇨ &e⚡ &76000 Дж/с'
   type:
   - '&7&oМашина'
 FORCEFIELD_ENGINE:
-  name: '&fДвигун силового поля'
+  name: 'Двигун силового поля'
   type:
   - '&7&oРесурс'
 FORCEFIELD_STABILIZER:
-  name: '&fСтабілізатор силового поля'
+  name: 'Стабілізатор силового поля'
   type:
   - '&7&oРесурс'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7Нематеріальний блок.'
-  name: '&fПримарний блок: &6%material%'
+  name: 'Примарний блок (%material%)'
   type:
   - '&7&oГаджет'
 GHOST_BLOCK_REMOVER:
-  name: '&eВидалювач примарних блоків'
+  name: 'Видалювач примарних блоків'
   type:
   - '&7&oІнструмент'
   usage:
   - '&7Правий клік, щоб видалити примарний блок.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cЯйце появи Вершника без голови'
+  name: 'Яйце появи Вершника без голови'
   type:
   - '&7&oРізне'
 HEALING_BOW:
   description:
   - '&8Нарешті зброя підтримки.'
-  name: '&4Цілющий лук'
+  name: 'Цілющий лук'
   stats:
   - '&cЗцілення II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Матеріал для крафту'
-  name: '&fКаркас водного шолома'
+  name: 'Каркас водного шолома'
   type:
   - '&7&oРесурс'
 HUMAN_SKULL:
-  name: '&cЛюдський череп'
+  name: 'Людський череп'
   type:
   - '&7&oРесурс'
 IMPROVEMENT_CORE:
   description:
   - '&7Поєднайте його з інструментом у Кузні вдосконалення, щоб покращити його.'
-  name: '&aЯдро вдосконалення'
+  name: 'Ядро вдосконалення'
   type:
   - '&7&oРесурс'
 IMPROVEMENT_FORGE:
   description:
   - '&7Використовується для вдосконалення інструментів, зброї та броні Slimefun.'
-  name: '&bКузня вдосконалення'
+  name: 'Кузня вдосконалення'
   stats:
   - '&8⇨ &e⚡ &7128 Дж/с'
   type:
   - '&7&oМашина'
 LIGHT_BOOTS:
-  name: '&eЛегкі черевики'
+  name: 'Легкі черевики'
   stats:
   - '&7Стрибок I'
   - '&7Швидкість I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Матеріал для крафту'
-  name: '&fКаркас легких черевиків'
+  name: 'Каркас легких черевиків'
   type:
   - '&7&oРесурс'
 MAGIC_LUMP_4:
-  name: '&6Магічна грудка &7- &eIV'
+  name: 'Магічна грудка IV'
   stats:
   - '&c&oРівень: IV'
   type:
   - '&7&oРесурс'
 MAGIC_LUMP_5:
-  name: '&6Магічна грудка &7- &eV'
+  name: 'Магічна грудка V'
   stats:
   - '&c&oРівень: V'
   type:
   - '&7&oРесурс'
 MAGMA_ESSENCE:
-  name: '&cЕсенція магми'
+  name: 'Есенція магми'
   type:
   - '&7&oРесурс'
 NUCLEAR_SALT:
-  name: '&aЯдерна сіль'
+  name: 'Ядерна сіль'
   stats:
   - '&a☢&7 Рівень радіації: &cДУЖЕ ВИСОКИЙ'
   type:
   - '&7&oРесурс'
 PARROT_FEATHER:
-  name: '&aПір''їна папуги'
+  name: 'Пір''їна папуги'
   type:
   - '&7&oРесурс'
 PIXIE_DUST:
-  name: '&eПил фей'
+  name: 'Пил фей'
   stats:
   - '&7Сила IV'
   type:
   - '&7&oЇжа'
 PIXIE_QUEEN_HEART:
-  name: '&4Серце Королеви фей'
+  name: 'Серце Королеви фей'
   type:
   - '&7&oРесурс'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aЯйце появи Королеви фей'
+  name: 'Яйце появи Королеви фей'
   type:
   - '&7&oРізне'
 POLAR_FOX_HIDE:
-  name: '&fШкура полярної лисиці'
+  name: 'Шкура полярної лисиці'
   type:
   - '&7&oРесурс'
 POSEIDONS_BLESSING:
-  name: '&bБлагословення Посейдона'
+  name: 'Благословення Посейдона'
   type:
   - '&7&oРесурс'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Може ловити особливі предмети.'
-  name: '&bВудка Посейдона'
+  name: 'Вудка Посейдона'
   stats:
   - '&7Благословення Посейдона'
   type:
   - '&7&oІнструмент'
 POSITION_SELECTOR:
-  name: '&eВибірник позиції'
+  name: 'Вибірник позиції'
   stats:
   - '&8⇨ &e⚡ &7Буфер: 200 Дж'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Використовується для змішування зілль.'
-  name: '&bЗмішувач зілль'
+  name: 'Змішувач зілль'
   stats:
   - '&8⇨ &e⚡ &728 Дж/с'
   type:
   - '&7&oМашина'
 PURE_BONE_DUST:
-  name: '&bЧистий кістяний пил'
+  name: 'Чистий кістяний пил'
   type:
   - '&7&oРесурс'
 PURIFIED_BONE:
-  name: '&bОчищена кістка'
+  name: 'Очищена кістка'
   type:
   - '&7&oРесурс'
 REINFORCED_STRING:
-  name: '&bАрмована нитка'
+  name: 'Армована нитка'
   type:
   - '&7&oРесурс'
 REMOTE_CONTROLLER:
   description:
   - '&7Дозволяє керувати вашим Куполом силового поля на відстані.'
-  name: '&cПульт дистанційного керування'
+  name: 'Пульт дистанційного керування'
   stats:
   - '&8⇨ &e⚡ &7Буфер: 1000 Дж'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Прив''яжіть його за допомогою Shift + Правий клік.'
 RESISTANT_CHESTPLATE:
-  name: '&aСтійкий нагрудник'
+  name: 'Стійкий нагрудник'
   stats:
   - '&7Стійкість I'
   - '&7Регенерація I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Матеріал для крафту'
-  name: '&fКаркас стійкого нагрудника'
+  name: 'Каркас стійкого нагрудника'
   type:
   - '&7&oРесурс'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Використовується як частина Жертовного вівтаря.'
-  name: '&fЖертовна цегла з чорного каменю'
+  name: 'Жертовна цегла з чорного каменю'
   type:
   - '&7&oМашина'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Використовується як частина Жертовного вівтаря.'
-  name: '&fЖертовні сходи з цегли чорного каменю'
+  name: 'Жертовні сходи з цегли чорного каменю'
   type:
   - '&7&oМашина'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Використовується як частина Жертовного вівтаря.'
-  name: '&fЖертовна стіна з цегли чорного каменю'
+  name: 'Жертовна стіна з цегли чорного каменю'
   type:
   - '&7&oМашина'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Використовується як частина Жертовного вівтаря.'
-  name: '&fЖертовний килимок'
+  name: 'Жертовний килимок'
   type:
   - '&7&oМашина'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Використовується як частина Жертовного вівтаря.'
-  name: '&fЖертовний смолоскип душ'
+  name: 'Жертовний смолоскип душ'
   type:
   - '&7&oМашина'
 SPONGE_WAND:
-  name: '&eЖезл губки'
+  name: 'Жезл губки'
   stats:
   - '&8⇨ &e⚡ &7Буфер: 2000 Дж'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7Стабільний матеріал.'
-  name: '&bСтабілізований розпечений блок'
+  name: 'Стабілізований розпечений блок'
   type:
   - '&7&oРесурс'
 SWEETENED_SWEET_INGOT:
-  name: '&eПідсолоджений солодкий злиток'
+  name: 'Підсолоджений солодкий злиток'
   type:
   - '&7&oРесурс'
 SWEET_INGOT:
-  name: '&eСолодкий злиток'
+  name: 'Солодкий злиток'
   type:
   - '&7&oРесурс'
 TROPICAL_FISH_SCALE:
-  name: '&bЛуска тропічної риби'
+  name: 'Луска тропічної риби'
   type:
   - '&7&oРесурс'
 UNBREAKABLE_RUNE:
-  name: '&7Стародавня руна &8&l[&2&lНезламна&8&l]'
+  name: 'Стародавня руна (Незламна)'
   type:
   - '&7&oРізне'
   usage:
   - '&eВикиньте цю руну на викинутий предмет, щоб'
   - '&eзробити його &2незламним'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cНечестива кістка скелета-візера'
+  name: 'Нечестива кістка скелета-візера'
   type:
   - '&7&oРесурс'
 VILE_PUMPKIN:
-  name: '&cОгидний гарбуз'
+  name: 'Огидний гарбуз'
   type:
   - '&7&oРесурс'
 VILE_SEEDS:
-  name: '&cОгидне насіння'
+  name: 'Огидне насіння'
   stats:
   - '&7Приріст здоров''я V'
   type:
   - '&7&oЇжа'
 WIRELESS_TRANSMITTER:
-  name: '&fБездротовий передавач'
+  name: 'Бездротовий передавач'
   type:
   - '&7&oРесурс'

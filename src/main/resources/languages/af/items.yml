@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eAcri Arcum'
+  name: 'Acri Arcum'
   stats:
   - '&7Skade III'
   - '&7Wapenrustingdeurboring II'
   type:
   - '&7&oWapen'
 AQUATIC_HELMET:
-  name: '&bAkwatiese Helm'
+  name: 'Akwatiese Helm'
   stats:
   - '&7Waterasemhaling'
   - '&7Nagsig'
   type:
   - '&7&oWapenrusting'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bAkwatiese Netherietstaaf'
+  name: 'Akwatiese Netherietstaaf'
   type:
   - '&7&oHulpbron'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Verwyder dorings van soetbessiestruike.'
-  name: '&eSoetbessiestruik-Snoeier'
+  name: 'Soetbessiestruik-Snoeier'
   type:
   - '&7&oGereedskap'
 BLOOD:
-  name: '&cBloed'
+  name: 'Bloed'
   type:
   - '&7&oHulpbron'
 BLOOD_INFUSED_SKULL:
-  name: '&cBloedgedrenkte Skedel'
+  name: 'Bloedgedrenkte Skedel'
   type:
   - '&7&oHulpbron'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Ondersteun 2.5x die spoed.'
-  name: '&fVersnelde Aktiveerderspoor'
+  name: 'Versnelde Aktiveerderspoor'
   type:
   - '&7&oMasjien'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Ondersteun 2.5x die spoed.'
-  name: '&fVersnelde Verklikkerspoor'
+  name: 'Versnelde Verklikkerspoor'
   type:
   - '&7&oMasjien'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Ondersteun 2.5x die spoed.'
-  name: '&fVersnelde Aangedrewe Spoor'
+  name: 'Versnelde Aangedrewe Spoor'
   type:
   - '&7&oMasjien'
 BOOSTED_RAIL:
   description:
   - '&7Ondersteun 2.5x die spoed.'
-  name: '&fVersnelde Spoor'
+  name: 'Versnelde Spoor'
   type:
   - '&7&oMasjien'
 BUCKET_OF_BLOOD:
-  name: '&cEmmer Bloed'
+  name: 'Emmer Bloed'
   type:
   - '&7&oHulpbron'
 CELESTIAL_SHARD:
   description:
   - '&7Vervaardigingsmateriaal'
   - '&7Sal ''n Soektog herstel wanneer dit in ''n Altaar gegooi word...'
-  name: '&eHemelse Skerf'
+  name: 'Hemelse Skerf'
   type:
   - '&7&oHulpbron'
 CELESTIAL_SWORD:
-  name: '&eHemelse Swaard'
+  name: 'Hemelse Swaard'
   stats:
   - '&7Goddelike Slag II'
   - '&7Wapenrustingdeurdringing V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Hou die brok gelaai.'
-  name: '&bBroklaaier'
+  name: 'Broklaaier'
   type:
   - '&7&oMasjien'
 COMPRESSED_SPONGE:
-  name: '&fSaamgeperste Spons'
+  name: 'Saamgeperste Spons'
   type:
   - '&7&oHulpbron'
 CURSED_RABBIT_PAW:
-  name: '&cVervloekte Konynpoot'
+  name: 'Vervloekte Konynpoot'
   type:
   - '&7&oHulpbron'
 CURSED_SHARD:
   description:
   - '&7Vervaardigingsmateriaal'
   - '&7Sal ''n Soektog herstel wanneer dit in ''n Altaar gegooi word...'
-  name: '&cVervloekte Skerf'
+  name: 'Vervloekte Skerf'
   type:
   - '&7&oHulpbron'
 CURSED_SWORD:
   description:
   - '&7Verwar vyande. Verhoog skade.'
   - '&7Kan die draer negatief beïnvloed.'
-  name: '&cVervloekte Swaard'
+  name: 'Vervloekte Swaard'
   stats:
   - '&7Lewensteel I'
   - '&7Wapenrustingdeurdringing I'
   type:
   - '&7&oWapen'
 DAMIENIUM:
-  name: '&aDamienium'
+  name: 'Damienium'
   type:
   - '&7&oHulpbron'
 DEMONIC_INGOT:
-  name: '&cDemoniese Staaf'
+  name: 'Demoniese Staaf'
   type:
   - '&7&oHulpbron'
 DEMONIC_PLATE:
-  name: '&cDemoniese Plaat'
+  name: 'Demoniese Plaat'
   type:
   - '&7&oHulpbron'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Skep ''n vuurhel.'
-  name: '&4Elektriese Vuurstaf'
+  name: 'Elektriese Vuurstaf'
   stats:
   - '&8⇨ &e⚡ &7100 J Buffer'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Vuur, vuur, vuur!'
-  name: '&4Elektriese Vuurstaf &7- &eII'
+  name: 'Elektriese Vuurstaf II'
   stats:
   - '&8⇨ &e⚡ &7200 J Buffer'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Verfyn goudstof tot goudstawe.'
-  name: '&bElektriese Goudraffinadery'
+  name: 'Elektriese Goudraffinadery'
   stats:
   - '&8⇨ &e⚡ &736 J/s'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Ry op die wind.'
-  name: '&bElektriese Windstaf'
+  name: 'Elektriese Windstaf'
   stats:
   - '&8⇨ &e⚡ &7100 J Buffer'
   type:
   - '&7&oGereedskap'
 ELUCIDATOR:
-  name: '&bElucidator'
+  name: 'Elucidator'
   stats:
   - '&7Skade III'
   - '&7Lewensteel II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oWapen'
 EQUANIMOUS_GEM:
-  name: '&aGelykmoedige Edelsteen'
+  name: 'Gelykmoedige Edelsteen'
   type:
   - '&7&oHulpbron'
 FIERY_LEGGINGS:
-  name: '&cVurige Beenbeskermers'
+  name: 'Vurige Beenbeskermers'
   stats:
   - '&7Vuuraura II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Vervaardigingsmateriaal'
-  name: '&fVurige Beenbeskermersraam'
+  name: 'Vurige Beenbeskermersraam'
   type:
   - '&7&oHulpbron'
 FILL_WAND:
-  name: '&eVulstaf'
+  name: 'Vulstaf'
   stats:
   - '&8⇨ &e⚡ &71000 J Buffer'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Wanneer dit aangedryf word, skep dit ''n beskermende versperring'
   - '&7met ''n 32-blok radius.'
   - '&7Keer terug sodra die krag af is of dit gebreek word'
-  name: '&4Kragveldkoepel'
+  name: 'Kragveldkoepel'
   stats:
   - '&8⇨ &e⚡ &76000 J/s'
   type:
   - '&7&oMasjien'
 FORCEFIELD_ENGINE:
-  name: '&fKragveldenjin'
+  name: 'Kragveldenjin'
   type:
   - '&7&oHulpbron'
 FORCEFIELD_STABILIZER:
-  name: '&fKragveldstabiliseerder'
+  name: 'Kragveldstabiliseerder'
   type:
   - '&7&oHulpbron'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7''n Ontasbare blok.'
-  name: '&fSpookblok: &6%material%'
+  name: 'Spookblok (%material%)'
   type:
   - '&7&oToestel'
 GHOST_BLOCK_REMOVER:
-  name: '&eSpookblokverwyderaar'
+  name: 'Spookblokverwyderaar'
   type:
   - '&7&oGereedskap'
   usage:
   - '&7Regsklik om ''n Spookblok te verwyder.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cKoplose Ruiter-Voortbringeier'
+  name: 'Koplose Ruiter-Voortbringeier'
   type:
   - '&7&oAllerlei'
 HEALING_BOW:
   description:
   - '&8Uiteindelik ''n ondersteuningswapen.'
-  name: '&4Genesingsboog'
+  name: 'Genesingsboog'
   stats:
   - '&cGenesing II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Vervaardigingsmateriaal'
-  name: '&fAkwatiese Helmraam'
+  name: 'Akwatiese Helmraam'
   type:
   - '&7&oHulpbron'
 HUMAN_SKULL:
-  name: '&cMenslike Skedel'
+  name: 'Menslike Skedel'
   type:
   - '&7&oHulpbron'
 IMPROVEMENT_CORE:
   description:
   - '&7Kombineer dit met ''n werktuig in die Verbeteringsmidse om dit te verbeter.'
-  name: '&aVerbeteringskern'
+  name: 'Verbeteringskern'
   type:
   - '&7&oHulpbron'
 IMPROVEMENT_FORGE:
   description:
   - '&7Word gebruik om Slimefun-werktuie, wapens en wapenrusting te verbeter.'
-  name: '&bVerbeteringsmidse'
+  name: 'Verbeteringsmidse'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMasjien'
 LIGHT_BOOTS:
-  name: '&eLigte Stewels'
+  name: 'Ligte Stewels'
   stats:
   - '&7Sprong I'
   - '&7Spoed I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Vervaardigingsmateriaal'
-  name: '&fLigte Stewelsraam'
+  name: 'Ligte Stewelsraam'
   type:
   - '&7&oHulpbron'
 MAGIC_LUMP_4:
-  name: '&6Magiese Klont &7- &eIV'
+  name: 'Magiese Klont IV'
   stats:
   - '&c&oVlak: IV'
   type:
   - '&7&oHulpbron'
 MAGIC_LUMP_5:
-  name: '&6Magiese Klont &7- &eV'
+  name: 'Magiese Klont V'
   stats:
   - '&c&oVlak: V'
   type:
   - '&7&oHulpbron'
 MAGMA_ESSENCE:
-  name: '&cMagma-Essens'
+  name: 'Magma-Essens'
   type:
   - '&7&oHulpbron'
 NUCLEAR_SALT:
-  name: '&aKernsout'
+  name: 'Kernsout'
   stats:
   - '&a☢&7 Bestralingsvlak: &cBAIE HOOG'
   type:
   - '&7&oHulpbron'
 PARROT_FEATHER:
-  name: '&aPapegaaiveer'
+  name: 'Papegaaiveer'
   type:
   - '&7&oHulpbron'
 PIXIE_DUST:
-  name: '&eFeestof'
+  name: 'Feestof'
   stats:
   - '&7Krag IV'
   type:
   - '&7&oKos'
 PIXIE_QUEEN_HEART:
-  name: '&4Feekoningin-Hart'
+  name: 'Feekoningin-Hart'
   type:
   - '&7&oHulpbron'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aFeekoningin-Voortbringeier'
+  name: 'Feekoningin-Voortbringeier'
   type:
   - '&7&oAllerlei'
 POLAR_FOX_HIDE:
-  name: '&fPoolvosvel'
+  name: 'Poolvosvel'
   type:
   - '&7&oHulpbron'
 POSEIDONS_BLESSING:
-  name: '&bPoseidon se Seën'
+  name: 'Poseidon se Seën'
   type:
   - '&7&oHulpbron'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Kan spesiale items vang.'
-  name: '&bPoseidon se Visstok'
+  name: 'Poseidon se Visstok'
   stats:
   - '&7Poseidon se Seën'
   type:
   - '&7&oGereedskap'
 POSITION_SELECTOR:
-  name: '&ePosisiekieser'
+  name: 'Posisiekieser'
   stats:
   - '&8⇨ &e⚡ &7200 J Buffer'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Word gebruik om toordranke te meng.'
-  name: '&bToordrankmenger'
+  name: 'Toordrankmenger'
   stats:
   - '&8⇨ &e⚡ &728 J/s'
   type:
   - '&7&oMasjien'
 PURE_BONE_DUST:
-  name: '&bSuiwer Beenstof'
+  name: 'Suiwer Beenstof'
   type:
   - '&7&oHulpbron'
 PURIFIED_BONE:
-  name: '&bGesuiwerde Been'
+  name: 'Gesuiwerde Been'
   type:
   - '&7&oHulpbron'
 REINFORCED_STRING:
-  name: '&bVersterkte Garing'
+  name: 'Versterkte Garing'
   type:
   - '&7&oHulpbron'
 REMOTE_CONTROLLER:
   description:
   - '&7Laat jou toe om jou Kragveldkoepel van ''n afstand af te beheer.'
-  name: '&cAfstandbeheerder'
+  name: 'Afstandbeheerder'
   stats:
   - '&8⇨ &e⚡ &71000 J Buffer'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Bind dit met Shift + Regsklik.'
 RESISTANT_CHESTPLATE:
-  name: '&aWeerstandbiedende Borsplaat'
+  name: 'Weerstandbiedende Borsplaat'
   stats:
   - '&7Weerstand I'
   - '&7Herstel I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Vervaardigingsmateriaal'
-  name: '&fWeerstandbiedende Borsplaatraam'
+  name: 'Weerstandbiedende Borsplaatraam'
   type:
   - '&7&oHulpbron'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Word gebruik as deel van die Offeraltaar.'
-  name: '&fOffer-Swartklipbakstene'
+  name: 'Offer-Swartklipbakstene'
   type:
   - '&7&oMasjien'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Word gebruik as deel van die Offeraltaar.'
-  name: '&fOffer-Swartklipbaksteentrap'
+  name: 'Offer-Swartklipbaksteentrap'
   type:
   - '&7&oMasjien'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Word gebruik as deel van die Offeraltaar.'
-  name: '&fOffer-Swartklipbaksteenmuur'
+  name: 'Offer-Swartklipbaksteenmuur'
   type:
   - '&7&oMasjien'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Word gebruik as deel van die Offeraltaar.'
-  name: '&fOffermat'
+  name: 'Offermat'
   type:
   - '&7&oMasjien'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Word gebruik as deel van die Offeraltaar.'
-  name: '&fOffer-Sielfakkel'
+  name: 'Offer-Sielfakkel'
   type:
   - '&7&oMasjien'
 SPONGE_WAND:
-  name: '&eSponsstaf'
+  name: 'Sponsstaf'
   stats:
   - '&8⇨ &e⚡ &72000 J Buffer'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7''n Stabiele materiaal.'
-  name: '&bGestabiliseerde Blaartrekkende Blok'
+  name: 'Gestabiliseerde Blaartrekkende Blok'
   type:
   - '&7&oHulpbron'
 SWEETENED_SWEET_INGOT:
-  name: '&eVersoete Soet Staaf'
+  name: 'Versoete Soet Staaf'
   type:
   - '&7&oHulpbron'
 SWEET_INGOT:
-  name: '&eSoet Staaf'
+  name: 'Soet Staaf'
   type:
   - '&7&oHulpbron'
 TROPICAL_FISH_SCALE:
-  name: '&bTropiese Visskub'
+  name: 'Tropiese Visskub'
   type:
   - '&7&oHulpbron'
 UNBREAKABLE_RUNE:
-  name: '&7Antieke Rune &8&l[&2&lOnbreekbaar&8&l]'
+  name: 'Antieke Rune (Onbreekbaar)'
   type:
   - '&7&oAllerlei'
   usage:
   - '&eLaat val hierdie rune op ''n gevalle item om'
   - '&edit &2onbreekbaar te maak'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cOnheilige Wither-Geraamtebeen'
+  name: 'Onheilige Wither-Geraamtebeen'
   type:
   - '&7&oHulpbron'
 VILE_PUMPKIN:
-  name: '&cSnode Pampoen'
+  name: 'Snode Pampoen'
   type:
   - '&7&oHulpbron'
 VILE_SEEDS:
-  name: '&cSnode Sade'
+  name: 'Snode Sade'
   stats:
   - '&7Gesondheidshupstoot V'
   type:
   - '&7&oKos'
 WIRELESS_TRANSMITTER:
-  name: '&fDraadlose Sender'
+  name: 'Draadlose Sender'
   type:
   - '&7&oHulpbron'

@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eAcri Arcum'
+  name: 'Acri Arcum'
   stats:
   - '&7Žala III'
   - '&7Šarvų pradūrimas II'
   type:
   - '&7&oGinklas'
 AQUATIC_HELMET:
-  name: '&bVandeninis šalmas'
+  name: 'Vandeninis šalmas'
   stats:
   - '&7Kvėpavimas po vandeniu'
   - '&7Naktinis regėjimas'
   type:
   - '&7&oŠarvai'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bVandeninis netherito luitas'
+  name: 'Vandeninis netherito luitas'
   type:
   - '&7&oIšteklius'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Pašalina spyglius nuo saldžiųjų uogų krūmų.'
-  name: '&eSaldžiųjų uogų krūmų genėtuvas'
+  name: 'Saldžiųjų uogų krūmų genėtuvas'
   type:
   - '&7&oĮrankis'
 BLOOD:
-  name: '&cKraujas'
+  name: 'Kraujas'
   type:
   - '&7&oIšteklius'
 BLOOD_INFUSED_SKULL:
-  name: '&cKrauju permirkusi kaukolė'
+  name: 'Krauju permirkusi kaukolė'
   type:
   - '&7&oIšteklius'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Palaiko 2.5x didesnį greitį.'
-  name: '&fPagreitinti aktyvavimo bėgiai'
+  name: 'Pagreitinti aktyvavimo bėgiai'
   type:
   - '&7&oMašina'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Palaiko 2.5x didesnį greitį.'
-  name: '&fPagreitinti jutikliniai bėgiai'
+  name: 'Pagreitinti jutikliniai bėgiai'
   type:
   - '&7&oMašina'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Palaiko 2.5x didesnį greitį.'
-  name: '&fPagreitinti maitinami bėgiai'
+  name: 'Pagreitinti maitinami bėgiai'
   type:
   - '&7&oMašina'
 BOOSTED_RAIL:
   description:
   - '&7Palaiko 2.5x didesnį greitį.'
-  name: '&fPagreitinti bėgiai'
+  name: 'Pagreitinti bėgiai'
   type:
   - '&7&oMašina'
 BUCKET_OF_BLOOD:
-  name: '&cKraujo kibiras'
+  name: 'Kraujo kibiras'
   type:
   - '&7&oIšteklius'
 CELESTIAL_SHARD:
   description:
   - '&7Gaminimo medžiaga'
   - '&7Įmesta į altorių, iš naujo pradės užduotį...'
-  name: '&eDangiška skeveldra'
+  name: 'Dangiška skeveldra'
   type:
   - '&7&oIšteklius'
 CELESTIAL_SWORD:
-  name: '&eDangiškasis kardas'
+  name: 'Dangiškasis kardas'
   stats:
   - '&7Dieviškas smūgis II'
   - '&7Šarvų pramušimas V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Išlaiko sritį įkeltą.'
-  name: '&bSrities įkėliklis'
+  name: 'Srities įkėliklis'
   type:
   - '&7&oMašina'
 COMPRESSED_SPONGE:
-  name: '&fSuspausta kempinė'
+  name: 'Suspausta kempinė'
   type:
   - '&7&oIšteklius'
 CURSED_RABBIT_PAW:
-  name: '&cPrakeikta triušio letena'
+  name: 'Prakeikta triušio letena'
   type:
   - '&7&oIšteklius'
 CURSED_SHARD:
   description:
   - '&7Gaminimo medžiaga'
   - '&7Įmesta į altorių, iš naujo pradės užduotį...'
-  name: '&cPrakeikta skeveldra'
+  name: 'Prakeikta skeveldra'
   type:
   - '&7&oIšteklius'
 CURSED_SWORD:
   description:
   - '&7Sutrikdo priešus. Padidina žalą.'
   - '&7Gali neigiamai paveikti nešiotoją.'
-  name: '&cPrakeiktas kardas'
+  name: 'Prakeiktas kardas'
   stats:
   - '&7Gyvybės vagystė I'
   - '&7Šarvų pramušimas I'
   type:
   - '&7&oGinklas'
 DAMIENIUM:
-  name: '&aDamienium'
+  name: 'Damienium'
   type:
   - '&7&oIšteklius'
 DEMONIC_INGOT:
-  name: '&cDemoniškas luitas'
+  name: 'Demoniškas luitas'
   type:
   - '&7&oIšteklius'
 DEMONIC_PLATE:
-  name: '&cDemoniška plokštė'
+  name: 'Demoniška plokštė'
   type:
   - '&7&oIšteklius'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Sukelkite pragarą.'
-  name: '&4Elektrinė ugnies lazda'
+  name: 'Elektrinė ugnies lazda'
   stats:
   - '&8⇨ &e⚡ &7100 J buferis'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Ugnis, ugnis, ugnis!'
-  name: '&4Elektrinė ugnies lazda &7- &eII'
+  name: 'Elektrinė ugnies lazda II'
   stats:
   - '&8⇨ &e⚡ &7200 J buferis'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Perdirba aukso dulkes į aukso luitus.'
-  name: '&bElektrinė aukso rafinerija'
+  name: 'Elektrinė aukso rafinerija'
   stats:
   - '&8⇨ &e⚡ &736 J/s'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Skriskite vėju.'
-  name: '&bElektrinė vėjo lazda'
+  name: 'Elektrinė vėjo lazda'
   stats:
   - '&8⇨ &e⚡ &7100 J buferis'
   type:
   - '&7&oĮrankis'
 ELUCIDATOR:
-  name: '&bElucidator'
+  name: 'Elucidator'
   stats:
   - '&7Žala III'
   - '&7Gyvybės vagystė II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oGinklas'
 EQUANIMOUS_GEM:
-  name: '&aRamybės brangakmenis'
+  name: 'Ramybės brangakmenis'
   type:
   - '&7&oIšteklius'
 FIERY_LEGGINGS:
-  name: '&cUgningos kelnės'
+  name: 'Ugningos kelnės'
   stats:
   - '&7Ugnies aura II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Gaminimo medžiaga'
-  name: '&fUgningų kelnių rėmas'
+  name: 'Ugningų kelnių rėmas'
   type:
   - '&7&oIšteklius'
 FILL_WAND:
-  name: '&eUžpildymo lazdelė'
+  name: 'Užpildymo lazdelė'
   stats:
   - '&8⇨ &e⚡ &71000 J buferis'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Kai maitinamas, sukuria apsauginį barjerą'
   - '&732 blokų spinduliu.'
   - '&7Atgal pavirs netekusi energijos arba sulaužyta'
-  name: '&4Jėgos lauko kupolas'
+  name: 'Jėgos lauko kupolas'
   stats:
   - '&8⇨ &e⚡ &76000 J/s'
   type:
   - '&7&oMašina'
 FORCEFIELD_ENGINE:
-  name: '&fJėgos lauko variklis'
+  name: 'Jėgos lauko variklis'
   type:
   - '&7&oIšteklius'
 FORCEFIELD_STABILIZER:
-  name: '&fJėgos lauko stabilizatorius'
+  name: 'Jėgos lauko stabilizatorius'
   type:
   - '&7&oIšteklius'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7Neapčiuopiamas blokas.'
-  name: '&fVaiduokliškas blokas: &6%material%'
+  name: 'Vaiduokliškas blokas (%material%)'
   type:
   - '&7&oĮtaisas'
 GHOST_BLOCK_REMOVER:
-  name: '&eVaiduokliškų blokų šalintuvas'
+  name: 'Vaiduokliškų blokų šalintuvas'
   type:
   - '&7&oĮrankis'
   usage:
   - '&7Spustelėkite dešiniu, kad pašalintumėte vaiduoklišką bloką.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cBegalvio raitelio iškvietimo kiaušinis'
+  name: 'Begalvio raitelio iškvietimo kiaušinis'
   type:
   - '&7&oĮvairūs'
 HEALING_BOW:
   description:
   - '&8Pagaliau palaikymo ginklas.'
-  name: '&4Gydantis lankas'
+  name: 'Gydantis lankas'
   stats:
   - '&cGydymas II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Gaminimo medžiaga'
-  name: '&fVandeninio šalmo rėmas'
+  name: 'Vandeninio šalmo rėmas'
   type:
   - '&7&oIšteklius'
 HUMAN_SKULL:
-  name: '&cŽmogaus kaukolė'
+  name: 'Žmogaus kaukolė'
   type:
   - '&7&oIšteklius'
 IMPROVEMENT_CORE:
   description:
   - '&7Sujunkite ją su įrankiu tobulinimo kalvėje, kad jį patobulintumėte.'
-  name: '&aTobulinimo šerdis'
+  name: 'Tobulinimo šerdis'
   type:
   - '&7&oIšteklius'
 IMPROVEMENT_FORGE:
   description:
   - '&7Naudojama Slimefun įrankiams, ginklams ir šarvams tobulinti.'
-  name: '&bTobulinimo kalvė'
+  name: 'Tobulinimo kalvė'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMašina'
 LIGHT_BOOTS:
-  name: '&eLengvi batai'
+  name: 'Lengvi batai'
   stats:
   - '&7Šuolis I'
   - '&7Greitis I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Gaminimo medžiaga'
-  name: '&fLengvų batų rėmas'
+  name: 'Lengvų batų rėmas'
   type:
   - '&7&oIšteklius'
 MAGIC_LUMP_4:
-  name: '&6Magiškas gabalas &7- &eIV'
+  name: 'Magiškas gabalas IV'
   stats:
   - '&c&oPakopa: IV'
   type:
   - '&7&oIšteklius'
 MAGIC_LUMP_5:
-  name: '&6Magiškas gabalas &7- &eV'
+  name: 'Magiškas gabalas V'
   stats:
   - '&c&oPakopa: V'
   type:
   - '&7&oIšteklius'
 MAGMA_ESSENCE:
-  name: '&cMagmos esencija'
+  name: 'Magmos esencija'
   type:
   - '&7&oIšteklius'
 NUCLEAR_SALT:
-  name: '&aBranduolinė druska'
+  name: 'Branduolinė druska'
   stats:
   - '&a☢&7 Radiacijos lygis: &cLABAI AUKŠTAS'
   type:
   - '&7&oIšteklius'
 PARROT_FEATHER:
-  name: '&aPapūgos plunksna'
+  name: 'Papūgos plunksna'
   type:
   - '&7&oIšteklius'
 PIXIE_DUST:
-  name: '&eFėjų dulkės'
+  name: 'Fėjų dulkės'
   stats:
   - '&7Stiprumas IV'
   type:
   - '&7&oMaistas'
 PIXIE_QUEEN_HEART:
-  name: '&4Fėjų karalienės širdis'
+  name: 'Fėjų karalienės širdis'
   type:
   - '&7&oIšteklius'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aFėjų karalienės iškvietimo kiaušinis'
+  name: 'Fėjų karalienės iškvietimo kiaušinis'
   type:
   - '&7&oĮvairūs'
 POLAR_FOX_HIDE:
-  name: '&fPoliarinės lapės kailis'
+  name: 'Poliarinės lapės kailis'
   type:
   - '&7&oIšteklius'
 POSEIDONS_BLESSING:
-  name: '&bPoseidono palaiminimas'
+  name: 'Poseidono palaiminimas'
   type:
   - '&7&oIšteklius'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Gali pagauti ypatingų daiktų.'
-  name: '&bPoseidono meškerė'
+  name: 'Poseidono meškerė'
   stats:
   - '&7Poseidono palaiminimas'
   type:
   - '&7&oĮrankis'
 POSITION_SELECTOR:
-  name: '&ePozicijos parinkiklis'
+  name: 'Pozicijos parinkiklis'
   stats:
   - '&8⇨ &e⚡ &7200 J buferis'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Naudojamas eliksyrams maišyti.'
-  name: '&bEliksyrų maišytuvas'
+  name: 'Eliksyrų maišytuvas'
   stats:
   - '&8⇨ &e⚡ &728 J/s'
   type:
   - '&7&oMašina'
 PURE_BONE_DUST:
-  name: '&bGrynos kaulų dulkės'
+  name: 'Grynos kaulų dulkės'
   type:
   - '&7&oIšteklius'
 PURIFIED_BONE:
-  name: '&bIšgrynintas kaulas'
+  name: 'Išgrynintas kaulas'
   type:
   - '&7&oIšteklius'
 REINFORCED_STRING:
-  name: '&bSustiprinta virvelė'
+  name: 'Sustiprinta virvelė'
   type:
   - '&7&oIšteklius'
 REMOTE_CONTROLLER:
   description:
   - '&7Leidžia valdyti jėgos lauko kupolą per atstumą.'
-  name: '&cNuotolinis valdiklis'
+  name: 'Nuotolinis valdiklis'
   stats:
   - '&8⇨ &e⚡ &71000 J buferis'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Susiekite jį paspaudę Shift + dešinįjį spustelėjimą.'
 RESISTANT_CHESTPLATE:
-  name: '&aAtsparūs krūtinės šarvai'
+  name: 'Atsparūs krūtinės šarvai'
   stats:
   - '&7Atsparumas I'
   - '&7Regeneracija I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Gaminimo medžiaga'
-  name: '&fAtsparių krūtinės šarvų rėmas'
+  name: 'Atsparių krūtinės šarvų rėmas'
   type:
   - '&7&oIšteklius'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Naudojama kaip aukojamojo altoriaus dalis.'
-  name: '&fAukojamosios juodakmenio plytos'
+  name: 'Aukojamosios juodakmenio plytos'
   type:
   - '&7&oMašina'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Naudojama kaip aukojamojo altoriaus dalis.'
-  name: '&fAukojamieji juodakmenio plytų laiptai'
+  name: 'Aukojamieji juodakmenio plytų laiptai'
   type:
   - '&7&oMašina'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Naudojama kaip aukojamojo altoriaus dalis.'
-  name: '&fAukojamoji juodakmenio plytų siena'
+  name: 'Aukojamoji juodakmenio plytų siena'
   type:
   - '&7&oMašina'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Naudojama kaip aukojamojo altoriaus dalis.'
-  name: '&fAukojamasis kilimėlis'
+  name: 'Aukojamasis kilimėlis'
   type:
   - '&7&oMašina'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Naudojama kaip aukojamojo altoriaus dalis.'
-  name: '&fAukojamasis sielų deglas'
+  name: 'Aukojamasis sielų deglas'
   type:
   - '&7&oMašina'
 SPONGE_WAND:
-  name: '&eKempinės lazdelė'
+  name: 'Kempinės lazdelė'
   stats:
   - '&8⇨ &e⚡ &72000 J buferis'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7Stabili medžiaga.'
-  name: '&bStabilizuotas kaitrus blokas'
+  name: 'Stabilizuotas kaitrus blokas'
   type:
   - '&7&oIšteklius'
 SWEETENED_SWEET_INGOT:
-  name: '&ePasaldintas saldus luitas'
+  name: 'Pasaldintas saldus luitas'
   type:
   - '&7&oIšteklius'
 SWEET_INGOT:
-  name: '&eSaldus luitas'
+  name: 'Saldus luitas'
   type:
   - '&7&oIšteklius'
 TROPICAL_FISH_SCALE:
-  name: '&bTropinės žuvies žvynas'
+  name: 'Tropinės žuvies žvynas'
   type:
   - '&7&oIšteklius'
 UNBREAKABLE_RUNE:
-  name: '&7Senovinė runa &8&l[&2&lNesulaužoma&8&l]'
+  name: 'Senovinė runa (Nesulaužoma)'
   type:
   - '&7&oĮvairūs'
   usage:
   - '&eNumeskite šią runą ant numesto daikto, kad'
   - '&epadarytumėte jį &2nesulaužomą'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cNešventas Wither skeleto kaulas'
+  name: 'Nešventas Wither skeleto kaulas'
   type:
   - '&7&oIšteklius'
 VILE_PUMPKIN:
-  name: '&cBjaurusis moliūgas'
+  name: 'Bjaurusis moliūgas'
   type:
   - '&7&oIšteklius'
 VILE_SEEDS:
-  name: '&cBjauriosios sėklos'
+  name: 'Bjauriosios sėklos'
   stats:
   - '&7Sveikatos padidinimas V'
   type:
   - '&7&oMaistas'
 WIRELESS_TRANSMITTER:
-  name: '&fBelaidis siųstuvas'
+  name: 'Belaidis siųstuvas'
   type:
   - '&7&oIšteklius'

@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eAcri Arcum'
+  name: 'Acri Arcum'
   stats:
   - '&7Bojājums III'
   - '&7Bruņu caurduršana II'
   type:
   - '&7&oIerocis'
 AQUATIC_HELMET:
-  name: '&bŪdens ķivere'
+  name: 'Ūdens ķivere'
   stats:
   - '&7Elpošana zem ūdens'
   - '&7Nakts redze'
   type:
   - '&7&oBruņas'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bŪdens netherīta lietnis'
+  name: 'Ūdens netherīta lietnis'
   type:
   - '&7&oResurss'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Noņem ērkšķus no saldo ogu krūmiem.'
-  name: '&eSaldo ogu krūma apgriezējs'
+  name: 'Saldo ogu krūma apgriezējs'
   type:
   - '&7&oRīks'
 BLOOD:
-  name: '&cAsinis'
+  name: 'Asinis'
   type:
   - '&7&oResurss'
 BLOOD_INFUSED_SKULL:
-  name: '&cAr asinīm piesūcināts galvaskauss'
+  name: 'Ar asinīm piesūcināts galvaskauss'
   type:
   - '&7&oResurss'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Iztur 2.5x lielāku ātrumu.'
-  name: '&fUzlabotas aktivatora sliedes'
+  name: 'Uzlabotas aktivatora sliedes'
   type:
   - '&7&oMašīna'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Iztur 2.5x lielāku ātrumu.'
-  name: '&fUzlabotas detektora sliedes'
+  name: 'Uzlabotas detektora sliedes'
   type:
   - '&7&oMašīna'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Iztur 2.5x lielāku ātrumu.'
-  name: '&fUzlabotas darbināmās sliedes'
+  name: 'Uzlabotas darbināmās sliedes'
   type:
   - '&7&oMašīna'
 BOOSTED_RAIL:
   description:
   - '&7Iztur 2.5x lielāku ātrumu.'
-  name: '&fUzlabotas sliedes'
+  name: 'Uzlabotas sliedes'
   type:
   - '&7&oMašīna'
 BUCKET_OF_BLOOD:
-  name: '&cAsins spainis'
+  name: 'Asins spainis'
   type:
   - '&7&oResurss'
 CELESTIAL_SHARD:
   description:
   - '&7Izgatavošanas materiāls'
   - '&7Iemests altārī, tas atiestatīs uzdevumu...'
-  name: '&eDebesu lauska'
+  name: 'Debesu lauska'
   type:
   - '&7&oResurss'
 CELESTIAL_SWORD:
-  name: '&eDebesu zobens'
+  name: 'Debesu zobens'
   stats:
   - '&7Dievišķais trieciens II'
   - '&7Bruņu caursišana V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Notur gabalu ielādētu.'
-  name: '&bGabalu ielādētājs'
+  name: 'Gabalu ielādētājs'
   type:
   - '&7&oMašīna'
 COMPRESSED_SPONGE:
-  name: '&fSaspiests sūklis'
+  name: 'Saspiests sūklis'
   type:
   - '&7&oResurss'
 CURSED_RABBIT_PAW:
-  name: '&cNolādēta truša ķepa'
+  name: 'Nolādēta truša ķepa'
   type:
   - '&7&oResurss'
 CURSED_SHARD:
   description:
   - '&7Izgatavošanas materiāls'
   - '&7Iemests altārī, tas atiestatīs uzdevumu...'
-  name: '&cNolādētā lauska'
+  name: 'Nolādētā lauska'
   type:
   - '&7&oResurss'
 CURSED_SWORD:
   description:
   - '&7Apmulsina ienaidniekus. Palielina bojājumu.'
   - '&7Var negatīvi ietekmēt nēsātāju.'
-  name: '&cNolādētais zobens'
+  name: 'Nolādētais zobens'
   stats:
   - '&7Dzīvības zagšana I'
   - '&7Bruņu caursišana I'
   type:
   - '&7&oIerocis'
 DAMIENIUM:
-  name: '&aDamienium'
+  name: 'Damienium'
   type:
   - '&7&oResurss'
 DEMONIC_INGOT:
-  name: '&cDēmonisks lietnis'
+  name: 'Dēmonisks lietnis'
   type:
   - '&7&oResurss'
 DEMONIC_PLATE:
-  name: '&cDēmoniska plāksne'
+  name: 'Dēmoniska plāksne'
   type:
   - '&7&oResurss'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Radi elli.'
-  name: '&4Elektriskais uguns zizlis'
+  name: 'Elektriskais uguns zizlis'
   stats:
   - '&8⇨ &e⚡ &7100 J buferis'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Uguns, uguns, uguns!'
-  name: '&4Elektriskais uguns zizlis &7- &eII'
+  name: 'Elektriskais uguns zizlis II'
   stats:
   - '&8⇨ &e⚡ &7200 J buferis'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Pārstrādā zelta putekļus zelta lietņos.'
-  name: '&bElektriskā zelta rafinētava'
+  name: 'Elektriskā zelta rafinētava'
   stats:
   - '&8⇨ &e⚡ &736 J/s'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Jāj uz vēja.'
-  name: '&bElektriskais vēja zizlis'
+  name: 'Elektriskais vēja zizlis'
   stats:
   - '&8⇨ &e⚡ &7100 J buferis'
   type:
   - '&7&oRīks'
 ELUCIDATOR:
-  name: '&bElucidator'
+  name: 'Elucidator'
   stats:
   - '&7Bojājums III'
   - '&7Dzīvības zagšana II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oIerocis'
 EQUANIMOUS_GEM:
-  name: '&aLīdzsvara dārgakmens'
+  name: 'Līdzsvara dārgakmens'
   type:
   - '&7&oResurss'
 FIERY_LEGGINGS:
-  name: '&cUgunīgās bikses'
+  name: 'Ugunīgās bikses'
   stats:
   - '&7Uguns aura II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Izgatavošanas materiāls'
-  name: '&fUgunīgo bikšu karkass'
+  name: 'Ugunīgo bikšu karkass'
   type:
   - '&7&oResurss'
 FILL_WAND:
-  name: '&eAizpildīšanas zizlis'
+  name: 'Aizpildīšanas zizlis'
   stats:
   - '&8⇨ &e⚡ &71000 J buferis'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Darbināts tas rada aizsargbarjeru'
   - '&7ar 32 bloku rādiusu.'
   - '&7Atgriezīsies iepriekšējā veidā, kad atslēgts vai salauzts'
-  name: '&4Spēka lauka kupols'
+  name: 'Spēka lauka kupols'
   stats:
   - '&8⇨ &e⚡ &76000 J/s'
   type:
   - '&7&oMašīna'
 FORCEFIELD_ENGINE:
-  name: '&fSpēka lauka dzinējs'
+  name: 'Spēka lauka dzinējs'
   type:
   - '&7&oResurss'
 FORCEFIELD_STABILIZER:
-  name: '&fSpēka lauka stabilizators'
+  name: 'Spēka lauka stabilizators'
   type:
   - '&7&oResurss'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7Netverams bloks.'
-  name: '&fSpoku bloks: &6%material%'
+  name: 'Spoku bloks (%material%)'
   type:
   - '&7&oIerīce'
 GHOST_BLOCK_REMOVER:
-  name: '&eSpoku bloku noņēmējs'
+  name: 'Spoku bloku noņēmējs'
   type:
   - '&7&oRīks'
   usage:
   - '&7Labais klikšķis, lai noņemtu spoku bloku.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cBezgalvainā jātnieka radīšanas ola'
+  name: 'Bezgalvainā jātnieka radīšanas ola'
   type:
   - '&7&oDažādi'
 HEALING_BOW:
   description:
   - '&8Beidzot atbalsta ierocis.'
-  name: '&4Dziedinošais loks'
+  name: 'Dziedinošais loks'
   stats:
   - '&cDziedināšana II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Izgatavošanas materiāls'
-  name: '&fŪdens ķiveres karkass'
+  name: 'Ūdens ķiveres karkass'
   type:
   - '&7&oResurss'
 HUMAN_SKULL:
-  name: '&cCilvēka galvaskauss'
+  name: 'Cilvēka galvaskauss'
   type:
   - '&7&oResurss'
 IMPROVEMENT_CORE:
   description:
   - '&7Apvieno to ar rīku uzlabošanas kalvē, lai rīku uzlabotu.'
-  name: '&aUzlabošanas kodols'
+  name: 'Uzlabošanas kodols'
   type:
   - '&7&oResurss'
 IMPROVEMENT_FORGE:
   description:
   - '&7Izmanto, lai uzlabotu Slimefun rīkus, ieročus un bruņas.'
-  name: '&bUzlabošanas kalve'
+  name: 'Uzlabošanas kalve'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMašīna'
 LIGHT_BOOTS:
-  name: '&eVieglie zābaki'
+  name: 'Vieglie zābaki'
   stats:
   - '&7Lēciens I'
   - '&7Ātrums I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Izgatavošanas materiāls'
-  name: '&fVieglo zābaku karkass'
+  name: 'Vieglo zābaku karkass'
   type:
   - '&7&oResurss'
 MAGIC_LUMP_4:
-  name: '&6Maģiskais gabals &7- &eIV'
+  name: 'Maģiskais gabals IV'
   stats:
   - '&c&oLīmenis: IV'
   type:
   - '&7&oResurss'
 MAGIC_LUMP_5:
-  name: '&6Maģiskais gabals &7- &eV'
+  name: 'Maģiskais gabals V'
   stats:
   - '&c&oLīmenis: V'
   type:
   - '&7&oResurss'
 MAGMA_ESSENCE:
-  name: '&cMagmas esence'
+  name: 'Magmas esence'
   type:
   - '&7&oResurss'
 NUCLEAR_SALT:
-  name: '&aKodolsāls'
+  name: 'Kodolsāls'
   stats:
   - '&a☢&7 Radiācijas līmenis: &cĻOTI AUGSTS'
   type:
   - '&7&oResurss'
 PARROT_FEATHER:
-  name: '&aPapagaiļa spalva'
+  name: 'Papagaiļa spalva'
   type:
   - '&7&oResurss'
 PIXIE_DUST:
-  name: '&eFeju putekļi'
+  name: 'Feju putekļi'
   stats:
   - '&7Spēks IV'
   type:
   - '&7&oĒdiens'
 PIXIE_QUEEN_HEART:
-  name: '&4Feju karalienes sirds'
+  name: 'Feju karalienes sirds'
   type:
   - '&7&oResurss'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aFeju karalienes radīšanas ola'
+  name: 'Feju karalienes radīšanas ola'
   type:
   - '&7&oDažādi'
 POLAR_FOX_HIDE:
-  name: '&fPolārlapsas āda'
+  name: 'Polārlapsas āda'
   type:
   - '&7&oResurss'
 POSEIDONS_BLESSING:
-  name: '&bPoseidona svētība'
+  name: 'Poseidona svētība'
   type:
   - '&7&oResurss'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Var noķert īpašus priekšmetus.'
-  name: '&bPoseidona makšķere'
+  name: 'Poseidona makšķere'
   stats:
   - '&7Poseidona svētība'
   type:
   - '&7&oRīks'
 POSITION_SELECTOR:
-  name: '&ePozīcijas atlasītājs'
+  name: 'Pozīcijas atlasītājs'
   stats:
   - '&8⇨ &e⚡ &7200 J buferis'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Izmanto dziru maisīšanai.'
-  name: '&bDziru maisītājs'
+  name: 'Dziru maisītājs'
   stats:
   - '&8⇨ &e⚡ &728 J/s'
   type:
   - '&7&oMašīna'
 PURE_BONE_DUST:
-  name: '&bTīri kaulu putekļi'
+  name: 'Tīri kaulu putekļi'
   type:
   - '&7&oResurss'
 PURIFIED_BONE:
-  name: '&bAttīrīts kauls'
+  name: 'Attīrīts kauls'
   type:
   - '&7&oResurss'
 REINFORCED_STRING:
-  name: '&bPastiprināta aukla'
+  name: 'Pastiprināta aukla'
   type:
   - '&7&oResurss'
 REMOTE_CONTROLLER:
   description:
   - '&7Ļauj vadīt spēka lauka kupolu no attāluma.'
-  name: '&cTālvadības pults'
+  name: 'Tālvadības pults'
   stats:
   - '&8⇨ &e⚡ &71000 J buferis'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Piesaisti to ar Shift + labo klikšķi.'
 RESISTANT_CHESTPLATE:
-  name: '&aIzturīgās krūšu bruņas'
+  name: 'Izturīgās krūšu bruņas'
   stats:
   - '&7Izturība I'
   - '&7Reģenerācija I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Izgatavošanas materiāls'
-  name: '&fIzturīgo krūšu bruņu karkass'
+  name: 'Izturīgo krūšu bruņu karkass'
   type:
   - '&7&oResurss'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Izmanto kā upurēšanas altāra daļu.'
-  name: '&fUpurēšanas melnakmens ķieģeļi'
+  name: 'Upurēšanas melnakmens ķieģeļi'
   type:
   - '&7&oMašīna'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Izmanto kā upurēšanas altāra daļu.'
-  name: '&fUpurēšanas melnakmens ķieģeļu kāpnes'
+  name: 'Upurēšanas melnakmens ķieģeļu kāpnes'
   type:
   - '&7&oMašīna'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Izmanto kā upurēšanas altāra daļu.'
-  name: '&fUpurēšanas melnakmens ķieģeļu siena'
+  name: 'Upurēšanas melnakmens ķieģeļu siena'
   type:
   - '&7&oMašīna'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Izmanto kā upurēšanas altāra daļu.'
-  name: '&fUpurēšanas paklājs'
+  name: 'Upurēšanas paklājs'
   type:
   - '&7&oMašīna'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Izmanto kā upurēšanas altāra daļu.'
-  name: '&fUpurēšanas dvēseļu lāpa'
+  name: 'Upurēšanas dvēseļu lāpa'
   type:
   - '&7&oMašīna'
 SPONGE_WAND:
-  name: '&eSūkļa zizlis'
+  name: 'Sūkļa zizlis'
   stats:
   - '&8⇨ &e⚡ &72000 J buferis'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7Stabils materiāls.'
-  name: '&bStabilizēts kvēlojošais bloks'
+  name: 'Stabilizēts kvēlojošais bloks'
   type:
   - '&7&oResurss'
 SWEETENED_SWEET_INGOT:
-  name: '&eSaldināts saldais lietnis'
+  name: 'Saldināts saldais lietnis'
   type:
   - '&7&oResurss'
 SWEET_INGOT:
-  name: '&eSaldais lietnis'
+  name: 'Saldais lietnis'
   type:
   - '&7&oResurss'
 TROPICAL_FISH_SCALE:
-  name: '&bTropu zivs zvīņa'
+  name: 'Tropu zivs zvīņa'
   type:
   - '&7&oResurss'
 UNBREAKABLE_RUNE:
-  name: '&7Senā rūna &8&l[&2&lNesalaužama&8&l]'
+  name: 'Senā rūna (Nesalaužama)'
   type:
   - '&7&oDažādi'
   usage:
   - '&eNomet šo rūnu uz nomesta priekšmeta, lai'
   - '&epadarītu to &2nesalaužamu'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cNesvēts Wither skeleta kauls'
+  name: 'Nesvēts Wither skeleta kauls'
   type:
   - '&7&oResurss'
 VILE_PUMPKIN:
-  name: '&cNelietīgais ķirbis'
+  name: 'Nelietīgais ķirbis'
   type:
   - '&7&oResurss'
 VILE_SEEDS:
-  name: '&cNelietīgās sēklas'
+  name: 'Nelietīgās sēklas'
   stats:
   - '&7Veselības pieaugums V'
   type:
   - '&7&oĒdiens'
 WIRELESS_TRANSMITTER:
-  name: '&fBezvadu raidītājs'
+  name: 'Bezvadu raidītājs'
   type:
   - '&7&oResurss'

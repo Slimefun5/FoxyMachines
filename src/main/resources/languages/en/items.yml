@@ -2,7 +2,7 @@
 # Composed by LoreComposer in order: Type -> Description -> Stats -> Usage.
 
 ELECTRIC_WIND_STAFF:
-  name: "&bElectric Wind Staff"
+  name: 'Electric Wind Staff'
   type:
     - "&7&oTool"
   description:
@@ -11,7 +11,7 @@ ELECTRIC_WIND_STAFF:
     - "&8⇨ &e⚡ &7100 J Buffer"
 
 ELECTRIC_FIRE_STAFF:
-  name: "&4Electric Fire Staff"
+  name: 'Electric Fire Staff'
   type:
     - "&7&oTool"
   description:
@@ -20,7 +20,7 @@ ELECTRIC_FIRE_STAFF:
     - "&8⇨ &e⚡ &7100 J Buffer"
 
 ELECTRIC_FIRE_STAFF_II:
-  name: "&4Electric Fire Staff &7- &eII"
+  name: 'Electric Fire Staff II'
   type:
     - "&7&oTool"
   description:
@@ -29,7 +29,7 @@ ELECTRIC_FIRE_STAFF_II:
     - "&8⇨ &e⚡ &7200 J Buffer"
 
 HEALING_BOW:
-  name: "&4Healing Bow"
+  name: 'Healing Bow'
   type:
     - "&7&oWeapon"
   description:
@@ -38,12 +38,12 @@ HEALING_BOW:
     - "&cHealing II"
 
 REINFORCED_STRING:
-  name: "&bReinforced String"
+  name: 'Reinforced String'
   type:
     - "&7&oResource"
 
 IMPROVEMENT_FORGE:
-  name: "&bImprovement Forge"
+  name: 'Improvement Forge'
   type:
     - "&7&oMachine"
   description:
@@ -52,14 +52,14 @@ IMPROVEMENT_FORGE:
     - "&8⇨ &e⚡ &7128 J/s"
 
 IMPROVEMENT_CORE:
-  name: "&aImprovement Core"
+  name: 'Improvement Core'
   type:
     - "&7&oResource"
   description:
     - "&7Combine it with a tool in Improvement Forge to improve it."
 
 POTION_MIXER:
-  name: "&bPotion Mixer"
+  name: 'Potion Mixer'
   type:
     - "&7&oMachine"
   description:
@@ -68,7 +68,7 @@ POTION_MIXER:
     - "&8⇨ &e⚡ &728 J/s"
 
 ELECTRIC_GOLD_REFINERY:
-  name: "&bElectric Gold Refinery"
+  name: 'Electric Gold Refinery'
   type:
     - "&7&oMachine"
   description:
@@ -77,56 +77,56 @@ ELECTRIC_GOLD_REFINERY:
     - "&8⇨ &e⚡ &736 J/s"
 
 CHUNK_LOADER:
-  name: "&bChunk Loader"
+  name: 'Chunk Loader'
   type:
     - "&7&oMachine"
   description:
     - "&7Keeps chunk loaded."
 
 STABILIZED_BLISTERING_BLOCK:
-  name: "&bStabilized Blistering Block"
+  name: 'Stabilized Blistering Block'
   type:
     - "&7&oResource"
   description:
     - "&7A stable material."
 
 BOOSTED_RAIL:
-  name: "&fBoosted Rail"
+  name: 'Boosted Rail'
   type:
     - "&7&oMachine"
   description:
     - "&7Supports 2.5x the speed."
 
 BOOSTED_ACTIVATOR_RAIL:
-  name: "&fBoosted Activator Rail"
+  name: 'Boosted Activator Rail'
   type:
     - "&7&oMachine"
   description:
     - "&7Supports 2.5x the speed."
 
 BOOSTED_DETECTOR_RAIL:
-  name: "&fBoosted Detector Rail"
+  name: 'Boosted Detector Rail'
   type:
     - "&7&oMachine"
   description:
     - "&7Supports 2.5x the speed."
 
 BOOSTED_POWERED_RAIL:
-  name: "&fBoosted Powered Rail"
+  name: 'Boosted Powered Rail'
   type:
     - "&7&oMachine"
   description:
     - "&7Supports 2.5x the speed."
 
 BERRY_BUSH_TRIMMER:
-  name: "&eSweet Berry Bush Trimmer"
+  name: 'Sweet Berry Bush Trimmer'
   type:
     - "&7&oTool"
   description:
     - "&7Removes thorns from sweet berry bushes."
 
 FORCEFIELD_DOME:
-  name: "&4Forcefield Dome"
+  name: 'Forcefield Dome'
   type:
     - "&7&oMachine"
   description:
@@ -137,7 +137,7 @@ FORCEFIELD_DOME:
     - "&8⇨ &e⚡ &76000 J/s"
 
 REMOTE_CONTROLLER:
-  name: "&cRemote Controller"
+  name: 'Remote Controller'
   type:
     - "&7&oTool"
   description:
@@ -148,127 +148,127 @@ REMOTE_CONTROLLER:
     - "&7Bind it using Shift + Right Click."
 
 FORCEFIELD_ENGINE:
-  name: "&fForcefield Engine"
+  name: 'Forcefield Engine'
   type:
     - "&7&oResource"
 
 FORCEFIELD_STABILIZER:
-  name: "&fForcefield Stabilizer"
+  name: 'Forcefield Stabilizer'
   type:
     - "&7&oResource"
 
 WIRELESS_TRANSMITTER:
-  name: "&fWireless Transmitter"
+  name: 'Wireless Transmitter'
   type:
     - "&7&oResource"
 
 DEMONIC_INGOT:
-  name: "&cDemonic Ingot"
+  name: 'Demonic Ingot'
   type:
     - "&7&oResource"
 
 DEMONIC_PLATE:
-  name: "&cDemonic Plate"
+  name: 'Demonic Plate'
   type:
     - "&7&oResource"
 
 AQUATIC_NETHERITE_INGOT:
-  name: "&bAquatic Netherite Ingot"
+  name: 'Aquatic Netherite Ingot'
   type:
     - "&7&oResource"
 
 DAMIENIUM:
-  name: "&aDamienium"
+  name: 'Damienium'
   type:
     - "&7&oResource"
 
 SWEET_INGOT:
-  name: "&eSweet Ingot"
+  name: 'Sweet Ingot'
   type:
     - "&7&oResource"
 
 SWEETENED_SWEET_INGOT:
-  name: "&eSweetened Sweet Ingot"
+  name: 'Sweetened Sweet Ingot'
   type:
     - "&7&oResource"
 
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
-  name: "&fSacrificial Blackstone Bricks"
+  name: 'Sacrificial Blackstone Bricks'
   type:
     - "&7&oMachine"
   description:
     - "&7Used as a part of Sacrificial Altar."
 
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
-  name: "&fSacrificial Blackstone Brick Wall"
+  name: 'Sacrificial Blackstone Brick Wall'
   type:
     - "&7&oMachine"
   description:
     - "&7Used as a part of Sacrificial Altar."
 
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
-  name: "&fSacrificial Blackstone Brick Stairs"
+  name: 'Sacrificial Blackstone Brick Stairs'
   type:
     - "&7&oMachine"
   description:
     - "&7Used as a part of Sacrificial Altar."
 
 SACRIFICIAL_ALTAR_SOUL_TORCH:
-  name: "&fSacrificial Soul Torch"
+  name: 'Sacrificial Soul Torch'
   type:
     - "&7&oMachine"
   description:
     - "&7Used as a part of Sacrificial Altar."
 
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
-  name: "&fSacrificial Mat"
+  name: 'Sacrificial Mat'
   type:
     - "&7&oMachine"
   description:
     - "&7Used as a part of Sacrificial Altar."
 
 CURSED_RABBIT_PAW:
-  name: "&cCursed Rabbit Paw"
+  name: 'Cursed Rabbit Paw'
   type:
     - "&7&oResource"
 
 HUMAN_SKULL:
-  name: "&cHuman Skull"
+  name: 'Human Skull'
   type:
     - "&7&oResource"
 
 BLOOD_INFUSED_SKULL:
-  name: "&cBlood Infused Skull"
+  name: 'Blood Infused Skull'
   type:
     - "&7&oResource"
 
 BLOOD:
-  name: "&cBlood"
+  name: 'Blood'
   type:
     - "&7&oResource"
 
 UNHOLY_WITHER_SKELETON_BONE:
-  name: "&cUnholy Wither Skeleton Bone"
+  name: 'Unholy Wither Skeleton Bone'
   type:
     - "&7&oResource"
 
 PURIFIED_BONE:
-  name: "&bPurified Bone"
+  name: 'Purified Bone'
   type:
     - "&7&oResource"
 
 PURE_BONE_DUST:
-  name: "&bPure Bone Dust"
+  name: 'Pure Bone Dust'
   type:
     - "&7&oResource"
 
 BUCKET_OF_BLOOD:
-  name: "&cBucket of Blood"
+  name: 'Bucket of Blood'
   type:
     - "&7&oResource"
 
 POSEIDONS_FISHING_ROD:
-  name: "&bPoseidon's Fishing Rod"
+  name: 'Poseidon''s Fishing Rod'
   type:
     - "&7&oTool"
   description:
@@ -277,12 +277,12 @@ POSEIDONS_FISHING_ROD:
     - "&7Poseidon's Blessing"
 
 POSEIDONS_BLESSING:
-  name: "&bPoseidon's Blessing"
+  name: 'Poseidon''s Blessing'
   type:
     - "&7&oResource"
 
 CURSED_SWORD:
-  name: "&cCursed Sword"
+  name: 'Cursed Sword'
   type:
     - "&7&oWeapon"
   description:
@@ -293,7 +293,7 @@ CURSED_SWORD:
     - "&7Armor Penetration I"
 
 CELESTIAL_SWORD:
-  name: "&eCelestial Sword"
+  name: 'Celestial Sword'
   type:
     - "&7&oWeapon"
   stats:
@@ -301,7 +301,7 @@ CELESTIAL_SWORD:
     - "&7Armor Penetration V"
 
 ELUCIDATOR:
-  name: "&bElucidator"
+  name: 'Elucidator'
   type:
     - "&7&oWeapon"
   stats:
@@ -311,21 +311,21 @@ ELUCIDATOR:
     - "&7Overheal"
 
 MAGIC_LUMP_4:
-  name: "&6Magical Lump &7- &eIV"
+  name: 'Magical Lump IV'
   type:
     - "&7&oResource"
   stats:
     - "&c&oTier: IV"
 
 MAGIC_LUMP_5:
-  name: "&6Magical Lump &7- &eV"
+  name: 'Magical Lump V'
   type:
     - "&7&oResource"
   stats:
     - "&c&oTier: V"
 
 AQUATIC_HELMET:
-  name: "&bAquatic Helmet"
+  name: 'Aquatic Helmet'
   type:
     - "&7&oArmor"
   stats:
@@ -333,7 +333,7 @@ AQUATIC_HELMET:
     - "&7Darkvision"
 
 RESISTANT_CHESTPLATE:
-  name: "&aResistant Chestplate"
+  name: 'Resistant Chestplate'
   type:
     - "&7&oArmor"
   stats:
@@ -341,14 +341,14 @@ RESISTANT_CHESTPLATE:
     - "&7Regeneration I"
 
 FIERY_LEGGINGS:
-  name: "&cFiery Leggings"
+  name: 'Fiery Leggings'
   type:
     - "&7&oArmor"
   stats:
     - "&7Fire Aura II"
 
 LIGHT_BOOTS:
-  name: "&eLight Boots"
+  name: 'Light Boots'
   type:
     - "&7&oArmor"
   stats:
@@ -357,35 +357,35 @@ LIGHT_BOOTS:
     - "&7Lightweight"
 
 HELMET_FRAME:
-  name: "&fAquatic Helmet Frame"
+  name: 'Aquatic Helmet Frame'
   type:
     - "&7&oResource"
   description:
     - "&7Crafting Material"
 
 RESISTANT_CHESTPLATE_FRAME:
-  name: "&fResistant Chestplate Frame"
+  name: 'Resistant Chestplate Frame'
   type:
     - "&7&oResource"
   description:
     - "&7Crafting Material"
 
 FIERY_LEGGINGS_FRAME:
-  name: "&fFiery Leggings Frame"
+  name: 'Fiery Leggings Frame'
   type:
     - "&7&oResource"
   description:
     - "&7Crafting Material"
 
 LIGHT_BOOTS_FRAME:
-  name: "&fLight Boots Frame"
+  name: 'Light Boots Frame'
   type:
     - "&7&oResource"
   description:
     - "&7Crafting Material"
 
 CURSED_SHARD:
-  name: "&cCursed Shard"
+  name: 'Cursed Shard'
   type:
     - "&7&oResource"
   description:
@@ -393,7 +393,7 @@ CURSED_SHARD:
     - "&7Will reset a Quest when thrown into an Altar..."
 
 CELESTIAL_SHARD:
-  name: "&eCelestial Shard"
+  name: 'Celestial Shard'
   type:
     - "&7&oResource"
   description:
@@ -401,32 +401,32 @@ CELESTIAL_SHARD:
     - "&7Will reset a Quest when thrown into an Altar..."
 
 EQUANIMOUS_GEM:
-  name: "&aEquanimous Gem"
+  name: 'Equanimous Gem'
   type:
     - "&7&oResource"
 
 POLAR_FOX_HIDE:
-  name: "&fPolar Fox Hide"
+  name: 'Polar Fox Hide'
   type:
     - "&7&oResource"
 
 MAGMA_ESSENCE:
-  name: "&cMagma Essence"
+  name: 'Magma Essence'
   type:
     - "&7&oResource"
 
 TROPICAL_FISH_SCALE:
-  name: "&bTropical Fish Scale"
+  name: 'Tropical Fish Scale'
   type:
     - "&7&oResource"
 
 PARROT_FEATHER:
-  name: "&aParrot Feather"
+  name: 'Parrot Feather'
   type:
     - "&7&oResource"
 
 UNBREAKABLE_RUNE:
-  name: "&7Ancient Rune &8&l[&2&lUnbreakable&8&l]"
+  name: 'Ancient Rune (Unbreakable)'
   type:
     - "&7&oMisc"
   usage:
@@ -434,41 +434,41 @@ UNBREAKABLE_RUNE:
     - "&emake it &2unbreakable"
 
 PIXIE_QUEEN_SPAWN_EGG:
-  name: "&aPixie Queen Spawn Egg"
+  name: 'Pixie Queen Spawn Egg'
   type:
     - "&7&oMisc"
 
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: "&cHeadless Horseman Spawn Egg"
+  name: 'Headless Horseman Spawn Egg'
   type:
     - "&7&oMisc"
 
 PIXIE_QUEEN_HEART:
-  name: "&4Pixie Queen Heart"
+  name: 'Pixie Queen Heart'
   type:
     - "&7&oResource"
 
 PIXIE_DUST:
-  name: "&ePixie Dust"
+  name: 'Pixie Dust'
   type:
     - "&7&oFood"
   stats:
     - "&7Strength IV"
 
 VILE_PUMPKIN:
-  name: "&cVile Pumpkin"
+  name: 'Vile Pumpkin'
   type:
     - "&7&oResource"
 
 VILE_SEEDS:
-  name: "&cVile Seeds"
+  name: 'Vile Seeds'
   type:
     - "&7&oFood"
   stats:
     - "&7Health Boost V"
 
 ACRI_ARCUM:
-  name: "&eAcri Arcum"
+  name: 'Acri Arcum'
   type:
     - "&7&oWeapon"
   stats:
@@ -476,14 +476,14 @@ ACRI_ARCUM:
     - "&7Armor Piercing II"
 
 GHOST_BLOCK_REMOVER:
-  name: "&eGhost Block Remover"
+  name: 'Ghost Block Remover'
   type:
     - "&7&oTool"
   usage:
     - "&7Right click to remove a Ghost Block."
 
 POSITION_SELECTOR:
-  name: "&ePosition Selector"
+  name: 'Position Selector'
   type:
     - "&7&oTool"
   stats:
@@ -493,7 +493,7 @@ POSITION_SELECTOR:
     - "&7Right click a block to select secondary position."
 
 FILL_WAND:
-  name: "&eFill Wand"
+  name: 'Fill Wand'
   type:
     - "&7&oTool"
   stats:
@@ -504,7 +504,7 @@ FILL_WAND:
     - "&7Right click to fill an area."
 
 SPONGE_WAND:
-  name: "&eSponge Wand"
+  name: 'Sponge Wand'
   type:
     - "&7&oTool"
   stats:
@@ -514,14 +514,14 @@ SPONGE_WAND:
     - "&7Right click to remove Water and Lava."
 
 NUCLEAR_SALT:
-  name: "&aNuclear Salt"
+  name: 'Nuclear Salt'
   type:
     - "&7&oResource"
   stats:
     - "&a☢&7 Radiation level: &cVERY HIGH"
 
 COMPRESSED_SPONGE:
-  name: "&fCompressed Sponge"
+  name: 'Compressed Sponge'
   type:
     - "&7&oResource"
 
@@ -529,7 +529,7 @@ COMPRESSED_SPONGE:
 # %MATERIAL% captures the material segment and is humanized (ACACIA_LOG -> "Acacia Log"). The exact
 # GHOST_BLOCK_REMOVER entry below still wins for its id (exact lookups beat family templates).
 GHOST_BLOCK_%MATERIAL%:
-  name: "&fGhost Block: &6%material%"
+  name: 'Ghost Block (%material%)'
   type:
     - "&7&oGadget"
   description:

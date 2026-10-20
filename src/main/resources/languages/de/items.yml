@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eAcri Arcum'
+  name: 'Acri Arcum'
   stats:
   - '&7Schaden III'
   - '&7Rüstungsbrechend II'
   type:
   - '&7&oWaffe'
 AQUATIC_HELMET:
-  name: '&bAquatischer Helm'
+  name: 'Aquatischer Helm'
   stats:
   - '&7Wasseratmung'
   - '&7Nachtsicht'
   type:
   - '&7&oRüstung'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bAquatischer Netheritbarren'
+  name: 'Aquatischer Netheritbarren'
   type:
   - '&7&oRohstoff'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Entfernt Dornen von Süßbeerensträuchern.'
-  name: '&eSüßbeerenstrauch-Stutzer'
+  name: 'Süßbeerenstrauch-Stutzer'
   type:
   - '&7&oWerkzeug'
 BLOOD:
-  name: '&cBlut'
+  name: 'Blut'
   type:
   - '&7&oRohstoff'
 BLOOD_INFUSED_SKULL:
-  name: '&cBlutdurchtränkter Schädel'
+  name: 'Blutdurchtränkter Schädel'
   type:
   - '&7&oRohstoff'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Unterstützt die 2.5-fache Geschwindigkeit.'
-  name: '&fVerstärkte Aktivierungsschiene'
+  name: 'Verstärkte Aktivierungsschiene'
   type:
   - '&7&oMaschine'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Unterstützt die 2.5-fache Geschwindigkeit.'
-  name: '&fVerstärkte Sensorschiene'
+  name: 'Verstärkte Sensorschiene'
   type:
   - '&7&oMaschine'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Unterstützt die 2.5-fache Geschwindigkeit.'
-  name: '&fVerstärkte Antriebsschiene'
+  name: 'Verstärkte Antriebsschiene'
   type:
   - '&7&oMaschine'
 BOOSTED_RAIL:
   description:
   - '&7Unterstützt die 2.5-fache Geschwindigkeit.'
-  name: '&fVerstärkte Schiene'
+  name: 'Verstärkte Schiene'
   type:
   - '&7&oMaschine'
 BUCKET_OF_BLOOD:
-  name: '&cEimer Blut'
+  name: 'Eimer Blut'
   type:
   - '&7&oRohstoff'
 CELESTIAL_SHARD:
   description:
   - '&7Herstellungsmaterial'
   - '&7Setzt eine Quest zurück, wenn sie in einen Altar geworfen wird...'
-  name: '&eHimmlische Scherbe'
+  name: 'Himmlische Scherbe'
   type:
   - '&7&oRohstoff'
 CELESTIAL_SWORD:
-  name: '&eHimmlisches Schwert'
+  name: 'Himmlisches Schwert'
   stats:
   - '&7Göttlicher Bann II'
   - '&7Rüstungsdurchdringung V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Hält den Chunk geladen.'
-  name: '&bChunk-Lader'
+  name: 'Chunk-Lader'
   type:
   - '&7&oMaschine'
 COMPRESSED_SPONGE:
-  name: '&fKomprimierter Schwamm'
+  name: 'Komprimierter Schwamm'
   type:
   - '&7&oRohstoff'
 CURSED_RABBIT_PAW:
-  name: '&cVerfluchte Hasenpfote'
+  name: 'Verfluchte Hasenpfote'
   type:
   - '&7&oRohstoff'
 CURSED_SHARD:
   description:
   - '&7Herstellungsmaterial'
   - '&7Setzt eine Quest zurück, wenn sie in einen Altar geworfen wird...'
-  name: '&cVerfluchte Scherbe'
+  name: 'Verfluchte Scherbe'
   type:
   - '&7&oRohstoff'
 CURSED_SWORD:
   description:
   - '&7Verwirrt Feinde. Erhöht den Schaden.'
   - '&7Kann dem Träger schaden.'
-  name: '&cVerfluchtes Schwert'
+  name: 'Verfluchtes Schwert'
   stats:
   - '&7Lebensraub I'
   - '&7Rüstungsdurchdringung I'
   type:
   - '&7&oWaffe'
 DAMIENIUM:
-  name: '&aDamienium'
+  name: 'Damienium'
   type:
   - '&7&oRohstoff'
 DEMONIC_INGOT:
-  name: '&cDämonischer Barren'
+  name: 'Dämonischer Barren'
   type:
   - '&7&oRohstoff'
 DEMONIC_PLATE:
-  name: '&cDämonische Platte'
+  name: 'Dämonische Platte'
   type:
   - '&7&oRohstoff'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Entfessle ein Inferno.'
-  name: '&4Elektrischer Feuerstab'
+  name: 'Elektrischer Feuerstab'
   stats:
   - '&8⇨ &e⚡ &7100 J Puffer'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Feuer, Feuer, Feuer!'
-  name: '&4Elektrischer Feuerstab &7- &eII'
+  name: 'Elektrischer Feuerstab II'
   stats:
   - '&8⇨ &e⚡ &7200 J Puffer'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Raffiniert Goldstaub zu Goldbarren.'
-  name: '&bElektrische Goldraffinerie'
+  name: 'Elektrische Goldraffinerie'
   stats:
   - '&8⇨ &e⚡ &736 J/s'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Reite auf dem Wind.'
-  name: '&bElektrischer Windstab'
+  name: 'Elektrischer Windstab'
   stats:
   - '&8⇨ &e⚡ &7100 J Puffer'
   type:
   - '&7&oWerkzeug'
 ELUCIDATOR:
-  name: '&bElucidator'
+  name: 'Elucidator'
   stats:
   - '&7Schaden III'
   - '&7Lebensraub II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oWaffe'
 EQUANIMOUS_GEM:
-  name: '&aGleichmütiger Edelstein'
+  name: 'Gleichmütiger Edelstein'
   type:
   - '&7&oRohstoff'
 FIERY_LEGGINGS:
-  name: '&cFeurige Hose'
+  name: 'Feurige Hose'
   stats:
   - '&7Feueraura II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Herstellungsmaterial'
-  name: '&fRahmen für Feurige Hose'
+  name: 'Rahmen für Feurige Hose'
   type:
   - '&7&oRohstoff'
 FILL_WAND:
-  name: '&eFüllstab'
+  name: 'Füllstab'
   stats:
   - '&8⇨ &e⚡ &71000 J Puffer'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Erzeugt, wenn angetrieben, eine Schutzbarriere'
   - '&7mit einem Radius von 32 Blöcken.'
   - '&7Kehrt zurück, sobald die Energie fehlt oder er zerstört wird'
-  name: '&4Kraftfeldkuppel'
+  name: 'Kraftfeldkuppel'
   stats:
   - '&8⇨ &e⚡ &76000 J/s'
   type:
   - '&7&oMaschine'
 FORCEFIELD_ENGINE:
-  name: '&fKraftfeldmotor'
+  name: 'Kraftfeldmotor'
   type:
   - '&7&oRohstoff'
 FORCEFIELD_STABILIZER:
-  name: '&fKraftfeldstabilisator'
+  name: 'Kraftfeldstabilisator'
   type:
   - '&7&oRohstoff'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7Ein immaterieller Block.'
-  name: '&fGeisterblock: &6%material%'
+  name: 'Geisterblock (%material%)'
   type:
   - '&7&oGadget'
 GHOST_BLOCK_REMOVER:
-  name: '&eGeisterblock-Entferner'
+  name: 'Geisterblock-Entferner'
   type:
   - '&7&oWerkzeug'
   usage:
   - '&7Rechtsklick, um einen Geisterblock zu entfernen.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cSpawn-Ei des Kopflosen Reiters'
+  name: 'Spawn-Ei des Kopflosen Reiters'
   type:
   - '&7&oSonstiges'
 HEALING_BOW:
   description:
   - '&8Endlich eine Unterstützungswaffe.'
-  name: '&4Heilbogen'
+  name: 'Heilbogen'
   stats:
   - '&cHeilung II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Herstellungsmaterial'
-  name: '&fRahmen für Aquatischen Helm'
+  name: 'Rahmen für Aquatischen Helm'
   type:
   - '&7&oRohstoff'
 HUMAN_SKULL:
-  name: '&cMenschenschädel'
+  name: 'Menschenschädel'
   type:
   - '&7&oRohstoff'
 IMPROVEMENT_CORE:
   description:
   - '&7Kombiniere ihn in der Verbesserungsschmiede mit einem Werkzeug, um es zu verbessern.'
-  name: '&aVerbesserungskern'
+  name: 'Verbesserungskern'
   type:
   - '&7&oRohstoff'
 IMPROVEMENT_FORGE:
   description:
   - '&7Zum Verbessern von Slimefun-Werkzeugen, -Waffen und -Rüstungen.'
-  name: '&bVerbesserungsschmiede'
+  name: 'Verbesserungsschmiede'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMaschine'
 LIGHT_BOOTS:
-  name: '&eLeichte Stiefel'
+  name: 'Leichte Stiefel'
   stats:
   - '&7Sprungkraft I'
   - '&7Geschwindigkeit I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Herstellungsmaterial'
-  name: '&fRahmen für Leichte Stiefel'
+  name: 'Rahmen für Leichte Stiefel'
   type:
   - '&7&oRohstoff'
 MAGIC_LUMP_4:
-  name: '&6Magischer Klumpen &7- &eIV'
+  name: 'Magischer Klumpen IV'
   stats:
   - '&c&oStufe: IV'
   type:
   - '&7&oRohstoff'
 MAGIC_LUMP_5:
-  name: '&6Magischer Klumpen &7- &eV'
+  name: 'Magischer Klumpen V'
   stats:
   - '&c&oStufe: V'
   type:
   - '&7&oRohstoff'
 MAGMA_ESSENCE:
-  name: '&cMagma-Essenz'
+  name: 'Magma-Essenz'
   type:
   - '&7&oRohstoff'
 NUCLEAR_SALT:
-  name: '&aNuklearsalz'
+  name: 'Nuklearsalz'
   stats:
   - '&a☢&7 Strahlungslevel: &cSEHR HOCH'
   type:
   - '&7&oRohstoff'
 PARROT_FEATHER:
-  name: '&aPapageienfeder'
+  name: 'Papageienfeder'
   type:
   - '&7&oRohstoff'
 PIXIE_DUST:
-  name: '&eElfenstaub'
+  name: 'Elfenstaub'
   stats:
   - '&7Stärke IV'
   type:
   - '&7&oNahrung'
 PIXIE_QUEEN_HEART:
-  name: '&4Herz der Elfenkönigin'
+  name: 'Herz der Elfenkönigin'
   type:
   - '&7&oRohstoff'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aSpawn-Ei der Elfenkönigin'
+  name: 'Spawn-Ei der Elfenkönigin'
   type:
   - '&7&oSonstiges'
 POLAR_FOX_HIDE:
-  name: '&fPolarfuchsfell'
+  name: 'Polarfuchsfell'
   type:
   - '&7&oRohstoff'
 POSEIDONS_BLESSING:
-  name: '&bPoseidons Segen'
+  name: 'Poseidons Segen'
   type:
   - '&7&oRohstoff'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Kann besondere Gegenstände fangen.'
-  name: '&bPoseidons Angel'
+  name: 'Poseidons Angel'
   stats:
   - '&7Poseidons Segen'
   type:
   - '&7&oWerkzeug'
 POSITION_SELECTOR:
-  name: '&ePositionswähler'
+  name: 'Positionswähler'
   stats:
   - '&8⇨ &e⚡ &7200 J Puffer'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Zum Mischen von Tränken.'
-  name: '&bTrankmischer'
+  name: 'Trankmischer'
   stats:
   - '&8⇨ &e⚡ &728 J/s'
   type:
   - '&7&oMaschine'
 PURE_BONE_DUST:
-  name: '&bReiner Knochenstaub'
+  name: 'Reiner Knochenstaub'
   type:
   - '&7&oRohstoff'
 PURIFIED_BONE:
-  name: '&bGereinigter Knochen'
+  name: 'Gereinigter Knochen'
   type:
   - '&7&oRohstoff'
 REINFORCED_STRING:
-  name: '&bVerstärkter Faden'
+  name: 'Verstärkter Faden'
   type:
   - '&7&oRohstoff'
 REMOTE_CONTROLLER:
   description:
   - '&7Ermöglicht es dir, deine Kraftfeldkuppel aus der Ferne zu steuern.'
-  name: '&cFernsteuerung'
+  name: 'Fernsteuerung'
   stats:
   - '&8⇨ &e⚡ &71000 J Puffer'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Binde sie mit Shift + Rechtsklick.'
 RESISTANT_CHESTPLATE:
-  name: '&aWiderstandsfähiger Brustpanzer'
+  name: 'Widerstandsfähiger Brustpanzer'
   stats:
   - '&7Resistenz I'
   - '&7Regeneration I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Herstellungsmaterial'
-  name: '&fRahmen für Widerstandsfähigen Brustpanzer'
+  name: 'Rahmen für Widerstandsfähigen Brustpanzer'
   type:
   - '&7&oRohstoff'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Wird als Teil des Opferaltars verwendet.'
-  name: '&fOpfer-Schwarzsteinziegel'
+  name: 'Opfer-Schwarzsteinziegel'
   type:
   - '&7&oMaschine'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Wird als Teil des Opferaltars verwendet.'
-  name: '&fOpfer-Schwarzsteinziegeltreppe'
+  name: 'Opfer-Schwarzsteinziegeltreppe'
   type:
   - '&7&oMaschine'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Wird als Teil des Opferaltars verwendet.'
-  name: '&fOpfer-Schwarzsteinziegelmauer'
+  name: 'Opfer-Schwarzsteinziegelmauer'
   type:
   - '&7&oMaschine'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Wird als Teil des Opferaltars verwendet.'
-  name: '&fOpfermatte'
+  name: 'Opfermatte'
   type:
   - '&7&oMaschine'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Wird als Teil des Opferaltars verwendet.'
-  name: '&fOpfer-Seelenfackel'
+  name: 'Opfer-Seelenfackel'
   type:
   - '&7&oMaschine'
 SPONGE_WAND:
-  name: '&eSchwammstab'
+  name: 'Schwammstab'
   stats:
   - '&8⇨ &e⚡ &72000 J Puffer'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7Ein stabiles Material.'
-  name: '&bStabilisierter Glühender Block'
+  name: 'Stabilisierter Glühender Block'
   type:
   - '&7&oRohstoff'
 SWEETENED_SWEET_INGOT:
-  name: '&eGesüßter Süßer Barren'
+  name: 'Gesüßter Süßer Barren'
   type:
   - '&7&oRohstoff'
 SWEET_INGOT:
-  name: '&eSüßer Barren'
+  name: 'Süßer Barren'
   type:
   - '&7&oRohstoff'
 TROPICAL_FISH_SCALE:
-  name: '&bTropenfischschuppe'
+  name: 'Tropenfischschuppe'
   type:
   - '&7&oRohstoff'
 UNBREAKABLE_RUNE:
-  name: '&7Antike Rune &8&l[&2&lUnzerbrechlich&8&l]'
+  name: 'Antike Rune (Unzerbrechlich)'
   type:
   - '&7&oSonstiges'
   usage:
   - '&eWirf diese Rune auf einen fallengelassenen Gegenstand, um'
   - '&eihn &2unzerbrechlich zu machen'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cUnheiliger Witherskelett-Knochen'
+  name: 'Unheiliger Witherskelett-Knochen'
   type:
   - '&7&oRohstoff'
 VILE_PUMPKIN:
-  name: '&cAbscheulicher Kürbis'
+  name: 'Abscheulicher Kürbis'
   type:
   - '&7&oRohstoff'
 VILE_SEEDS:
-  name: '&cAbscheuliche Samen'
+  name: 'Abscheuliche Samen'
   stats:
   - '&7Extraherzen V'
   type:
   - '&7&oNahrung'
 WIRELESS_TRANSMITTER:
-  name: '&fKabelloser Sender'
+  name: 'Kabelloser Sender'
   type:
   - '&7&oRohstoff'

@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eAcri Arcum'
+  name: 'Acri Arcum'
   stats:
   - '&7Vahinko III'
   - '&7Haarniskan lävistys II'
   type:
   - '&7&oAse'
 AQUATIC_HELMET:
-  name: '&bVesikypärä'
+  name: 'Vesikypärä'
   stats:
   - '&7Vedenalainen hengitys'
   - '&7Pimeänäkö'
   type:
   - '&7&oPanssari'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bVesinetheriittiharkko'
+  name: 'Vesinetheriittiharkko'
   type:
   - '&7&oResurssi'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Poistaa piikit makeamarjapensaista.'
-  name: '&eMakeamarjapensaan leikkuri'
+  name: 'Makeamarjapensaan leikkuri'
   type:
   - '&7&oTyökalu'
 BLOOD:
-  name: '&cVeri'
+  name: 'Veri'
   type:
   - '&7&oResurssi'
 BLOOD_INFUSED_SKULL:
-  name: '&cVeren kyllästämä kallo'
+  name: 'Veren kyllästämä kallo'
   type:
   - '&7&oResurssi'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Tukee 2.5x nopeutta.'
-  name: '&fTehostettu aktivointikisko'
+  name: 'Tehostettu aktivointikisko'
   type:
   - '&7&oKone'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Tukee 2.5x nopeutta.'
-  name: '&fTehostettu tunnistuskisko'
+  name: 'Tehostettu tunnistuskisko'
   type:
   - '&7&oKone'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Tukee 2.5x nopeutta.'
-  name: '&fTehostettu virroitettu kisko'
+  name: 'Tehostettu virroitettu kisko'
   type:
   - '&7&oKone'
 BOOSTED_RAIL:
   description:
   - '&7Tukee 2.5x nopeutta.'
-  name: '&fTehostettu kisko'
+  name: 'Tehostettu kisko'
   type:
   - '&7&oKone'
 BUCKET_OF_BLOOD:
-  name: '&cVerisanko'
+  name: 'Verisanko'
   type:
   - '&7&oResurssi'
 CELESTIAL_SHARD:
   description:
   - '&7Valmistusmateriaali'
   - '&7Nollaa tehtävän, kun se heitetään alttariin...'
-  name: '&eTaivaallinen siru'
+  name: 'Taivaallinen siru'
   type:
   - '&7&oResurssi'
 CELESTIAL_SWORD:
-  name: '&eTaivaallinen miekka'
+  name: 'Taivaallinen miekka'
   stats:
   - '&7Jumalallinen isku II'
   - '&7Haarniskan läpäisy V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Pitää lohkon ladattuna.'
-  name: '&bLohkonlataaja'
+  name: 'Lohkonlataaja'
   type:
   - '&7&oKone'
 COMPRESSED_SPONGE:
-  name: '&fPuristettu sieni'
+  name: 'Puristettu sieni'
   type:
   - '&7&oResurssi'
 CURSED_RABBIT_PAW:
-  name: '&cKirottu jäniksen jalka'
+  name: 'Kirottu jäniksen jalka'
   type:
   - '&7&oResurssi'
 CURSED_SHARD:
   description:
   - '&7Valmistusmateriaali'
   - '&7Nollaa tehtävän, kun se heitetään alttariin...'
-  name: '&cKirottu siru'
+  name: 'Kirottu siru'
   type:
   - '&7&oResurssi'
 CURSED_SWORD:
   description:
   - '&7Sekoittaa viholliset. Kasvattaa vahinkoa.'
   - '&7Voi vaikuttaa kielteisesti kantajaan.'
-  name: '&cKirottu miekka'
+  name: 'Kirottu miekka'
   stats:
   - '&7Elämänimu I'
   - '&7Haarniskan läpäisy I'
   type:
   - '&7&oAse'
 DAMIENIUM:
-  name: '&aDamienium'
+  name: 'Damienium'
   type:
   - '&7&oResurssi'
 DEMONIC_INGOT:
-  name: '&cDemoninen harkko'
+  name: 'Demoninen harkko'
   type:
   - '&7&oResurssi'
 DEMONIC_PLATE:
-  name: '&cDemoninen levy'
+  name: 'Demoninen levy'
   type:
   - '&7&oResurssi'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Luo tulimeri.'
-  name: '&4Sähköinen tulisauva'
+  name: 'Sähköinen tulisauva'
   stats:
   - '&8⇨ &e⚡ &7100 J puskuri'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Tulta, tulta, tulta!'
-  name: '&4Sähköinen tulisauva &7- &eII'
+  name: 'Sähköinen tulisauva II'
   stats:
   - '&8⇨ &e⚡ &7200 J puskuri'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Jalostaa kultapölyn kultaharkoiksi.'
-  name: '&bSähköinen kultajalostamo'
+  name: 'Sähköinen kultajalostamo'
   stats:
   - '&8⇨ &e⚡ &736 J/s'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Matkaa tuulen mukana.'
-  name: '&bSähköinen tuulisauva'
+  name: 'Sähköinen tuulisauva'
   stats:
   - '&8⇨ &e⚡ &7100 J puskuri'
   type:
   - '&7&oTyökalu'
 ELUCIDATOR:
-  name: '&bElucidator'
+  name: 'Elucidator'
   stats:
   - '&7Vahinko III'
   - '&7Elämänimu II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oAse'
 EQUANIMOUS_GEM:
-  name: '&aTyyni jalokivi'
+  name: 'Tyyni jalokivi'
   type:
   - '&7&oResurssi'
 FIERY_LEGGINGS:
-  name: '&cTuliset housut'
+  name: 'Tuliset housut'
   stats:
   - '&7Tuliaura II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Valmistusmateriaali'
-  name: '&fTulisten housujen runko'
+  name: 'Tulisten housujen runko'
   type:
   - '&7&oResurssi'
 FILL_WAND:
-  name: '&eTäyttösauva'
+  name: 'Täyttösauva'
   stats:
   - '&8⇨ &e⚡ &71000 J puskuri'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Virroitettuna luo suojaavan esteen'
   - '&7jonka säde on 32 palikkaa.'
   - '&7Palautuu, kun virta katkeaa tai se rikotaan'
-  name: '&4Voimakenttäkupoli'
+  name: 'Voimakenttäkupoli'
   stats:
   - '&8⇨ &e⚡ &76000 J/s'
   type:
   - '&7&oKone'
 FORCEFIELD_ENGINE:
-  name: '&fVoimakenttämoottori'
+  name: 'Voimakenttämoottori'
   type:
   - '&7&oResurssi'
 FORCEFIELD_STABILIZER:
-  name: '&fVoimakenttävakain'
+  name: 'Voimakenttävakain'
   type:
   - '&7&oResurssi'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7Aineeton palikka.'
-  name: '&fHaamupalikka: &6%material%'
+  name: 'Haamupalikka (%material%)'
   type:
   - '&7&oGadgetti'
 GHOST_BLOCK_REMOVER:
-  name: '&eHaamupalikan poistaja'
+  name: 'Haamupalikan poistaja'
   type:
   - '&7&oTyökalu'
   usage:
   - '&7Napsauta oikealla poistaaksesi haamupalikan.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cPäättömän ratsumiehen kutsumuna'
+  name: 'Päättömän ratsumiehen kutsumuna'
   type:
   - '&7&oSekalainen'
 HEALING_BOW:
   description:
   - '&8Vihdoin tukiase.'
-  name: '&4Parantava jousi'
+  name: 'Parantava jousi'
   stats:
   - '&cParannus II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Valmistusmateriaali'
-  name: '&fVesikypärän runko'
+  name: 'Vesikypärän runko'
   type:
   - '&7&oResurssi'
 HUMAN_SKULL:
-  name: '&cIhmisen kallo'
+  name: 'Ihmisen kallo'
   type:
   - '&7&oResurssi'
 IMPROVEMENT_CORE:
   description:
   - '&7Yhdistä se työkaluun parannuspajassa parantaaksesi sitä.'
-  name: '&aParannusydin'
+  name: 'Parannusydin'
   type:
   - '&7&oResurssi'
 IMPROVEMENT_FORGE:
   description:
   - '&7Käytetään Slimefunin työkalujen, aseiden ja haarniskojen parantamiseen.'
-  name: '&bParannuspaja'
+  name: 'Parannuspaja'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oKone'
 LIGHT_BOOTS:
-  name: '&eKevyet saappaat'
+  name: 'Kevyet saappaat'
   stats:
   - '&7Hyppy I'
   - '&7Nopeus I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Valmistusmateriaali'
-  name: '&fKevyiden saappaiden runko'
+  name: 'Kevyiden saappaiden runko'
   type:
   - '&7&oResurssi'
 MAGIC_LUMP_4:
-  name: '&6Maaginen kappale &7- &eIV'
+  name: 'Maaginen kappale IV'
   stats:
   - '&c&oTaso: IV'
   type:
   - '&7&oResurssi'
 MAGIC_LUMP_5:
-  name: '&6Maaginen kappale &7- &eV'
+  name: 'Maaginen kappale V'
   stats:
   - '&c&oTaso: V'
   type:
   - '&7&oResurssi'
 MAGMA_ESSENCE:
-  name: '&cMagmaessenssi'
+  name: 'Magmaessenssi'
   type:
   - '&7&oResurssi'
 NUCLEAR_SALT:
-  name: '&aYdinsuola'
+  name: 'Ydinsuola'
   stats:
   - '&a☢&7 Säteilytaso: &cERITTÄIN KORKEA'
   type:
   - '&7&oResurssi'
 PARROT_FEATHER:
-  name: '&aPapukaijan sulka'
+  name: 'Papukaijan sulka'
   type:
   - '&7&oResurssi'
 PIXIE_DUST:
-  name: '&eKeijupöly'
+  name: 'Keijupöly'
   stats:
   - '&7Voima IV'
   type:
   - '&7&oRuoka'
 PIXIE_QUEEN_HEART:
-  name: '&4Keijukuningattaren sydän'
+  name: 'Keijukuningattaren sydän'
   type:
   - '&7&oResurssi'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aKeijukuningattaren kutsumuna'
+  name: 'Keijukuningattaren kutsumuna'
   type:
   - '&7&oSekalainen'
 POLAR_FOX_HIDE:
-  name: '&fNapaketun nahka'
+  name: 'Napaketun nahka'
   type:
   - '&7&oResurssi'
 POSEIDONS_BLESSING:
-  name: '&bPoseidonin siunaus'
+  name: 'Poseidonin siunaus'
   type:
   - '&7&oResurssi'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Voi pyydystää erikoisesineitä.'
-  name: '&bPoseidonin vapa'
+  name: 'Poseidonin vapa'
   stats:
   - '&7Poseidonin siunaus'
   type:
   - '&7&oTyökalu'
 POSITION_SELECTOR:
-  name: '&eSijainnin valitsin'
+  name: 'Sijainnin valitsin'
   stats:
   - '&8⇨ &e⚡ &7200 J puskuri'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Käytetään juomien sekoittamiseen.'
-  name: '&bJuomasekoitin'
+  name: 'Juomasekoitin'
   stats:
   - '&8⇨ &e⚡ &728 J/s'
   type:
   - '&7&oKone'
 PURE_BONE_DUST:
-  name: '&bPuhdas luupöly'
+  name: 'Puhdas luupöly'
   type:
   - '&7&oResurssi'
 PURIFIED_BONE:
-  name: '&bPuhdistettu luu'
+  name: 'Puhdistettu luu'
   type:
   - '&7&oResurssi'
 REINFORCED_STRING:
-  name: '&bVahvistettu lanka'
+  name: 'Vahvistettu lanka'
   type:
   - '&7&oResurssi'
 REMOTE_CONTROLLER:
   description:
   - '&7Mahdollistaa voimakenttäkupolin ohjaamisen etäältä.'
-  name: '&cKaukosäädin'
+  name: 'Kaukosäädin'
   stats:
   - '&8⇨ &e⚡ &71000 J puskuri'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Sido se Shift + oikealla napsautuksella.'
 RESISTANT_CHESTPLATE:
-  name: '&aVastustuskykyinen rintapanssari'
+  name: 'Vastustuskykyinen rintapanssari'
   stats:
   - '&7Vastustuskyky I'
   - '&7Uusiutuminen I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Valmistusmateriaali'
-  name: '&fVastustuskykyisen rintapanssarin runko'
+  name: 'Vastustuskykyisen rintapanssarin runko'
   type:
   - '&7&oResurssi'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Käytetään uhrialttarin osana.'
-  name: '&fUhrimustakivitiilet'
+  name: 'Uhrimustakivitiilet'
   type:
   - '&7&oKone'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Käytetään uhrialttarin osana.'
-  name: '&fUhrimustakivitiiliportaat'
+  name: 'Uhrimustakivitiiliportaat'
   type:
   - '&7&oKone'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Käytetään uhrialttarin osana.'
-  name: '&fUhrimustakivitiilimuuri'
+  name: 'Uhrimustakivitiilimuuri'
   type:
   - '&7&oKone'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Käytetään uhrialttarin osana.'
-  name: '&fUhrimatto'
+  name: 'Uhrimatto'
   type:
   - '&7&oKone'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Käytetään uhrialttarin osana.'
-  name: '&fUhrisielusoihtu'
+  name: 'Uhrisielusoihtu'
   type:
   - '&7&oKone'
 SPONGE_WAND:
-  name: '&eSienisauva'
+  name: 'Sienisauva'
   stats:
   - '&8⇨ &e⚡ &72000 J puskuri'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7Vakaa materiaali.'
-  name: '&bVakautettu polttava palikka'
+  name: 'Vakautettu polttava palikka'
   type:
   - '&7&oResurssi'
 SWEETENED_SWEET_INGOT:
-  name: '&eMakeutettu makea harkko'
+  name: 'Makeutettu makea harkko'
   type:
   - '&7&oResurssi'
 SWEET_INGOT:
-  name: '&eMakea harkko'
+  name: 'Makea harkko'
   type:
   - '&7&oResurssi'
 TROPICAL_FISH_SCALE:
-  name: '&bTrooppisen kalan suomu'
+  name: 'Trooppisen kalan suomu'
   type:
   - '&7&oResurssi'
 UNBREAKABLE_RUNE:
-  name: '&7Muinainen riimu &8&l[&2&lRikkoutumaton&8&l]'
+  name: 'Muinainen riimu (Rikkoutumaton)'
   type:
   - '&7&oSekalainen'
   usage:
   - '&ePudota tämä riimu pudotetun esineen päälle'
   - '&etehdäksesi siitä &2rikkoutumattoman'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cEpäpyhä Wither-luurangon luu'
+  name: 'Epäpyhä Wither-luurangon luu'
   type:
   - '&7&oResurssi'
 VILE_PUMPKIN:
-  name: '&cIljettävä kurpitsa'
+  name: 'Iljettävä kurpitsa'
   type:
   - '&7&oResurssi'
 VILE_SEEDS:
-  name: '&cIljettävät siemenet'
+  name: 'Iljettävät siemenet'
   stats:
   - '&7Terveystehostus V'
   type:
   - '&7&oRuoka'
 WIRELESS_TRANSMITTER:
-  name: '&fLangaton lähetin'
+  name: 'Langaton lähetin'
   type:
   - '&7&oResurssi'

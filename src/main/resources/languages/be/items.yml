@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eАкры Аркум'
+  name: 'Акры Аркум'
   stats:
   - '&7Шкода III'
   - '&7Пранікненне праз браню II'
   type:
   - '&7&oЗброя'
 AQUATIC_HELMET:
-  name: '&bВодны шлем'
+  name: 'Водны шлем'
   stats:
   - '&7Воднае дыханне'
   - '&7Начны зрок'
   type:
   - '&7&oБраня'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bВодны незерытавы злітак'
+  name: 'Водны незерытавы злітак'
   type:
   - '&7&oРэсурс'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Здымае калючкі з кустоў салодкіх ягад.'
-  name: '&eАбразальнік кустоў салодкіх ягад'
+  name: 'Абразальнік кустоў салодкіх ягад'
   type:
   - '&7&oІнструмент'
 BLOOD:
-  name: '&cКроў'
+  name: 'Кроў'
   type:
   - '&7&oРэсурс'
 BLOOD_INFUSED_SKULL:
-  name: '&cЧэрап, насычаны крывёй'
+  name: 'Чэрап, насычаны крывёй'
   type:
   - '&7&oРэсурс'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Падтрымлівае 2.5x хуткасць.'
-  name: '&fПаскораная рэйка-актыватар'
+  name: 'Паскораная рэйка-актыватар'
   type:
   - '&7&oМашына'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Падтрымлівае 2.5x хуткасць.'
-  name: '&fПаскораная дэтэктарная рэйка'
+  name: 'Паскораная дэтэктарная рэйка'
   type:
   - '&7&oМашына'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Падтрымлівае 2.5x хуткасць.'
-  name: '&fПаскораная сілкаваная рэйка'
+  name: 'Паскораная сілкаваная рэйка'
   type:
   - '&7&oМашына'
 BOOSTED_RAIL:
   description:
   - '&7Падтрымлівае 2.5x хуткасць.'
-  name: '&fПаскораная рэйка'
+  name: 'Паскораная рэйка'
   type:
   - '&7&oМашына'
 BUCKET_OF_BLOOD:
-  name: '&cВядро крыві'
+  name: 'Вядро крыві'
   type:
   - '&7&oРэсурс'
 CELESTIAL_SHARD:
   description:
   - '&7Матэрыял для крафту'
   - '&7Скіне заданне, калі кінуць яго ў Алтар...'
-  name: '&eНябесны асколак'
+  name: 'Нябесны асколак'
   type:
   - '&7&oРэсурс'
 CELESTIAL_SWORD:
-  name: '&eНябесны меч'
+  name: 'Нябесны меч'
   stats:
   - '&7Боская кара II'
   - '&7Прабіццё брані V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Трымае чанк загружаным.'
-  name: '&bЗагрузчык чанкаў'
+  name: 'Загрузчык чанкаў'
   type:
   - '&7&oМашына'
 COMPRESSED_SPONGE:
-  name: '&fСціснутая губка'
+  name: 'Сціснутая губка'
   type:
   - '&7&oРэсурс'
 CURSED_RABBIT_PAW:
-  name: '&cПраклятая трусіная лапка'
+  name: 'Праклятая трусіная лапка'
   type:
   - '&7&oРэсурс'
 CURSED_SHARD:
   description:
   - '&7Матэрыял для крафту'
   - '&7Скіне заданне, калі кінуць яго ў Алтар...'
-  name: '&cПракляты асколак'
+  name: 'Пракляты асколак'
   type:
   - '&7&oРэсурс'
 CURSED_SWORD:
   description:
   - '&7Збівае з толку ворагаў. Павялічвае шкоду.'
   - '&7Можа негатыўна ўплываць на ўладальніка.'
-  name: '&cПракляты меч'
+  name: 'Пракляты меч'
   stats:
   - '&7Крадзеж жыцця I'
   - '&7Прабіццё брані I'
   type:
   - '&7&oЗброя'
 DAMIENIUM:
-  name: '&aДаменій'
+  name: 'Даменій'
   type:
   - '&7&oРэсурс'
 DEMONIC_INGOT:
-  name: '&cДэманічны злітак'
+  name: 'Дэманічны злітак'
   type:
   - '&7&oРэсурс'
 DEMONIC_PLATE:
-  name: '&cДэманічная пласціна'
+  name: 'Дэманічная пласціна'
   type:
   - '&7&oРэсурс'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Стварыце пекла.'
-  name: '&4Электрычны посах агню'
+  name: 'Электрычны посах агню'
   stats:
   - '&8⇨ &e⚡ &7100 Дж буфер'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Агонь, агонь, агонь!'
-  name: '&4Электрычны посах агню &7- &eII'
+  name: 'Электрычны посах агню II'
   stats:
   - '&8⇨ &e⚡ &7200 Дж буфер'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Ачышчае залаты пыл да залатых зліткаў.'
-  name: '&bЭлектрычная ачышчальня золата'
+  name: 'Электрычная ачышчальня золата'
   stats:
   - '&8⇨ &e⚡ &736 Дж/с'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Ляціце на ветры.'
-  name: '&bЭлектрычны посах ветру'
+  name: 'Электрычны посах ветру'
   stats:
   - '&8⇨ &e⚡ &7100 Дж буфер'
   type:
   - '&7&oІнструмент'
 ELUCIDATOR:
-  name: '&bЭлюсідатар'
+  name: 'Элюсідатар'
   stats:
   - '&7Шкода III'
   - '&7Крадзеж жыцця II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oЗброя'
 EQUANIMOUS_GEM:
-  name: '&aРаўнаважны самацвет'
+  name: 'Раўнаважны самацвет'
   type:
   - '&7&oРэсурс'
 FIERY_LEGGINGS:
-  name: '&cВогненныя штаны'
+  name: 'Вогненныя штаны'
   stats:
   - '&7Вогненная аўра II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Матэрыял для крафту'
-  name: '&fКаркас вогненных штаноў'
+  name: 'Каркас вогненных штаноў'
   type:
   - '&7&oРэсурс'
 FILL_WAND:
-  name: '&eЖазло запаўнення'
+  name: 'Жазло запаўнення'
   stats:
   - '&8⇨ &e⚡ &71000 Дж буфер'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Пры сілкаванні стварае ахоўны бар''ер'
   - '&7радыусам 32 блокі.'
   - '&7Вернецца назад пры адключэнні ці разбурэнні'
-  name: '&4Купал сілавога поля'
+  name: 'Купал сілавога поля'
   stats:
   - '&8⇨ &e⚡ &76000 Дж/с'
   type:
   - '&7&oМашына'
 FORCEFIELD_ENGINE:
-  name: '&fРухавік сілавога поля'
+  name: 'Рухавік сілавога поля'
   type:
   - '&7&oРэсурс'
 FORCEFIELD_STABILIZER:
-  name: '&fСтабілізатар сілавога поля'
+  name: 'Стабілізатар сілавога поля'
   type:
   - '&7&oРэсурс'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7Нематэрыяльны блок.'
-  name: '&fБлок-прывід: &6%material%'
+  name: 'Блок-прывід (%material%)'
   type:
   - '&7&oПрылада'
 GHOST_BLOCK_REMOVER:
-  name: '&eВыдаляльнік блокаў-прывідаў'
+  name: 'Выдаляльнік блокаў-прывідаў'
   type:
   - '&7&oІнструмент'
   usage:
   - '&7Правы клік, каб выдаліць блок-прывід.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cЯйка з''яўлення безгаловага вершніка'
+  name: 'Яйка з''яўлення безгаловага вершніка'
   type:
   - '&7&oРознае'
 HEALING_BOW:
   description:
   - '&8Нарэшце зброя падтрымкі.'
-  name: '&4Лук лячэння'
+  name: 'Лук лячэння'
   stats:
   - '&cЛячэнне II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Матэрыял для крафту'
-  name: '&fКаркас воднага шлема'
+  name: 'Каркас воднага шлема'
   type:
   - '&7&oРэсурс'
 HUMAN_SKULL:
-  name: '&cЧалавечы чэрап'
+  name: 'Чалавечы чэрап'
   type:
   - '&7&oРэсурс'
 IMPROVEMENT_CORE:
   description:
   - '&7Спалучыце яго з інструментам у Кузні паляпшэння, каб палепшыць яго.'
-  name: '&aЯдро паляпшэння'
+  name: 'Ядро паляпшэння'
   type:
   - '&7&oРэсурс'
 IMPROVEMENT_FORGE:
   description:
   - '&7Выкарыстоўваецца, каб паляпшаць інструменты, зброю і браню Slimefun.'
-  name: '&bКузня паляпшэння'
+  name: 'Кузня паляпшэння'
   stats:
   - '&8⇨ &e⚡ &7128 Дж/с'
   type:
   - '&7&oМашына'
 LIGHT_BOOTS:
-  name: '&eЛёгкія боты'
+  name: 'Лёгкія боты'
   stats:
   - '&7Скачок I'
   - '&7Хуткасць I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Матэрыял для крафту'
-  name: '&fКаркас лёгкіх ботаў'
+  name: 'Каркас лёгкіх ботаў'
   type:
   - '&7&oРэсурс'
 MAGIC_LUMP_4:
-  name: '&6Магічная грудка &7- &eIV'
+  name: 'Магічная грудка IV'
   stats:
   - '&c&oУзровень: IV'
   type:
   - '&7&oРэсурс'
 MAGIC_LUMP_5:
-  name: '&6Магічная грудка &7- &eV'
+  name: 'Магічная грудка V'
   stats:
   - '&c&oУзровень: V'
   type:
   - '&7&oРэсурс'
 MAGMA_ESSENCE:
-  name: '&cМагмавая эсэнцыя'
+  name: 'Магмавая эсэнцыя'
   type:
   - '&7&oРэсурс'
 NUCLEAR_SALT:
-  name: '&aЯдзерная соль'
+  name: 'Ядзерная соль'
   stats:
   - '&a☢&7 Узровень радыяцыі: &cВЕЛЬМІ ВЫСОКІ'
   type:
   - '&7&oРэсурс'
 PARROT_FEATHER:
-  name: '&aПяро папугая'
+  name: 'Пяро папугая'
   type:
   - '&7&oРэсурс'
 PIXIE_DUST:
-  name: '&eПыл піксі'
+  name: 'Пыл піксі'
   stats:
   - '&7Сіла IV'
   type:
   - '&7&oЕжа'
 PIXIE_QUEEN_HEART:
-  name: '&4Сэрца каралевы піксі'
+  name: 'Сэрца каралевы піксі'
   type:
   - '&7&oРэсурс'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aЯйка з''яўлення каралевы піксі'
+  name: 'Яйка з''яўлення каралевы піксі'
   type:
   - '&7&oРознае'
 POLAR_FOX_HIDE:
-  name: '&fШкура палярнага ліса'
+  name: 'Шкура палярнага ліса'
   type:
   - '&7&oРэсурс'
 POSEIDONS_BLESSING:
-  name: '&bДабраславенне Пасейдона'
+  name: 'Дабраславенне Пасейдона'
   type:
   - '&7&oРэсурс'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Можа лавіць адмысловыя прадметы.'
-  name: '&bВудачка Пасейдона'
+  name: 'Вудачка Пасейдона'
   stats:
   - '&7Дабраславенне Пасейдона'
   type:
   - '&7&oІнструмент'
 POSITION_SELECTOR:
-  name: '&eВыбіральнік пазіцый'
+  name: 'Выбіральнік пазіцый'
   stats:
   - '&8⇨ &e⚡ &7200 Дж буфер'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Выкарыстоўваецца, каб змешваць зеллі.'
-  name: '&bЗмешвальнік зелляў'
+  name: 'Змешвальнік зелляў'
   stats:
   - '&8⇨ &e⚡ &728 Дж/с'
   type:
   - '&7&oМашына'
 PURE_BONE_DUST:
-  name: '&bЧысты касцяны пыл'
+  name: 'Чысты касцяны пыл'
   type:
   - '&7&oРэсурс'
 PURIFIED_BONE:
-  name: '&bАчышчаная косць'
+  name: 'Ачышчаная косць'
   type:
   - '&7&oРэсурс'
 REINFORCED_STRING:
-  name: '&bУзмоцненая нітка'
+  name: 'Узмоцненая нітка'
   type:
   - '&7&oРэсурс'
 REMOTE_CONTROLLER:
   description:
   - '&7Дазваляе кіраваць Купалам сілавога поля на адлегласці.'
-  name: '&cПульт дыстанцыйнага кіравання'
+  name: 'Пульт дыстанцыйнага кіравання'
   stats:
   - '&8⇨ &e⚡ &71000 Дж буфер'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Прывяжыце яго праз Shift + правы клік.'
 RESISTANT_CHESTPLATE:
-  name: '&aУстойлівы нагруднік'
+  name: 'Устойлівы нагруднік'
   stats:
   - '&7Супраціўленне I'
   - '&7Рэгенерацыя I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Матэрыял для крафту'
-  name: '&fКаркас устойлівага нагрудніка'
+  name: 'Каркас устойлівага нагрудніка'
   type:
   - '&7&oРэсурс'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Выкарыстоўваецца як частка Ахвярнага алтара.'
-  name: '&fАхвярная цэгла з чорнага каменю'
+  name: 'Ахвярная цэгла з чорнага каменю'
   type:
   - '&7&oМашына'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Выкарыстоўваецца як частка Ахвярнага алтара.'
-  name: '&fПрыступкі з ахвярнай цэглы чорнага каменю'
+  name: 'Прыступкі з ахвярнай цэглы чорнага каменю'
   type:
   - '&7&oМашына'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Выкарыстоўваецца як частка Ахвярнага алтара.'
-  name: '&fМур з ахвярнай цэглы чорнага каменю'
+  name: 'Мур з ахвярнай цэглы чорнага каменю'
   type:
   - '&7&oМашына'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Выкарыстоўваецца як частка Ахвярнага алтара.'
-  name: '&fАхвярны дыван'
+  name: 'Ахвярны дыван'
   type:
   - '&7&oМашына'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Выкарыстоўваецца як частка Ахвярнага алтара.'
-  name: '&fАхвярная душавая паходня'
+  name: 'Ахвярная душавая паходня'
   type:
   - '&7&oМашына'
 SPONGE_WAND:
-  name: '&eЖазло губкі'
+  name: 'Жазло губкі'
   stats:
   - '&8⇨ &e⚡ &72000 Дж буфер'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7Стабільны матэрыял.'
-  name: '&bСтабілізаваны пякучы блок'
+  name: 'Стабілізаваны пякучы блок'
   type:
   - '&7&oРэсурс'
 SWEETENED_SWEET_INGOT:
-  name: '&eПадсалоджаны салодкі злітак'
+  name: 'Падсалоджаны салодкі злітак'
   type:
   - '&7&oРэсурс'
 SWEET_INGOT:
-  name: '&eСалодкі злітак'
+  name: 'Салодкі злітак'
   type:
   - '&7&oРэсурс'
 TROPICAL_FISH_SCALE:
-  name: '&bЛуска трапічнай рыбы'
+  name: 'Луска трапічнай рыбы'
   type:
   - '&7&oРэсурс'
 UNBREAKABLE_RUNE:
-  name: '&7Старажытная руна &8&l[&2&lНязломная&8&l]'
+  name: 'Старажытная руна (Нязломная)'
   type:
   - '&7&oРознае'
   usage:
   - '&eКіньце гэтую руну на выкінуты прадмет, каб'
   - '&eзрабіць яго &2нязломным'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cНячыстая косць візер-шкілета'
+  name: 'Нячыстая косць візер-шкілета'
   type:
   - '&7&oРэсурс'
 VILE_PUMPKIN:
-  name: '&cБрыдкі гарбуз'
+  name: 'Брыдкі гарбуз'
   type:
   - '&7&oРэсурс'
 VILE_SEEDS:
-  name: '&cБрыдкае насенне'
+  name: 'Брыдкае насенне'
   stats:
   - '&7Узмацненне здароўя V'
   type:
   - '&7&oЕжа'
 WIRELESS_TRANSMITTER:
-  name: '&fБесправадны перадатчык'
+  name: 'Бесправадны перадатчык'
   type:
   - '&7&oРэсурс'

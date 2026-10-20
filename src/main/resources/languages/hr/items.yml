@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eAcri Arcum'
+  name: 'Acri Arcum'
   stats:
   - '&7Šteta III'
   - '&7Prodiranje kroz oklop II'
   type:
   - '&7&oOružje'
 AQUATIC_HELMET:
-  name: '&bVodena kaciga'
+  name: 'Vodena kaciga'
   stats:
   - '&7Disanje pod vodom'
   - '&7Noćni vid'
   type:
   - '&7&oOklop'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bVodena netheritna poluga'
+  name: 'Vodena netheritna poluga'
   type:
   - '&7&oResurs'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Uklanja trnje s grmova slatkih bobica.'
-  name: '&eRezač grmova slatkih bobica'
+  name: 'Rezač grmova slatkih bobica'
   type:
   - '&7&oAlat'
 BLOOD:
-  name: '&cKrv'
+  name: 'Krv'
   type:
   - '&7&oResurs'
 BLOOD_INFUSED_SKULL:
-  name: '&cLubanja prožeta krvlju'
+  name: 'Lubanja prožeta krvlju'
   type:
   - '&7&oResurs'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Podržava 2.5x veću brzinu.'
-  name: '&fPojačana aktivacijska tračnica'
+  name: 'Pojačana aktivacijska tračnica'
   type:
   - '&7&oStroj'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Podržava 2.5x veću brzinu.'
-  name: '&fPojačana detektorska tračnica'
+  name: 'Pojačana detektorska tračnica'
   type:
   - '&7&oStroj'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Podržava 2.5x veću brzinu.'
-  name: '&fPojačana napajana tračnica'
+  name: 'Pojačana napajana tračnica'
   type:
   - '&7&oStroj'
 BOOSTED_RAIL:
   description:
   - '&7Podržava 2.5x veću brzinu.'
-  name: '&fPojačana tračnica'
+  name: 'Pojačana tračnica'
   type:
   - '&7&oStroj'
 BUCKET_OF_BLOOD:
-  name: '&cKanta krvi'
+  name: 'Kanta krvi'
   type:
   - '&7&oResurs'
 CELESTIAL_SHARD:
   description:
   - '&7Materijal za izradu'
   - '&7Poništit će zadatak kad se baci u oltar...'
-  name: '&eNebeska krhotina'
+  name: 'Nebeska krhotina'
   type:
   - '&7&oResurs'
 CELESTIAL_SWORD:
-  name: '&eNebeski mač'
+  name: 'Nebeski mač'
   stats:
   - '&7Božanski udar II'
   - '&7Probijanje oklopa V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Drži odsječak učitanim.'
-  name: '&bUčitavač odsječaka'
+  name: 'Učitavač odsječaka'
   type:
   - '&7&oStroj'
 COMPRESSED_SPONGE:
-  name: '&fKomprimirana spužva'
+  name: 'Komprimirana spužva'
   type:
   - '&7&oResurs'
 CURSED_RABBIT_PAW:
-  name: '&cUkleta zečja šapa'
+  name: 'Ukleta zečja šapa'
   type:
   - '&7&oResurs'
 CURSED_SHARD:
   description:
   - '&7Materijal za izradu'
   - '&7Poništit će zadatak kad se baci u oltar...'
-  name: '&cUkleta krhotina'
+  name: 'Ukleta krhotina'
   type:
   - '&7&oResurs'
 CURSED_SWORD:
   description:
   - '&7Zbunjuje neprijatelje. Povećava štetu.'
   - '&7Može negativno djelovati na nositelja.'
-  name: '&cUkleti mač'
+  name: 'Ukleti mač'
   stats:
   - '&7Krađa života I'
   - '&7Probijanje oklopa I'
   type:
   - '&7&oOružje'
 DAMIENIUM:
-  name: '&aDamienium'
+  name: 'Damienium'
   type:
   - '&7&oResurs'
 DEMONIC_INGOT:
-  name: '&cDemonska poluga'
+  name: 'Demonska poluga'
   type:
   - '&7&oResurs'
 DEMONIC_PLATE:
-  name: '&cDemonska ploča'
+  name: 'Demonska ploča'
   type:
   - '&7&oResurs'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Stvori pakao.'
-  name: '&4Električni štap vatre'
+  name: 'Električni štap vatre'
   stats:
   - '&8⇨ &e⚡ &7100 J spremnik'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Vatra, vatra, vatra!'
-  name: '&4Električni štap vatre &7- &eII'
+  name: 'Električni štap vatre II'
   stats:
   - '&8⇨ &e⚡ &7200 J spremnik'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Prerađuje zlatni prah u zlatne poluge.'
-  name: '&bElektrična rafinerija zlata'
+  name: 'Električna rafinerija zlata'
   stats:
   - '&8⇨ &e⚡ &736 J/s'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Jaši na vjetru.'
-  name: '&bElektrični štap vjetra'
+  name: 'Električni štap vjetra'
   stats:
   - '&8⇨ &e⚡ &7100 J spremnik'
   type:
   - '&7&oAlat'
 ELUCIDATOR:
-  name: '&bElucidator'
+  name: 'Elucidator'
   stats:
   - '&7Šteta III'
   - '&7Krađa života II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oOružje'
 EQUANIMOUS_GEM:
-  name: '&aSmireni dragulj'
+  name: 'Smireni dragulj'
   type:
   - '&7&oResurs'
 FIERY_LEGGINGS:
-  name: '&cVatrene hlače'
+  name: 'Vatrene hlače'
   stats:
   - '&7Vatrena aura II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Materijal za izradu'
-  name: '&fOkvir vatrenih hlača'
+  name: 'Okvir vatrenih hlača'
   type:
   - '&7&oResurs'
 FILL_WAND:
-  name: '&eŠtapić za ispunu'
+  name: 'Štapić za ispunu'
   stats:
   - '&8⇨ &e⚡ &71000 J spremnik'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Kad je napajana, stvara zaštitnu barijeru'
   - '&7radijusa od 32 bloka.'
   - '&7Vraća se kad nestane napajanja ili se razbije'
-  name: '&4Kupola silnog polja'
+  name: 'Kupola silnog polja'
   stats:
   - '&8⇨ &e⚡ &76000 J/s'
   type:
   - '&7&oStroj'
 FORCEFIELD_ENGINE:
-  name: '&fMotor silnog polja'
+  name: 'Motor silnog polja'
   type:
   - '&7&oResurs'
 FORCEFIELD_STABILIZER:
-  name: '&fStabilizator silnog polja'
+  name: 'Stabilizator silnog polja'
   type:
   - '&7&oResurs'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7Neopipljiv blok.'
-  name: '&fBlok duh: &6%material%'
+  name: 'Blok duh (%material%)'
   type:
   - '&7&oNaprava'
 GHOST_BLOCK_REMOVER:
-  name: '&eUklanjač blokova duhova'
+  name: 'Uklanjač blokova duhova'
   type:
   - '&7&oAlat'
   usage:
   - '&7Desni klik za uklanjanje bloka duha.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cJaje za prizivanje bezglavog jahača'
+  name: 'Jaje za prizivanje bezglavog jahača'
   type:
   - '&7&oRazno'
 HEALING_BOW:
   description:
   - '&8Napokon potporno oružje.'
-  name: '&4Iscjeljujući luk'
+  name: 'Iscjeljujući luk'
   stats:
   - '&cIscjeljenje II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Materijal za izradu'
-  name: '&fOkvir vodene kacige'
+  name: 'Okvir vodene kacige'
   type:
   - '&7&oResurs'
 HUMAN_SKULL:
-  name: '&cLjudska lubanja'
+  name: 'Ljudska lubanja'
   type:
   - '&7&oResurs'
 IMPROVEMENT_CORE:
   description:
   - '&7Spoji je s alatom u kovačnici poboljšanja da ga poboljšaš.'
-  name: '&aJezgra poboljšanja'
+  name: 'Jezgra poboljšanja'
   type:
   - '&7&oResurs'
 IMPROVEMENT_FORGE:
   description:
   - '&7Služi za poboljšanje Slimefun alata, oružja i oklopa.'
-  name: '&bKovačnica poboljšanja'
+  name: 'Kovačnica poboljšanja'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oStroj'
 LIGHT_BOOTS:
-  name: '&eLagane čizme'
+  name: 'Lagane čizme'
   stats:
   - '&7Skok I'
   - '&7Brzina I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Materijal za izradu'
-  name: '&fOkvir laganih čizama'
+  name: 'Okvir laganih čizama'
   type:
   - '&7&oResurs'
 MAGIC_LUMP_4:
-  name: '&6Čarobna gruda &7- &eIV'
+  name: 'Čarobna gruda IV'
   stats:
   - '&c&oStupanj: IV'
   type:
   - '&7&oResurs'
 MAGIC_LUMP_5:
-  name: '&6Čarobna gruda &7- &eV'
+  name: 'Čarobna gruda V'
   stats:
   - '&c&oStupanj: V'
   type:
   - '&7&oResurs'
 MAGMA_ESSENCE:
-  name: '&cEsencija magme'
+  name: 'Esencija magme'
   type:
   - '&7&oResurs'
 NUCLEAR_SALT:
-  name: '&aNuklearna sol'
+  name: 'Nuklearna sol'
   stats:
   - '&a☢&7 Razina zračenja: &cVRLO VISOKA'
   type:
   - '&7&oResurs'
 PARROT_FEATHER:
-  name: '&aPapigino pero'
+  name: 'Papigino pero'
   type:
   - '&7&oResurs'
 PIXIE_DUST:
-  name: '&eVilinski prah'
+  name: 'Vilinski prah'
   stats:
   - '&7Snaga IV'
   type:
   - '&7&oHrana'
 PIXIE_QUEEN_HEART:
-  name: '&4Srce kraljice vila'
+  name: 'Srce kraljice vila'
   type:
   - '&7&oResurs'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aJaje za prizivanje kraljice vila'
+  name: 'Jaje za prizivanje kraljice vila'
   type:
   - '&7&oRazno'
 POLAR_FOX_HIDE:
-  name: '&fKoža polarne lisice'
+  name: 'Koža polarne lisice'
   type:
   - '&7&oResurs'
 POSEIDONS_BLESSING:
-  name: '&bPoseidonov blagoslov'
+  name: 'Poseidonov blagoslov'
   type:
   - '&7&oResurs'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Može uloviti posebne predmete.'
-  name: '&bPoseidonov ribički štap'
+  name: 'Poseidonov ribički štap'
   stats:
   - '&7Poseidonov blagoslov'
   type:
   - '&7&oAlat'
 POSITION_SELECTOR:
-  name: '&eOdabirnik pozicije'
+  name: 'Odabirnik pozicije'
   stats:
   - '&8⇨ &e⚡ &7200 J spremnik'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Služi za miješanje napitaka.'
-  name: '&bMješalica napitaka'
+  name: 'Mješalica napitaka'
   stats:
   - '&8⇨ &e⚡ &728 J/s'
   type:
   - '&7&oStroj'
 PURE_BONE_DUST:
-  name: '&bČisti koštani prah'
+  name: 'Čisti koštani prah'
   type:
   - '&7&oResurs'
 PURIFIED_BONE:
-  name: '&bPročišćena kost'
+  name: 'Pročišćena kost'
   type:
   - '&7&oResurs'
 REINFORCED_STRING:
-  name: '&bOjačana nit'
+  name: 'Ojačana nit'
   type:
   - '&7&oResurs'
 REMOTE_CONTROLLER:
   description:
   - '&7Omogućuje ti upravljanje kupolom silnog polja s udaljenosti.'
-  name: '&cDaljinski upravljač'
+  name: 'Daljinski upravljač'
   stats:
   - '&8⇨ &e⚡ &71000 J spremnik'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Poveži ga pomoću Shift + desni klik.'
 RESISTANT_CHESTPLATE:
-  name: '&aOtporni oklop za prsa'
+  name: 'Otporni oklop za prsa'
   stats:
   - '&7Otpornost I'
   - '&7Regeneracija I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Materijal za izradu'
-  name: '&fOkvir otpornog oklopa za prsa'
+  name: 'Okvir otpornog oklopa za prsa'
   type:
   - '&7&oResurs'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Koristi se kao dio žrtvenog oltara.'
-  name: '&fŽrtvene opeke od crnog kamena'
+  name: 'Žrtvene opeke od crnog kamena'
   type:
   - '&7&oStroj'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Koristi se kao dio žrtvenog oltara.'
-  name: '&fŽrtvene stube od opeka crnog kamena'
+  name: 'Žrtvene stube od opeka crnog kamena'
   type:
   - '&7&oStroj'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Koristi se kao dio žrtvenog oltara.'
-  name: '&fŽrtveni zid od opeka crnog kamena'
+  name: 'Žrtveni zid od opeka crnog kamena'
   type:
   - '&7&oStroj'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Koristi se kao dio žrtvenog oltara.'
-  name: '&fŽrtvena prostirka'
+  name: 'Žrtvena prostirka'
   type:
   - '&7&oStroj'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Koristi se kao dio žrtvenog oltara.'
-  name: '&fŽrtvena baklja duša'
+  name: 'Žrtvena baklja duša'
   type:
   - '&7&oStroj'
 SPONGE_WAND:
-  name: '&eŠtapić spužve'
+  name: 'Štapić spužve'
   stats:
   - '&8⇨ &e⚡ &72000 J spremnik'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7Stabilan materijal.'
-  name: '&bStabilizirani užareni blok'
+  name: 'Stabilizirani užareni blok'
   type:
   - '&7&oResurs'
 SWEETENED_SWEET_INGOT:
-  name: '&eZaslađena slatka poluga'
+  name: 'Zaslađena slatka poluga'
   type:
   - '&7&oResurs'
 SWEET_INGOT:
-  name: '&eSlatka poluga'
+  name: 'Slatka poluga'
   type:
   - '&7&oResurs'
 TROPICAL_FISH_SCALE:
-  name: '&bLjuska tropske ribe'
+  name: 'Ljuska tropske ribe'
   type:
   - '&7&oResurs'
 UNBREAKABLE_RUNE:
-  name: '&7Drevna runa &8&l[&2&lNelomljiva&8&l]'
+  name: 'Drevna runa (Nelomljiva)'
   type:
   - '&7&oRazno'
   usage:
   - '&eBaci ovu runu na odbačeni predmet da'
   - '&ega učiniš &2nelomljivim'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cBezbožna kost Wither kostura'
+  name: 'Bezbožna kost Wither kostura'
   type:
   - '&7&oResurs'
 VILE_PUMPKIN:
-  name: '&cGnusna bundeva'
+  name: 'Gnusna bundeva'
   type:
   - '&7&oResurs'
 VILE_SEEDS:
-  name: '&cGnusno sjeme'
+  name: 'Gnusno sjeme'
   stats:
   - '&7Povećanje zdravlja V'
   type:
   - '&7&oHrana'
 WIRELESS_TRANSMITTER:
-  name: '&fBežični odašiljač'
+  name: 'Bežični odašiljač'
   type:
   - '&7&oResurs'

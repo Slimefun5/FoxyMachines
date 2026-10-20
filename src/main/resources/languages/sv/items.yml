@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eAcri Arcum'
+  name: 'Acri Arcum'
   stats:
   - '&7Skada III'
   - '&7Rustningsgenombrott II'
   type:
   - '&7&oVapen'
 AQUATIC_HELMET:
-  name: '&bAkvatisk hjälm'
+  name: 'Akvatisk hjälm'
   stats:
   - '&7Vattenandning'
   - '&7Mörkerseende'
   type:
   - '&7&oRustning'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bAkvatisk netherittacka'
+  name: 'Akvatisk netherittacka'
   type:
   - '&7&oRåmaterial'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Tar bort taggarna från sötbärsbuskar.'
-  name: '&eBeskärare för sötbärsbuskar'
+  name: 'Beskärare för sötbärsbuskar'
   type:
   - '&7&oVerktyg'
 BLOOD:
-  name: '&cBlod'
+  name: 'Blod'
   type:
   - '&7&oRåmaterial'
 BLOOD_INFUSED_SKULL:
-  name: '&cBlodindränkt skalle'
+  name: 'Blodindränkt skalle'
   type:
   - '&7&oRåmaterial'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Klarar 2.5x hastigheten.'
-  name: '&fUppsnabbad aktiveringsräls'
+  name: 'Uppsnabbad aktiveringsräls'
   type:
   - '&7&oMaskin'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Klarar 2.5x hastigheten.'
-  name: '&fUppsnabbad detektorräls'
+  name: 'Uppsnabbad detektorräls'
   type:
   - '&7&oMaskin'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Klarar 2.5x hastigheten.'
-  name: '&fUppsnabbad drivräls'
+  name: 'Uppsnabbad drivräls'
   type:
   - '&7&oMaskin'
 BOOSTED_RAIL:
   description:
   - '&7Klarar 2.5x hastigheten.'
-  name: '&fUppsnabbad räls'
+  name: 'Uppsnabbad räls'
   type:
   - '&7&oMaskin'
 BUCKET_OF_BLOOD:
-  name: '&cHink med blod'
+  name: 'Hink med blod'
   type:
   - '&7&oRåmaterial'
 CELESTIAL_SHARD:
   description:
   - '&7Tillverkningsmaterial'
   - '&7Återställer ett uppdrag när den kastas i ett altare...'
-  name: '&eHimmelsk skärva'
+  name: 'Himmelsk skärva'
   type:
   - '&7&oRåmaterial'
 CELESTIAL_SWORD:
-  name: '&eHimmelskt svärd'
+  name: 'Himmelskt svärd'
   stats:
   - '&7Gudomligt slag II'
   - '&7Rustningsgenomträngning V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Håller chunken laddad.'
-  name: '&bChunkladdare'
+  name: 'Chunkladdare'
   type:
   - '&7&oMaskin'
 COMPRESSED_SPONGE:
-  name: '&fKomprimerad svamp'
+  name: 'Komprimerad svamp'
   type:
   - '&7&oRåmaterial'
 CURSED_RABBIT_PAW:
-  name: '&cFörbannad kaninfot'
+  name: 'Förbannad kaninfot'
   type:
   - '&7&oRåmaterial'
 CURSED_SHARD:
   description:
   - '&7Tillverkningsmaterial'
   - '&7Återställer ett uppdrag när den kastas i ett altare...'
-  name: '&cFörbannad skärva'
+  name: 'Förbannad skärva'
   type:
   - '&7&oRåmaterial'
 CURSED_SWORD:
   description:
   - '&7Förvirrar fiender. Ökar skadan.'
   - '&7Kan påverka bäraren negativt.'
-  name: '&cFörbannat svärd'
+  name: 'Förbannat svärd'
   stats:
   - '&7Livsstöld I'
   - '&7Rustningsgenomträngning I'
   type:
   - '&7&oVapen'
 DAMIENIUM:
-  name: '&aDamienium'
+  name: 'Damienium'
   type:
   - '&7&oRåmaterial'
 DEMONIC_INGOT:
-  name: '&cDemonisk tacka'
+  name: 'Demonisk tacka'
   type:
   - '&7&oRåmaterial'
 DEMONIC_PLATE:
-  name: '&cDemonisk platta'
+  name: 'Demonisk platta'
   type:
   - '&7&oRåmaterial'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Skapa ett inferno.'
-  name: '&4Elektrisk eldstav'
+  name: 'Elektrisk eldstav'
   stats:
   - '&8⇨ &e⚡ &7100 J Buffert'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Eld, eld, eld!'
-  name: '&4Elektrisk eldstav &7- &eII'
+  name: 'Elektrisk eldstav II'
   stats:
   - '&8⇨ &e⚡ &7200 J Buffert'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Förädlar gulddamm till guldtackor.'
-  name: '&bElektriskt guldraffinaderi'
+  name: 'Elektriskt guldraffinaderi'
   stats:
   - '&8⇨ &e⚡ &736 J/s'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Rid på vinden.'
-  name: '&bElektrisk vindstav'
+  name: 'Elektrisk vindstav'
   stats:
   - '&8⇨ &e⚡ &7100 J Buffert'
   type:
   - '&7&oVerktyg'
 ELUCIDATOR:
-  name: '&bElucidator'
+  name: 'Elucidator'
   stats:
   - '&7Skada III'
   - '&7Livsstöld II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oVapen'
 EQUANIMOUS_GEM:
-  name: '&aJämnmodig ädelsten'
+  name: 'Jämnmodig ädelsten'
   type:
   - '&7&oRåmaterial'
 FIERY_LEGGINGS:
-  name: '&cEldiga benskydd'
+  name: 'Eldiga benskydd'
   stats:
   - '&7Eldaura II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Tillverkningsmaterial'
-  name: '&fRam till eldiga benskydd'
+  name: 'Ram till eldiga benskydd'
   type:
   - '&7&oRåmaterial'
 FILL_WAND:
-  name: '&eFyllnadsstav'
+  name: 'Fyllnadsstav'
   stats:
   - '&8⇨ &e⚡ &71000 J Buffert'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Skapar när den är driven en skyddande barriär'
   - '&7med en radie på 32 block.'
   - '&7Återgår när strömmen bryts eller den förstörs'
-  name: '&4Kraftfältskupol'
+  name: 'Kraftfältskupol'
   stats:
   - '&8⇨ &e⚡ &76000 J/s'
   type:
   - '&7&oMaskin'
 FORCEFIELD_ENGINE:
-  name: '&fKraftfältsmotor'
+  name: 'Kraftfältsmotor'
   type:
   - '&7&oRåmaterial'
 FORCEFIELD_STABILIZER:
-  name: '&fKraftfältsstabilisator'
+  name: 'Kraftfältsstabilisator'
   type:
   - '&7&oRåmaterial'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7Ett ogripbart block.'
-  name: '&fSpökblock: &6%material%'
+  name: 'Spökblock (%material%)'
   type:
   - '&7&oPryl'
 GHOST_BLOCK_REMOVER:
-  name: '&eSpökblocksborttagare'
+  name: 'Spökblocksborttagare'
   type:
   - '&7&oVerktyg'
   usage:
   - '&7Högerklicka för att ta bort ett spökblock.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cFramkallningsägg för huvudlös ryttare'
+  name: 'Framkallningsägg för huvudlös ryttare'
   type:
   - '&7&oDiverse'
 HEALING_BOW:
   description:
   - '&8Äntligen ett stödvapen.'
-  name: '&4Helande båge'
+  name: 'Helande båge'
   stats:
   - '&cHelande II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Tillverkningsmaterial'
-  name: '&fRam till akvatisk hjälm'
+  name: 'Ram till akvatisk hjälm'
   type:
   - '&7&oRåmaterial'
 HUMAN_SKULL:
-  name: '&cMänniskoskalle'
+  name: 'Människoskalle'
   type:
   - '&7&oRåmaterial'
 IMPROVEMENT_CORE:
   description:
   - '&7Kombinera den med ett verktyg i förbättringssmedjan för att förbättra det.'
-  name: '&aFörbättringskärna'
+  name: 'Förbättringskärna'
   type:
   - '&7&oRåmaterial'
 IMPROVEMENT_FORGE:
   description:
   - '&7Används för att förbättra Slimefuns verktyg, vapen och rustning.'
-  name: '&bFörbättringssmedja'
+  name: 'Förbättringssmedja'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMaskin'
 LIGHT_BOOTS:
-  name: '&eLätta stövlar'
+  name: 'Lätta stövlar'
   stats:
   - '&7Hopp I'
   - '&7Hastighet I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Tillverkningsmaterial'
-  name: '&fRam till lätta stövlar'
+  name: 'Ram till lätta stövlar'
   type:
   - '&7&oRåmaterial'
 MAGIC_LUMP_4:
-  name: '&6Magisk klump &7- &eIV'
+  name: 'Magisk klump IV'
   stats:
   - '&c&oNivå: IV'
   type:
   - '&7&oRåmaterial'
 MAGIC_LUMP_5:
-  name: '&6Magisk klump &7- &eV'
+  name: 'Magisk klump V'
   stats:
   - '&c&oNivå: V'
   type:
   - '&7&oRåmaterial'
 MAGMA_ESSENCE:
-  name: '&cMagmaessens'
+  name: 'Magmaessens'
   type:
   - '&7&oRåmaterial'
 NUCLEAR_SALT:
-  name: '&aKärnsalt'
+  name: 'Kärnsalt'
   stats:
   - '&a☢&7 Strålningsnivå: &cMYCKET HÖG'
   type:
   - '&7&oRåmaterial'
 PARROT_FEATHER:
-  name: '&aPapegojfjäder'
+  name: 'Papegojfjäder'
   type:
   - '&7&oRåmaterial'
 PIXIE_DUST:
-  name: '&eÄlvstoft'
+  name: 'Älvstoft'
   stats:
   - '&7Styrka IV'
   type:
   - '&7&oMat'
 PIXIE_QUEEN_HEART:
-  name: '&4Älvdrottningens hjärta'
+  name: 'Älvdrottningens hjärta'
   type:
   - '&7&oRåmaterial'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aFramkallningsägg för älvdrottning'
+  name: 'Framkallningsägg för älvdrottning'
   type:
   - '&7&oDiverse'
 POLAR_FOX_HIDE:
-  name: '&fPolarrävsskinn'
+  name: 'Polarrävsskinn'
   type:
   - '&7&oRåmaterial'
 POSEIDONS_BLESSING:
-  name: '&bPoseidons välsignelse'
+  name: 'Poseidons välsignelse'
   type:
   - '&7&oRåmaterial'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Kan fånga särskilda föremål.'
-  name: '&bPoseidons fiskespö'
+  name: 'Poseidons fiskespö'
   stats:
   - '&7Poseidons välsignelse'
   type:
   - '&7&oVerktyg'
 POSITION_SELECTOR:
-  name: '&ePositionsväljare'
+  name: 'Positionsväljare'
   stats:
   - '&8⇨ &e⚡ &7200 J Buffert'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Används för att blanda drycker.'
-  name: '&bDryckesblandare'
+  name: 'Dryckesblandare'
   stats:
   - '&8⇨ &e⚡ &728 J/s'
   type:
   - '&7&oMaskin'
 PURE_BONE_DUST:
-  name: '&bRent bendamm'
+  name: 'Rent bendamm'
   type:
   - '&7&oRåmaterial'
 PURIFIED_BONE:
-  name: '&bRenat ben'
+  name: 'Renat ben'
   type:
   - '&7&oRåmaterial'
 REINFORCED_STRING:
-  name: '&bFörstärkt tråd'
+  name: 'Förstärkt tråd'
   type:
   - '&7&oRåmaterial'
 REMOTE_CONTROLLER:
   description:
   - '&7Låter dig styra din kraftfältskupol på avstånd.'
-  name: '&cFjärrstyrning'
+  name: 'Fjärrstyrning'
   stats:
   - '&8⇨ &e⚡ &71000 J Buffert'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Bind den med Shift + högerklick.'
 RESISTANT_CHESTPLATE:
-  name: '&aMotståndskraftig bröstplåt'
+  name: 'Motståndskraftig bröstplåt'
   stats:
   - '&7Motstånd I'
   - '&7Regenerering I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Tillverkningsmaterial'
-  name: '&fRam till motståndskraftig bröstplåt'
+  name: 'Ram till motståndskraftig bröstplåt'
   type:
   - '&7&oRåmaterial'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Används som en del av offeraltaret.'
-  name: '&fOffersvartstenstegel'
+  name: 'Offersvartstenstegel'
   type:
   - '&7&oMaskin'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Används som en del av offeraltaret.'
-  name: '&fOffersvartstenstegeltrappa'
+  name: 'Offersvartstenstegeltrappa'
   type:
   - '&7&oMaskin'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Används som en del av offeraltaret.'
-  name: '&fOffersvartstenstegelmur'
+  name: 'Offersvartstenstegelmur'
   type:
   - '&7&oMaskin'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Används som en del av offeraltaret.'
-  name: '&fOffermatta'
+  name: 'Offermatta'
   type:
   - '&7&oMaskin'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Används som en del av offeraltaret.'
-  name: '&fOffersjälsfackla'
+  name: 'Offersjälsfackla'
   type:
   - '&7&oMaskin'
 SPONGE_WAND:
-  name: '&eSvampstav'
+  name: 'Svampstav'
   stats:
   - '&8⇨ &e⚡ &72000 J Buffert'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7Ett stabilt material.'
-  name: '&bStabiliserat glödhett block'
+  name: 'Stabiliserat glödhett block'
   type:
   - '&7&oRåmaterial'
 SWEETENED_SWEET_INGOT:
-  name: '&eSötad ljuv tacka'
+  name: 'Sötad ljuv tacka'
   type:
   - '&7&oRåmaterial'
 SWEET_INGOT:
-  name: '&eLjuv tacka'
+  name: 'Ljuv tacka'
   type:
   - '&7&oRåmaterial'
 TROPICAL_FISH_SCALE:
-  name: '&bTropiskt fiskfjäll'
+  name: 'Tropiskt fiskfjäll'
   type:
   - '&7&oRåmaterial'
 UNBREAKABLE_RUNE:
-  name: '&7Uråldrig runa &8&l[&2&lOförstörbar&8&l]'
+  name: 'Uråldrig runa (Oförstörbar)'
   type:
   - '&7&oDiverse'
   usage:
   - '&eSläpp denna runa på ett tappat föremål för att'
   - '&egöra det &2oförstörbart'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cOheligt Wither-skelettben'
+  name: 'Oheligt Wither-skelettben'
   type:
   - '&7&oRåmaterial'
 VILE_PUMPKIN:
-  name: '&cVidrig pumpa'
+  name: 'Vidrig pumpa'
   type:
   - '&7&oRåmaterial'
 VILE_SEEDS:
-  name: '&cVidriga frön'
+  name: 'Vidriga frön'
   stats:
   - '&7Hälsoökning V'
   type:
   - '&7&oMat'
 WIRELESS_TRANSMITTER:
-  name: '&fTrådlös sändare'
+  name: 'Trådlös sändare'
   type:
   - '&7&oRåmaterial'

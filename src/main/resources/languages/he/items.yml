@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eאקרי ארקום'
+  name: 'אקרי ארקום'
   stats:
   - '&7נזק III'
   - '&7ניקוב שריון II'
   type:
   - '&7&oנשק'
 AQUATIC_HELMET:
-  name: '&bקסדה ימית'
+  name: 'קסדה ימית'
   stats:
   - '&7נשימה תחת מים'
   - '&7ראיית לילה'
   type:
   - '&7&oשריון'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bמטיל נתרייט ימי'
+  name: 'מטיל נתרייט ימי'
   type:
   - '&7&oמשאב'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7מסיר קוצים משיחי פירות יער מתוקים.'
-  name: '&eגוזם שיחי פירות יער מתוקים'
+  name: 'גוזם שיחי פירות יער מתוקים'
   type:
   - '&7&oכלי'
 BLOOD:
-  name: '&cדם'
+  name: 'דם'
   type:
   - '&7&oמשאב'
 BLOOD_INFUSED_SKULL:
-  name: '&cגולגולת ספוגת דם'
+  name: 'גולגולת ספוגת דם'
   type:
   - '&7&oמשאב'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7תומכת במהירות של 2.5x.'
-  name: '&fמסילת מפעיל מוגברת'
+  name: 'מסילת מפעיל מוגברת'
   type:
   - '&7&oמכונה'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7תומכת במהירות של 2.5x.'
-  name: '&fמסילת גלאי מוגברת'
+  name: 'מסילת גלאי מוגברת'
   type:
   - '&7&oמכונה'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7תומכת במהירות של 2.5x.'
-  name: '&fמסילה מופעלת מוגברת'
+  name: 'מסילה מופעלת מוגברת'
   type:
   - '&7&oמכונה'
 BOOSTED_RAIL:
   description:
   - '&7תומכת במהירות של 2.5x.'
-  name: '&fמסילה מוגברת'
+  name: 'מסילה מוגברת'
   type:
   - '&7&oמכונה'
 BUCKET_OF_BLOOD:
-  name: '&cדלי דם'
+  name: 'דלי דם'
   type:
   - '&7&oמשאב'
 CELESTIAL_SHARD:
   description:
   - '&7חומר יצירה'
   - '&7יאפס משימה כשיושלך אל מזבח...'
-  name: '&eרסיס שמימי'
+  name: 'רסיס שמימי'
   type:
   - '&7&oמשאב'
 CELESTIAL_SWORD:
-  name: '&eחרב שמימית'
+  name: 'חרב שמימית'
   stats:
   - '&7מהלומה אלוהית II'
   - '&7חדירת שריון V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7שומר את המקטע טעון.'
-  name: '&bטוען מקטעים'
+  name: 'טוען מקטעים'
   type:
   - '&7&oמכונה'
 COMPRESSED_SPONGE:
-  name: '&fספוג דחוס'
+  name: 'ספוג דחוס'
   type:
   - '&7&oמשאב'
 CURSED_RABBIT_PAW:
-  name: '&cכף ארנב מקוללת'
+  name: 'כף ארנב מקוללת'
   type:
   - '&7&oמשאב'
 CURSED_SHARD:
   description:
   - '&7חומר יצירה'
   - '&7יאפס משימה כשיושלך אל מזבח...'
-  name: '&cרסיס מקולל'
+  name: 'רסיס מקולל'
   type:
   - '&7&oמשאב'
 CURSED_SWORD:
   description:
   - '&7מבלבלת אויבים. מגבירה נזק.'
   - '&7עלולה להשפיע לרעה על המחזיק.'
-  name: '&cחרב מקוללת'
+  name: 'חרב מקוללת'
   stats:
   - '&7גניבת חיים I'
   - '&7חדירת שריון I'
   type:
   - '&7&oנשק'
 DAMIENIUM:
-  name: '&aדמיניום'
+  name: 'דמיניום'
   type:
   - '&7&oמשאב'
 DEMONIC_INGOT:
-  name: '&cמטיל דמוני'
+  name: 'מטיל דמוני'
   type:
   - '&7&oמשאב'
 DEMONIC_PLATE:
-  name: '&cלוחית דמונית'
+  name: 'לוחית דמונית'
   type:
   - '&7&oמשאב'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7צור תופת.'
-  name: '&4מטה אש חשמלי'
+  name: 'מטה אש חשמלי'
   stats:
   - '&8⇨ &e⚡ &7מאגר 100 J'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7אש, אש, אש!'
-  name: '&4מטה אש חשמלי &7- &eII'
+  name: 'מטה אש חשמלי II'
   stats:
   - '&8⇨ &e⚡ &7מאגר 200 J'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7מזקקת אבקת זהב למטילי זהב.'
-  name: '&bמזקקת זהב חשמלית'
+  name: 'מזקקת זהב חשמלית'
   stats:
   - '&8⇨ &e⚡ &736 J/שנייה'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7רכב על הרוח.'
-  name: '&bמטה רוח חשמלי'
+  name: 'מטה רוח חשמלי'
   stats:
   - '&8⇨ &e⚡ &7מאגר 100 J'
   type:
   - '&7&oכלי'
 ELUCIDATOR:
-  name: '&bאלוסידייטור'
+  name: 'אלוסידייטור'
   stats:
   - '&7נזק III'
   - '&7גניבת חיים II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oנשק'
 EQUANIMOUS_GEM:
-  name: '&aאבן חן שלווה'
+  name: 'אבן חן שלווה'
   type:
   - '&7&oמשאב'
 FIERY_LEGGINGS:
-  name: '&cמכנסיים לוהטים'
+  name: 'מכנסיים לוהטים'
   stats:
   - '&7הילת אש II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7חומר יצירה'
-  name: '&fמסגרת מכנסיים לוהטים'
+  name: 'מסגרת מכנסיים לוהטים'
   type:
   - '&7&oמשאב'
 FILL_WAND:
-  name: '&eשרביט מילוי'
+  name: 'שרביט מילוי'
   stats:
   - '&8⇨ &e⚡ &7מאגר 1000 J'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7כשהיא מופעלת, יוצרת מחסום מגן'
   - '&7ברדיוס של 32 בלוקים.'
   - '&7יחזור לקדמותו כשיכובה או יישבר'
-  name: '&4כיפת שדה כוח'
+  name: 'כיפת שדה כוח'
   stats:
   - '&8⇨ &e⚡ &76000 J/שנייה'
   type:
   - '&7&oמכונה'
 FORCEFIELD_ENGINE:
-  name: '&fמנוע שדה כוח'
+  name: 'מנוע שדה כוח'
   type:
   - '&7&oמשאב'
 FORCEFIELD_STABILIZER:
-  name: '&fמייצב שדה כוח'
+  name: 'מייצב שדה כוח'
   type:
   - '&7&oמשאב'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7בלוק בלתי מוחשי.'
-  name: '&fבלוק רפאים: &6%material%'
+  name: 'בלוק רפאים (%material%)'
   type:
   - '&7&oגאדג׳ט'
 GHOST_BLOCK_REMOVER:
-  name: '&eמסיר בלוקי רפאים'
+  name: 'מסיר בלוקי רפאים'
   type:
   - '&7&oכלי'
   usage:
   - '&7לחיצה ימנית כדי להסיר בלוק רפאים.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cביצת הטלה של הפרש חסר הראש'
+  name: 'ביצת הטלה של הפרש חסר הראש'
   type:
   - '&7&oשונות'
 HEALING_BOW:
   description:
   - '&8סוף סוף נשק תמיכה.'
-  name: '&4קשת מרפאה'
+  name: 'קשת מרפאה'
   stats:
   - '&cריפוי II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7חומר יצירה'
-  name: '&fמסגרת קסדה ימית'
+  name: 'מסגרת קסדה ימית'
   type:
   - '&7&oמשאב'
 HUMAN_SKULL:
-  name: '&cגולגולת אדם'
+  name: 'גולגולת אדם'
   type:
   - '&7&oמשאב'
 IMPROVEMENT_CORE:
   description:
   - '&7שלב אותה עם כלי במפחת השיפור כדי לשפר אותו.'
-  name: '&aליבת שיפור'
+  name: 'ליבת שיפור'
   type:
   - '&7&oמשאב'
 IMPROVEMENT_FORGE:
   description:
   - '&7משמשת לשיפור כלים, נשקים ושריון של Slimefun.'
-  name: '&bמפחת שיפור'
+  name: 'מפחת שיפור'
   stats:
   - '&8⇨ &e⚡ &7128 J/שנייה'
   type:
   - '&7&oמכונה'
 LIGHT_BOOTS:
-  name: '&eמגפיים קלים'
+  name: 'מגפיים קלים'
   stats:
   - '&7ניתור I'
   - '&7מהירות I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7חומר יצירה'
-  name: '&fמסגרת מגפיים קלים'
+  name: 'מסגרת מגפיים קלים'
   type:
   - '&7&oמשאב'
 MAGIC_LUMP_4:
-  name: '&6גוש קסום &7- &eIV'
+  name: 'גוש קסום IV'
   stats:
   - '&c&oדרגה: IV'
   type:
   - '&7&oמשאב'
 MAGIC_LUMP_5:
-  name: '&6גוש קסום &7- &eV'
+  name: 'גוש קסום V'
   stats:
   - '&c&oדרגה: V'
   type:
   - '&7&oמשאב'
 MAGMA_ESSENCE:
-  name: '&cתמצית מאגמה'
+  name: 'תמצית מאגמה'
   type:
   - '&7&oמשאב'
 NUCLEAR_SALT:
-  name: '&aמלח גרעיני'
+  name: 'מלח גרעיני'
   stats:
   - '&a☢&7 רמת קרינה: &cגבוהה מאוד'
   type:
   - '&7&oמשאב'
 PARROT_FEATHER:
-  name: '&aנוצת תוכי'
+  name: 'נוצת תוכי'
   type:
   - '&7&oמשאב'
 PIXIE_DUST:
-  name: '&eאבק פיות'
+  name: 'אבק פיות'
   stats:
   - '&7עוצמה IV'
   type:
   - '&7&oמזון'
 PIXIE_QUEEN_HEART:
-  name: '&4לב מלכת הפיות'
+  name: 'לב מלכת הפיות'
   type:
   - '&7&oמשאב'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aביצת הטלה של מלכת הפיות'
+  name: 'ביצת הטלה של מלכת הפיות'
   type:
   - '&7&oשונות'
 POLAR_FOX_HIDE:
-  name: '&fעור שועל קוטבי'
+  name: 'עור שועל קוטבי'
   type:
   - '&7&oמשאב'
 POSEIDONS_BLESSING:
-  name: '&bברכת פוסידון'
+  name: 'ברכת פוסידון'
   type:
   - '&7&oמשאב'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7יכולה לתפוס פריטים מיוחדים.'
-  name: '&bחכת פוסידון'
+  name: 'חכת פוסידון'
   stats:
   - '&7ברכת פוסידון'
   type:
   - '&7&oכלי'
 POSITION_SELECTOR:
-  name: '&eבוחר מיקום'
+  name: 'בוחר מיקום'
   stats:
   - '&8⇨ &e⚡ &7מאגר 200 J'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7משמש לערבוב שיקויים.'
-  name: '&bמערבל שיקויים'
+  name: 'מערבל שיקויים'
   stats:
   - '&8⇨ &e⚡ &728 J/שנייה'
   type:
   - '&7&oמכונה'
 PURE_BONE_DUST:
-  name: '&bאבקת עצם טהורה'
+  name: 'אבקת עצם טהורה'
   type:
   - '&7&oמשאב'
 PURIFIED_BONE:
-  name: '&bעצם מטוהרת'
+  name: 'עצם מטוהרת'
   type:
   - '&7&oמשאב'
 REINFORCED_STRING:
-  name: '&bחוט מחוזק'
+  name: 'חוט מחוזק'
   type:
   - '&7&oמשאב'
 REMOTE_CONTROLLER:
   description:
   - '&7מאפשר לך לשלוט בכיפת שדה הכוח שלך מרחוק.'
-  name: '&cבקר מרחוק'
+  name: 'בקר מרחוק'
   stats:
   - '&8⇨ &e⚡ &7מאגר 1000 J'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7קשר אותו בעזרת שיפט + לחיצה ימנית.'
 RESISTANT_CHESTPLATE:
-  name: '&aשריון חזה חסין'
+  name: 'שריון חזה חסין'
   stats:
   - '&7חסינות I'
   - '&7התחדשות I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7חומר יצירה'
-  name: '&fמסגרת שריון חזה חסין'
+  name: 'מסגרת שריון חזה חסין'
   type:
   - '&7&oמשאב'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7משמש כחלק ממזבח קורבני.'
-  name: '&fלבני אבן שחורה קורבניות'
+  name: 'לבני אבן שחורה קורבניות'
   type:
   - '&7&oמכונה'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7משמש כחלק ממזבח קורבני.'
-  name: '&fמדרגות לבני אבן שחורה קורבניות'
+  name: 'מדרגות לבני אבן שחורה קורבניות'
   type:
   - '&7&oמכונה'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7משמש כחלק ממזבח קורבני.'
-  name: '&fחומת לבני אבן שחורה קורבנית'
+  name: 'חומת לבני אבן שחורה קורבנית'
   type:
   - '&7&oמכונה'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7משמש כחלק ממזבח קורבני.'
-  name: '&fמרבד קורבני'
+  name: 'מרבד קורבני'
   type:
   - '&7&oמכונה'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7משמש כחלק ממזבח קורבני.'
-  name: '&fלפיד נשמה קורבני'
+  name: 'לפיד נשמה קורבני'
   type:
   - '&7&oמכונה'
 SPONGE_WAND:
-  name: '&eשרביט ספוג'
+  name: 'שרביט ספוג'
   stats:
   - '&8⇨ &e⚡ &7מאגר 2000 J'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7חומר יציב.'
-  name: '&bבלוק לוהט מיוצב'
+  name: 'בלוק לוהט מיוצב'
   type:
   - '&7&oמשאב'
 SWEETENED_SWEET_INGOT:
-  name: '&eמטיל מתוק ממותק'
+  name: 'מטיל מתוק ממותק'
   type:
   - '&7&oמשאב'
 SWEET_INGOT:
-  name: '&eמטיל מתוק'
+  name: 'מטיל מתוק'
   type:
   - '&7&oמשאב'
 TROPICAL_FISH_SCALE:
-  name: '&bקשקש דג טרופי'
+  name: 'קשקש דג טרופי'
   type:
   - '&7&oמשאב'
 UNBREAKABLE_RUNE:
-  name: '&7רונה עתיקה &8&l[&2&lבלתי שבירה&8&l]'
+  name: 'רונה עתיקה (בלתי שבירה)'
   type:
   - '&7&oשונות'
   usage:
   - '&eהשלך רונה זו על פריט מושלך כדי'
   - '&eלהפוך אותו ל&2בלתי שביר'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cעצם שלד ווית''ר טמאה'
+  name: 'עצם שלד ווית''ר טמאה'
   type:
   - '&7&oמשאב'
 VILE_PUMPKIN:
-  name: '&cדלעת נתעבת'
+  name: 'דלעת נתעבת'
   type:
   - '&7&oמשאב'
 VILE_SEEDS:
-  name: '&cזרעים נתעבים'
+  name: 'זרעים נתעבים'
   stats:
   - '&7הגברת בריאות V'
   type:
   - '&7&oמזון'
 WIRELESS_TRANSMITTER:
-  name: '&fמשדר אלחוטי'
+  name: 'משדר אלחוטי'
   type:
   - '&7&oמשאב'

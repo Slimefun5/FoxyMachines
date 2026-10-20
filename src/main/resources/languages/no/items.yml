@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eAcri Arcum'
+  name: 'Acri Arcum'
   stats:
   - '&7Skade III'
   - '&7Rustningsgjennomboring II'
   type:
   - '&7&oVåpen'
 AQUATIC_HELMET:
-  name: '&bAkvatisk hjelm'
+  name: 'Akvatisk hjelm'
   stats:
   - '&7Vannpusting'
   - '&7Mørkesyn'
   type:
   - '&7&oRustning'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bAkvatisk Netherite-barre'
+  name: 'Akvatisk Netherite-barre'
   type:
   - '&7&oRessurs'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Fjerner torner fra søtbærbusker.'
-  name: '&eSøtbærbusktrimmer'
+  name: 'Søtbærbusktrimmer'
   type:
   - '&7&oVerktøy'
 BLOOD:
-  name: '&cBlod'
+  name: 'Blod'
   type:
   - '&7&oRessurs'
 BLOOD_INFUSED_SKULL:
-  name: '&cBlodinfusert skalle'
+  name: 'Blodinfusert skalle'
   type:
   - '&7&oRessurs'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Støtter 2.5x hastigheten.'
-  name: '&fForsterket aktivatorskinne'
+  name: 'Forsterket aktivatorskinne'
   type:
   - '&7&oMaskin'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Støtter 2.5x hastigheten.'
-  name: '&fForsterket detektorskinne'
+  name: 'Forsterket detektorskinne'
   type:
   - '&7&oMaskin'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Støtter 2.5x hastigheten.'
-  name: '&fForsterket drevet skinne'
+  name: 'Forsterket drevet skinne'
   type:
   - '&7&oMaskin'
 BOOSTED_RAIL:
   description:
   - '&7Støtter 2.5x hastigheten.'
-  name: '&fForsterket skinne'
+  name: 'Forsterket skinne'
   type:
   - '&7&oMaskin'
 BUCKET_OF_BLOOD:
-  name: '&cBøtte med blod'
+  name: 'Bøtte med blod'
   type:
   - '&7&oRessurs'
 CELESTIAL_SHARD:
   description:
   - '&7Håndverksmateriale'
   - '&7Nullstiller et oppdrag når den kastes i et alter ...'
-  name: '&eHimmelsk skår'
+  name: 'Himmelsk skår'
   type:
   - '&7&oRessurs'
 CELESTIAL_SWORD:
-  name: '&eHimmelsk sverd'
+  name: 'Himmelsk sverd'
   stats:
   - '&7Guddommelig slag II'
   - '&7Rustningsgjennomtrenging V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Holder området lastet.'
-  name: '&bOmrådelaster'
+  name: 'Områdelaster'
   type:
   - '&7&oMaskin'
 COMPRESSED_SPONGE:
-  name: '&fKomprimert svamp'
+  name: 'Komprimert svamp'
   type:
   - '&7&oRessurs'
 CURSED_RABBIT_PAW:
-  name: '&cForbannet kaninlabb'
+  name: 'Forbannet kaninlabb'
   type:
   - '&7&oRessurs'
 CURSED_SHARD:
   description:
   - '&7Håndverksmateriale'
   - '&7Nullstiller et oppdrag når den kastes i et alter ...'
-  name: '&cForbannet skår'
+  name: 'Forbannet skår'
   type:
   - '&7&oRessurs'
 CURSED_SWORD:
   description:
   - '&7Forvirrer fiender. Øker skaden.'
   - '&7Kan påvirke bæreren negativt.'
-  name: '&cForbannet sverd'
+  name: 'Forbannet sverd'
   stats:
   - '&7Livstyveri I'
   - '&7Rustningsgjennomtrenging I'
   type:
   - '&7&oVåpen'
 DAMIENIUM:
-  name: '&aDamienium'
+  name: 'Damienium'
   type:
   - '&7&oRessurs'
 DEMONIC_INGOT:
-  name: '&cDemonisk barre'
+  name: 'Demonisk barre'
   type:
   - '&7&oRessurs'
 DEMONIC_PLATE:
-  name: '&cDemonisk plate'
+  name: 'Demonisk plate'
   type:
   - '&7&oRessurs'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Skap et inferno.'
-  name: '&4Elektrisk ildstav'
+  name: 'Elektrisk ildstav'
   stats:
   - '&8⇨ &e⚡ &7100 J buffer'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Ild, ild, ild!'
-  name: '&4Elektrisk ildstav &7- &eII'
+  name: 'Elektrisk ildstav II'
   stats:
   - '&8⇨ &e⚡ &7200 J buffer'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Raffinerer gullstøv til gullbarrer.'
-  name: '&bElektrisk gullraffineri'
+  name: 'Elektrisk gullraffineri'
   stats:
   - '&8⇨ &e⚡ &736 J/s'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Ri på vinden.'
-  name: '&bElektrisk vindstav'
+  name: 'Elektrisk vindstav'
   stats:
   - '&8⇨ &e⚡ &7100 J buffer'
   type:
   - '&7&oVerktøy'
 ELUCIDATOR:
-  name: '&bElucidator'
+  name: 'Elucidator'
   stats:
   - '&7Skade III'
   - '&7Livstyveri II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oVåpen'
 EQUANIMOUS_GEM:
-  name: '&aSinnsrolig edelsten'
+  name: 'Sinnsrolig edelsten'
   type:
   - '&7&oRessurs'
 FIERY_LEGGINGS:
-  name: '&cBrennende bukser'
+  name: 'Brennende bukser'
   stats:
   - '&7Ildaura II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Håndverksmateriale'
-  name: '&fRamme til brennende bukser'
+  name: 'Ramme til brennende bukser'
   type:
   - '&7&oRessurs'
 FILL_WAND:
-  name: '&eFyllestav'
+  name: 'Fyllestav'
   stats:
   - '&8⇨ &e⚡ &71000 J buffer'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Når den har kraft, lager den en beskyttende barriere'
   - '&7med en radius på 32 blokker.'
   - '&7Går tilbake når strømmen tas bort eller den brytes'
-  name: '&4Kraftfeltkuppel'
+  name: 'Kraftfeltkuppel'
   stats:
   - '&8⇨ &e⚡ &76000 J/s'
   type:
   - '&7&oMaskin'
 FORCEFIELD_ENGINE:
-  name: '&fKraftfeltmotor'
+  name: 'Kraftfeltmotor'
   type:
   - '&7&oRessurs'
 FORCEFIELD_STABILIZER:
-  name: '&fKraftfeltstabilisator'
+  name: 'Kraftfeltstabilisator'
   type:
   - '&7&oRessurs'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7En ugripelig blokk.'
-  name: '&fSpøkelsesblokk: &6%material%'
+  name: 'Spøkelsesblokk (%material%)'
   type:
   - '&7&oDings'
 GHOST_BLOCK_REMOVER:
-  name: '&eSpøkelsesblokkfjerner'
+  name: 'Spøkelsesblokkfjerner'
   type:
   - '&7&oVerktøy'
   usage:
   - '&7Høyreklikk for å fjerne en spøkelsesblokk.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cGyteegg for hodeløs rytter'
+  name: 'Gyteegg for hodeløs rytter'
   type:
   - '&7&oDiverse'
 HEALING_BOW:
   description:
   - '&8Endelig et støttevåpen.'
-  name: '&4Helbredende bue'
+  name: 'Helbredende bue'
   stats:
   - '&cHelbredelse II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Håndverksmateriale'
-  name: '&fRamme til akvatisk hjelm'
+  name: 'Ramme til akvatisk hjelm'
   type:
   - '&7&oRessurs'
 HUMAN_SKULL:
-  name: '&cMenneskeskalle'
+  name: 'Menneskeskalle'
   type:
   - '&7&oRessurs'
 IMPROVEMENT_CORE:
   description:
   - '&7Kombiner den med et verktøy i forbedringssmien for å forbedre det.'
-  name: '&aForbedringskjerne'
+  name: 'Forbedringskjerne'
   type:
   - '&7&oRessurs'
 IMPROVEMENT_FORGE:
   description:
   - '&7Brukes til å forbedre verktøy, våpen og rustning fra Slimefun.'
-  name: '&bForbedringssmie'
+  name: 'Forbedringssmie'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMaskin'
 LIGHT_BOOTS:
-  name: '&eLette støvler'
+  name: 'Lette støvler'
   stats:
   - '&7Hopp I'
   - '&7Hastighet I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Håndverksmateriale'
-  name: '&fRamme til lette støvler'
+  name: 'Ramme til lette støvler'
   type:
   - '&7&oRessurs'
 MAGIC_LUMP_4:
-  name: '&6Magisk klump &7- &eIV'
+  name: 'Magisk klump IV'
   stats:
   - '&c&oNivå: IV'
   type:
   - '&7&oRessurs'
 MAGIC_LUMP_5:
-  name: '&6Magisk klump &7- &eV'
+  name: 'Magisk klump V'
   stats:
   - '&c&oNivå: V'
   type:
   - '&7&oRessurs'
 MAGMA_ESSENCE:
-  name: '&cMagmaessens'
+  name: 'Magmaessens'
   type:
   - '&7&oRessurs'
 NUCLEAR_SALT:
-  name: '&aKjernefysisk salt'
+  name: 'Kjernefysisk salt'
   stats:
   - '&a☢&7 Strålingsnivå: &cSVÆRT HØY'
   type:
   - '&7&oRessurs'
 PARROT_FEATHER:
-  name: '&aPapegøyefjær'
+  name: 'Papegøyefjær'
   type:
   - '&7&oRessurs'
 PIXIE_DUST:
-  name: '&eFestøv'
+  name: 'Festøv'
   stats:
   - '&7Styrke IV'
   type:
   - '&7&oMat'
 PIXIE_QUEEN_HEART:
-  name: '&4Fedronningens hjerte'
+  name: 'Fedronningens hjerte'
   type:
   - '&7&oRessurs'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aGyteegg for fedronning'
+  name: 'Gyteegg for fedronning'
   type:
   - '&7&oDiverse'
 POLAR_FOX_HIDE:
-  name: '&fPolarrevskinn'
+  name: 'Polarrevskinn'
   type:
   - '&7&oRessurs'
 POSEIDONS_BLESSING:
-  name: '&bPoseidons velsignelse'
+  name: 'Poseidons velsignelse'
   type:
   - '&7&oRessurs'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Kan fange spesielle gjenstander.'
-  name: '&bPoseidons fiskestang'
+  name: 'Poseidons fiskestang'
   stats:
   - '&7Poseidons velsignelse'
   type:
   - '&7&oVerktøy'
 POSITION_SELECTOR:
-  name: '&ePosisjonsvelger'
+  name: 'Posisjonsvelger'
   stats:
   - '&8⇨ &e⚡ &7200 J buffer'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Brukes til å blande trylledrikker.'
-  name: '&bTrylledrikkmikser'
+  name: 'Trylledrikkmikser'
   stats:
   - '&8⇨ &e⚡ &728 J/s'
   type:
   - '&7&oMaskin'
 PURE_BONE_DUST:
-  name: '&bRent beinstøv'
+  name: 'Rent beinstøv'
   type:
   - '&7&oRessurs'
 PURIFIED_BONE:
-  name: '&bRenset bein'
+  name: 'Renset bein'
   type:
   - '&7&oRessurs'
 REINFORCED_STRING:
-  name: '&bForsterket tråd'
+  name: 'Forsterket tråd'
   type:
   - '&7&oRessurs'
 REMOTE_CONTROLLER:
   description:
   - '&7Lar deg styre kraftfeltkuppelen din på avstand.'
-  name: '&cFjernkontroller'
+  name: 'Fjernkontroller'
   stats:
   - '&8⇨ &e⚡ &71000 J buffer'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Koble den med Shift + høyreklikk.'
 RESISTANT_CHESTPLATE:
-  name: '&aMotstandsdyktig brystplate'
+  name: 'Motstandsdyktig brystplate'
   stats:
   - '&7Motstand I'
   - '&7Regenerering I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Håndverksmateriale'
-  name: '&fRamme til motstandsdyktig brystplate'
+  name: 'Ramme til motstandsdyktig brystplate'
   type:
   - '&7&oRessurs'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Brukes som en del av offeralteret.'
-  name: '&fOffermurstein av svartstein'
+  name: 'Offermurstein av svartstein'
   type:
   - '&7&oMaskin'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Brukes som en del av offeralteret.'
-  name: '&fOffertrapp av svartsteinsmurstein'
+  name: 'Offertrapp av svartsteinsmurstein'
   type:
   - '&7&oMaskin'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Brukes som en del av offeralteret.'
-  name: '&fOffermur av svartsteinsmurstein'
+  name: 'Offermur av svartsteinsmurstein'
   type:
   - '&7&oMaskin'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Brukes som en del av offeralteret.'
-  name: '&fOffermatte'
+  name: 'Offermatte'
   type:
   - '&7&oMaskin'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Brukes som en del av offeralteret.'
-  name: '&fOffersjelefakkel'
+  name: 'Offersjelefakkel'
   type:
   - '&7&oMaskin'
 SPONGE_WAND:
-  name: '&eSvampstav'
+  name: 'Svampstav'
   stats:
   - '&8⇨ &e⚡ &72000 J buffer'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7Et stabilt materiale.'
-  name: '&bStabilisert glohet blokk'
+  name: 'Stabilisert glohet blokk'
   type:
   - '&7&oRessurs'
 SWEETENED_SWEET_INGOT:
-  name: '&eSøtet søt barre'
+  name: 'Søtet søt barre'
   type:
   - '&7&oRessurs'
 SWEET_INGOT:
-  name: '&eSøt barre'
+  name: 'Søt barre'
   type:
   - '&7&oRessurs'
 TROPICAL_FISH_SCALE:
-  name: '&bTropefiskeskjell'
+  name: 'Tropefiskeskjell'
   type:
   - '&7&oRessurs'
 UNBREAKABLE_RUNE:
-  name: '&7Eldgammel rune &8&l[&2&lUknuselig&8&l]'
+  name: 'Eldgammel rune (Uknuselig)'
   type:
   - '&7&oDiverse'
   usage:
   - '&eSlipp denne runen på en sluppet gjenstand for å'
   - '&egjøre den &2uknuselig'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cUhellig Wither-skjelettbein'
+  name: 'Uhellig Wither-skjelettbein'
   type:
   - '&7&oRessurs'
 VILE_PUMPKIN:
-  name: '&cAvskyelig gresskar'
+  name: 'Avskyelig gresskar'
   type:
   - '&7&oRessurs'
 VILE_SEEDS:
-  name: '&cAvskyelige frø'
+  name: 'Avskyelige frø'
   stats:
   - '&7Helsebonus V'
   type:
   - '&7&oMat'
 WIRELESS_TRANSMITTER:
-  name: '&fTrådløs sender'
+  name: 'Trådløs sender'
   type:
   - '&7&oRessurs'

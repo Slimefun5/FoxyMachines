@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eAcri Arcum'
+  name: 'Acri Arcum'
   stats:
   - '&7Kerosakan III'
   - '&7Penusukan Zirah II'
   type:
   - '&7&oSenjata'
 AQUATIC_HELMET:
-  name: '&bTopi Keledar Akuatik'
+  name: 'Topi Keledar Akuatik'
   stats:
   - '&7Pernafasan Air'
   - '&7Penglihatan Gelap'
   type:
   - '&7&oPerisai'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bJongkong Netherite Akuatik'
+  name: 'Jongkong Netherite Akuatik'
   type:
   - '&7&oSumber'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Membuang duri daripada pokok renek beri manis.'
-  name: '&ePemangkas Pokok Renek Beri Manis'
+  name: 'Pemangkas Pokok Renek Beri Manis'
   type:
   - '&7&oAlat'
 BLOOD:
-  name: '&cDarah'
+  name: 'Darah'
   type:
   - '&7&oSumber'
 BLOOD_INFUSED_SKULL:
-  name: '&cTengkorak Diserap Darah'
+  name: 'Tengkorak Diserap Darah'
   type:
   - '&7&oSumber'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Menyokong kelajuan 2.5x.'
-  name: '&fRel Pengaktif Dipertingkat'
+  name: 'Rel Pengaktif Dipertingkat'
   type:
   - '&7&oMesin'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Menyokong kelajuan 2.5x.'
-  name: '&fRel Pengesan Dipertingkat'
+  name: 'Rel Pengesan Dipertingkat'
   type:
   - '&7&oMesin'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Menyokong kelajuan 2.5x.'
-  name: '&fRel Berkuasa Dipertingkat'
+  name: 'Rel Berkuasa Dipertingkat'
   type:
   - '&7&oMesin'
 BOOSTED_RAIL:
   description:
   - '&7Menyokong kelajuan 2.5x.'
-  name: '&fRel Dipertingkat'
+  name: 'Rel Dipertingkat'
   type:
   - '&7&oMesin'
 BUCKET_OF_BLOOD:
-  name: '&cBaldi Darah'
+  name: 'Baldi Darah'
   type:
   - '&7&oSumber'
 CELESTIAL_SHARD:
   description:
   - '&7Bahan Pembuatan'
   - '&7Akan menetapkan semula Misi apabila dicampak ke dalam Altar...'
-  name: '&eSerpihan Samawi'
+  name: 'Serpihan Samawi'
   type:
   - '&7&oSumber'
 CELESTIAL_SWORD:
-  name: '&ePedang Samawi'
+  name: 'Pedang Samawi'
   stats:
   - '&7Hentaman Suci II'
   - '&7Penembusan Zirah V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Mengekalkan ketulan dalam keadaan dimuatkan.'
-  name: '&bPemuat Ketulan'
+  name: 'Pemuat Ketulan'
   type:
   - '&7&oMesin'
 COMPRESSED_SPONGE:
-  name: '&fSpan Termampat'
+  name: 'Span Termampat'
   type:
   - '&7&oSumber'
 CURSED_RABBIT_PAW:
-  name: '&cTapak Kaki Arnab Terkutuk'
+  name: 'Tapak Kaki Arnab Terkutuk'
   type:
   - '&7&oSumber'
 CURSED_SHARD:
   description:
   - '&7Bahan Pembuatan'
   - '&7Akan menetapkan semula Misi apabila dicampak ke dalam Altar...'
-  name: '&cSerpihan Terkutuk'
+  name: 'Serpihan Terkutuk'
   type:
   - '&7&oSumber'
 CURSED_SWORD:
   description:
   - '&7Mengelirukan musuh. Meningkatkan kerosakan.'
   - '&7Boleh memberi kesan buruk kepada pemegangnya.'
-  name: '&cPedang Terkutuk'
+  name: 'Pedang Terkutuk'
   stats:
   - '&7Curi Nyawa I'
   - '&7Penembusan Zirah I'
   type:
   - '&7&oSenjata'
 DAMIENIUM:
-  name: '&aDamienium'
+  name: 'Damienium'
   type:
   - '&7&oSumber'
 DEMONIC_INGOT:
-  name: '&cJongkong Syaitan'
+  name: 'Jongkong Syaitan'
   type:
   - '&7&oSumber'
 DEMONIC_PLATE:
-  name: '&cPlat Syaitan'
+  name: 'Plat Syaitan'
   type:
   - '&7&oSumber'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Cipta neraka api.'
-  name: '&4Tongkat Api Elektrik'
+  name: 'Tongkat Api Elektrik'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 100 J'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Api, api, api!'
-  name: '&4Tongkat Api Elektrik &7- &eII'
+  name: 'Tongkat Api Elektrik II'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 200 J'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Menapis serbuk emas menjadi jongkong emas.'
-  name: '&bPenapis Emas Elektrik'
+  name: 'Penapis Emas Elektrik'
   stats:
   - '&8⇨ &e⚡ &736 J/s'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Menunggang angin.'
-  name: '&bTongkat Angin Elektrik'
+  name: 'Tongkat Angin Elektrik'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 100 J'
   type:
   - '&7&oAlat'
 ELUCIDATOR:
-  name: '&bElucidator'
+  name: 'Elucidator'
   stats:
   - '&7Kerosakan III'
   - '&7Curi Nyawa II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oSenjata'
 EQUANIMOUS_GEM:
-  name: '&aPermata Seimbang'
+  name: 'Permata Seimbang'
   type:
   - '&7&oSumber'
 FIERY_LEGGINGS:
-  name: '&cSeluar Zirah Berapi'
+  name: 'Seluar Zirah Berapi'
   stats:
   - '&7Aura Api II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Bahan Pembuatan'
-  name: '&fRangka Seluar Zirah Berapi'
+  name: 'Rangka Seluar Zirah Berapi'
   type:
   - '&7&oSumber'
 FILL_WAND:
-  name: '&eTongkat Pengisi'
+  name: 'Tongkat Pengisi'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 1000 J'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Apabila berkuasa, mencipta penghadang pelindung'
   - '&7dengan jejari 32-blok.'
   - '&7Akan kembali asal apabila kuasa terputus atau dipecahkan'
-  name: '&4Kubah Medan Daya'
+  name: 'Kubah Medan Daya'
   stats:
   - '&8⇨ &e⚡ &76000 J/s'
   type:
   - '&7&oMesin'
 FORCEFIELD_ENGINE:
-  name: '&fEnjin Medan Daya'
+  name: 'Enjin Medan Daya'
   type:
   - '&7&oSumber'
 FORCEFIELD_STABILIZER:
-  name: '&fPenstabil Medan Daya'
+  name: 'Penstabil Medan Daya'
   type:
   - '&7&oSumber'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7Blok yang tidak ketara.'
-  name: '&fBlok Hantu: &6%material%'
+  name: 'Blok Hantu (%material%)'
   type:
   - '&7&oGajet'
 GHOST_BLOCK_REMOVER:
-  name: '&ePembuang Blok Hantu'
+  name: 'Pembuang Blok Hantu'
   type:
   - '&7&oAlat'
   usage:
   - '&7Klik kanan untuk membuang Blok Hantu.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cTelur Panggil Penunggang Kuda Tanpa Kepala'
+  name: 'Telur Panggil Penunggang Kuda Tanpa Kepala'
   type:
   - '&7&oPelbagai'
 HEALING_BOW:
   description:
   - '&8Akhirnya, senjata sokongan.'
-  name: '&4Busur Penyembuh'
+  name: 'Busur Penyembuh'
   stats:
   - '&cPenyembuhan II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Bahan Pembuatan'
-  name: '&fRangka Topi Keledar Akuatik'
+  name: 'Rangka Topi Keledar Akuatik'
   type:
   - '&7&oSumber'
 HUMAN_SKULL:
-  name: '&cTengkorak Manusia'
+  name: 'Tengkorak Manusia'
   type:
   - '&7&oSumber'
 IMPROVEMENT_CORE:
   description:
   - '&7Gabungkan dengan alat dalam Penempa Penambahbaikan untuk menambah baiknya.'
-  name: '&aTeras Penambahbaikan'
+  name: 'Teras Penambahbaikan'
   type:
   - '&7&oSumber'
 IMPROVEMENT_FORGE:
   description:
   - '&7Digunakan untuk menambah baik alat, senjata dan zirah Slimefun.'
-  name: '&bPenempa Penambahbaikan'
+  name: 'Penempa Penambahbaikan'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMesin'
 LIGHT_BOOTS:
-  name: '&eBut Ringan'
+  name: 'But Ringan'
   stats:
   - '&7Lompat I'
   - '&7Kelajuan I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Bahan Pembuatan'
-  name: '&fRangka But Ringan'
+  name: 'Rangka But Ringan'
   type:
   - '&7&oSumber'
 MAGIC_LUMP_4:
-  name: '&6Ketulan Ajaib &7- &eIV'
+  name: 'Ketulan Ajaib IV'
   stats:
   - '&c&oPeringkat: IV'
   type:
   - '&7&oSumber'
 MAGIC_LUMP_5:
-  name: '&6Ketulan Ajaib &7- &eV'
+  name: 'Ketulan Ajaib V'
   stats:
   - '&c&oPeringkat: V'
   type:
   - '&7&oSumber'
 MAGMA_ESSENCE:
-  name: '&cPati Magma'
+  name: 'Pati Magma'
   type:
   - '&7&oSumber'
 NUCLEAR_SALT:
-  name: '&aGaram Nuklear'
+  name: 'Garam Nuklear'
   stats:
   - '&a☢&7 Tahap radiasi: &cSANGAT TINGGI'
   type:
   - '&7&oSumber'
 PARROT_FEATHER:
-  name: '&aBulu Burung Kakak Tua'
+  name: 'Bulu Burung Kakak Tua'
   type:
   - '&7&oSumber'
 PIXIE_DUST:
-  name: '&eSerbuk Peri'
+  name: 'Serbuk Peri'
   stats:
   - '&7Kekuatan IV'
   type:
   - '&7&oMakanan'
 PIXIE_QUEEN_HEART:
-  name: '&4Jantung Ratu Peri'
+  name: 'Jantung Ratu Peri'
   type:
   - '&7&oSumber'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aTelur Panggil Ratu Peri'
+  name: 'Telur Panggil Ratu Peri'
   type:
   - '&7&oPelbagai'
 POLAR_FOX_HIDE:
-  name: '&fKulit Musang Kutub'
+  name: 'Kulit Musang Kutub'
   type:
   - '&7&oSumber'
 POSEIDONS_BLESSING:
-  name: '&bRestu Poseidon'
+  name: 'Restu Poseidon'
   type:
   - '&7&oSumber'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Boleh menangkap item istimewa.'
-  name: '&bJoran Poseidon'
+  name: 'Joran Poseidon'
   stats:
   - '&7Restu Poseidon'
   type:
   - '&7&oAlat'
 POSITION_SELECTOR:
-  name: '&ePemilih Kedudukan'
+  name: 'Pemilih Kedudukan'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 200 J'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Digunakan untuk mengadun ramuan.'
-  name: '&bPengadun Ramuan'
+  name: 'Pengadun Ramuan'
   stats:
   - '&8⇨ &e⚡ &728 J/s'
   type:
   - '&7&oMesin'
 PURE_BONE_DUST:
-  name: '&bSerbuk Tulang Tulen'
+  name: 'Serbuk Tulang Tulen'
   type:
   - '&7&oSumber'
 PURIFIED_BONE:
-  name: '&bTulang Disucikan'
+  name: 'Tulang Disucikan'
   type:
   - '&7&oSumber'
 REINFORCED_STRING:
-  name: '&bTali Diperkukuh'
+  name: 'Tali Diperkukuh'
   type:
   - '&7&oSumber'
 REMOTE_CONTROLLER:
   description:
   - '&7Membolehkan anda mengawal Kubah Medan Daya anda dari jauh.'
-  name: '&cPengawal Jauh'
+  name: 'Pengawal Jauh'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 1000 J'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Ikat menggunakan Shift + Klik Kanan.'
 RESISTANT_CHESTPLATE:
-  name: '&aPelindung Dada Kebal'
+  name: 'Pelindung Dada Kebal'
   stats:
   - '&7Rintangan I'
   - '&7Penjanaan Semula I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Bahan Pembuatan'
-  name: '&fRangka Pelindung Dada Kebal'
+  name: 'Rangka Pelindung Dada Kebal'
   type:
   - '&7&oSumber'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Digunakan sebagai sebahagian daripada Altar Korban.'
-  name: '&fBata Batu Hitam Korban'
+  name: 'Bata Batu Hitam Korban'
   type:
   - '&7&oMesin'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Digunakan sebagai sebahagian daripada Altar Korban.'
-  name: '&fTangga Bata Batu Hitam Korban'
+  name: 'Tangga Bata Batu Hitam Korban'
   type:
   - '&7&oMesin'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Digunakan sebagai sebahagian daripada Altar Korban.'
-  name: '&fDinding Bata Batu Hitam Korban'
+  name: 'Dinding Bata Batu Hitam Korban'
   type:
   - '&7&oMesin'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Digunakan sebagai sebahagian daripada Altar Korban.'
-  name: '&fTikar Korban'
+  name: 'Tikar Korban'
   type:
   - '&7&oMesin'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Digunakan sebagai sebahagian daripada Altar Korban.'
-  name: '&fObor Jiwa Korban'
+  name: 'Obor Jiwa Korban'
   type:
   - '&7&oMesin'
 SPONGE_WAND:
-  name: '&eTongkat Span'
+  name: 'Tongkat Span'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 2000 J'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7Bahan yang stabil.'
-  name: '&bBlok Membara Stabil'
+  name: 'Blok Membara Stabil'
   type:
   - '&7&oSumber'
 SWEETENED_SWEET_INGOT:
-  name: '&eJongkong Manis Dimaniskan'
+  name: 'Jongkong Manis Dimaniskan'
   type:
   - '&7&oSumber'
 SWEET_INGOT:
-  name: '&eJongkong Manis'
+  name: 'Jongkong Manis'
   type:
   - '&7&oSumber'
 TROPICAL_FISH_SCALE:
-  name: '&bSisik Ikan Tropika'
+  name: 'Sisik Ikan Tropika'
   type:
   - '&7&oSumber'
 UNBREAKABLE_RUNE:
-  name: '&7Rune Purba &8&l[&2&lTidak Boleh Pecah&8&l]'
+  name: 'Rune Purba (Tidak Boleh Pecah)'
   type:
   - '&7&oPelbagai'
   usage:
   - '&eJatuhkan rune ini pada item yang dijatuhkan untuk'
   - '&emenjadikannya &2tidak boleh pecah'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cTulang Rangka Wither Tidak Suci'
+  name: 'Tulang Rangka Wither Tidak Suci'
   type:
   - '&7&oSumber'
 VILE_PUMPKIN:
-  name: '&cLabu Keji'
+  name: 'Labu Keji'
   type:
   - '&7&oSumber'
 VILE_SEEDS:
-  name: '&cBenih Keji'
+  name: 'Benih Keji'
   stats:
   - '&7Peningkatan Nyawa V'
   type:
   - '&7&oMakanan'
 WIRELESS_TRANSMITTER:
-  name: '&fPemancar Tanpa Wayar'
+  name: 'Pemancar Tanpa Wayar'
   type:
   - '&7&oSumber'

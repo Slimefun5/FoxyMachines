@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eAcri Arcum'
+  name: 'Acri Arcum'
   stats:
   - '&7Schade III'
   - '&7Harnasdoordringing II'
   type:
   - '&7&oWapen'
 AQUATIC_HELMET:
-  name: '&bAquatische Helm'
+  name: 'Aquatische Helm'
   stats:
   - '&7Wateradem'
   - '&7Nachtzicht'
   type:
   - '&7&oWapenrusting'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bAquatische Netherietstaaf'
+  name: 'Aquatische Netherietstaaf'
   type:
   - '&7&oGrondstof'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Verwijdert doornen van zoetebessenstruiken.'
-  name: '&eZoetebessenstruiksnoeier'
+  name: 'Zoetebessenstruiksnoeier'
   type:
   - '&7&oGereedschap'
 BLOOD:
-  name: '&cBloed'
+  name: 'Bloed'
   type:
   - '&7&oGrondstof'
 BLOOD_INFUSED_SKULL:
-  name: '&cMet Bloed Doordrenkte Schedel'
+  name: 'Met Bloed Doordrenkte Schedel'
   type:
   - '&7&oGrondstof'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Ondersteunt 2.5x de snelheid.'
-  name: '&fVersnelde Activatorrails'
+  name: 'Versnelde Activatorrails'
   type:
   - '&7&oMachine'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Ondersteunt 2.5x de snelheid.'
-  name: '&fVersnelde Detectorrails'
+  name: 'Versnelde Detectorrails'
   type:
   - '&7&oMachine'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Ondersteunt 2.5x de snelheid.'
-  name: '&fVersnelde Aangedreven Rails'
+  name: 'Versnelde Aangedreven Rails'
   type:
   - '&7&oMachine'
 BOOSTED_RAIL:
   description:
   - '&7Ondersteunt 2.5x de snelheid.'
-  name: '&fVersnelde Rails'
+  name: 'Versnelde Rails'
   type:
   - '&7&oMachine'
 BUCKET_OF_BLOOD:
-  name: '&cEmmer Bloed'
+  name: 'Emmer Bloed'
   type:
   - '&7&oGrondstof'
 CELESTIAL_SHARD:
   description:
   - '&7Vervaardigingsmateriaal'
   - '&7Zet een Opdracht terug wanneer hij in een Altaar wordt gegooid...'
-  name: '&eHemelse Scherf'
+  name: 'Hemelse Scherf'
   type:
   - '&7&oGrondstof'
 CELESTIAL_SWORD:
-  name: '&eHemels Zwaard'
+  name: 'Hemels Zwaard'
   stats:
   - '&7Goddelijke Verdelging II'
   - '&7Harnasdoorboring V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Houdt de chunk geladen.'
-  name: '&bChunklader'
+  name: 'Chunklader'
   type:
   - '&7&oMachine'
 COMPRESSED_SPONGE:
-  name: '&fSamengeperste Spons'
+  name: 'Samengeperste Spons'
   type:
   - '&7&oGrondstof'
 CURSED_RABBIT_PAW:
-  name: '&cVervloekte Konijnenpoot'
+  name: 'Vervloekte Konijnenpoot'
   type:
   - '&7&oGrondstof'
 CURSED_SHARD:
   description:
   - '&7Vervaardigingsmateriaal'
   - '&7Zet een Opdracht terug wanneer hij in een Altaar wordt gegooid...'
-  name: '&cVervloekte Scherf'
+  name: 'Vervloekte Scherf'
   type:
   - '&7&oGrondstof'
 CURSED_SWORD:
   description:
   - '&7Verwart vijanden. Verhoogt schade.'
   - '&7Kan de drager negatief beïnvloeden.'
-  name: '&cVervloekt Zwaard'
+  name: 'Vervloekt Zwaard'
   stats:
   - '&7Levensroof I'
   - '&7Harnasdoorboring I'
   type:
   - '&7&oWapen'
 DAMIENIUM:
-  name: '&aDamienium'
+  name: 'Damienium'
   type:
   - '&7&oGrondstof'
 DEMONIC_INGOT:
-  name: '&cDemonische Staaf'
+  name: 'Demonische Staaf'
   type:
   - '&7&oGrondstof'
 DEMONIC_PLATE:
-  name: '&cDemonische Plaat'
+  name: 'Demonische Plaat'
   type:
   - '&7&oGrondstof'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Ontketen een vuurzee.'
-  name: '&4Elektrische Vuurstaf'
+  name: 'Elektrische Vuurstaf'
   stats:
   - '&8⇨ &e⚡ &7100 J Buffer'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Vuur, vuur, vuur!'
-  name: '&4Elektrische Vuurstaf &7- &eII'
+  name: 'Elektrische Vuurstaf II'
   stats:
   - '&8⇨ &e⚡ &7200 J Buffer'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Raffineert goudpoeder tot goudstaven.'
-  name: '&bElektrische Goudraffinaderij'
+  name: 'Elektrische Goudraffinaderij'
   stats:
   - '&8⇨ &e⚡ &736 J/s'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Rijd op de wind.'
-  name: '&bElektrische Windstaf'
+  name: 'Elektrische Windstaf'
   stats:
   - '&8⇨ &e⚡ &7100 J Buffer'
   type:
   - '&7&oGereedschap'
 ELUCIDATOR:
-  name: '&bElucidator'
+  name: 'Elucidator'
   stats:
   - '&7Schade III'
   - '&7Levensroof II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oWapen'
 EQUANIMOUS_GEM:
-  name: '&aGelijkmoedige Edelsteen'
+  name: 'Gelijkmoedige Edelsteen'
   type:
   - '&7&oGrondstof'
 FIERY_LEGGINGS:
-  name: '&cVurige Broek'
+  name: 'Vurige Broek'
   stats:
   - '&7Vuuraura II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Vervaardigingsmateriaal'
-  name: '&fFrame voor Vurige Broek'
+  name: 'Frame voor Vurige Broek'
   type:
   - '&7&oGrondstof'
 FILL_WAND:
-  name: '&eVulstaf'
+  name: 'Vulstaf'
   stats:
   - '&8⇨ &e⚡ &71000 J Buffer'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Als hij stroom heeft, creëert hij een beschermende'
   - '&7barrière met een straal van 32 blokken.'
   - '&7Keert terug zodra de stroom wegvalt of het kapot is'
-  name: '&4Krachtveldkoepel'
+  name: 'Krachtveldkoepel'
   stats:
   - '&8⇨ &e⚡ &76000 J/s'
   type:
   - '&7&oMachine'
 FORCEFIELD_ENGINE:
-  name: '&fKrachtveldmotor'
+  name: 'Krachtveldmotor'
   type:
   - '&7&oGrondstof'
 FORCEFIELD_STABILIZER:
-  name: '&fKrachtveldstabilisator'
+  name: 'Krachtveldstabilisator'
   type:
   - '&7&oGrondstof'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7Een ontastbaar blok.'
-  name: '&fSpookblok: &6%material%'
+  name: 'Spookblok (%material%)'
   type:
   - '&7&oGadget'
 GHOST_BLOCK_REMOVER:
-  name: '&eSpookblokverwijderaar'
+  name: 'Spookblokverwijderaar'
   type:
   - '&7&oGereedschap'
   usage:
   - '&7Rechtsklik om een Spookblok te verwijderen.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cSpawnei van de Hoofdloze Ruiter'
+  name: 'Spawnei van de Hoofdloze Ruiter'
   type:
   - '&7&oOverig'
 HEALING_BOW:
   description:
   - '&8Eindelijk een ondersteuningswapen.'
-  name: '&4Genezende Boog'
+  name: 'Genezende Boog'
   stats:
   - '&cGenezing II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Vervaardigingsmateriaal'
-  name: '&fFrame voor Aquatische Helm'
+  name: 'Frame voor Aquatische Helm'
   type:
   - '&7&oGrondstof'
 HUMAN_SKULL:
-  name: '&cMensenschedel'
+  name: 'Mensenschedel'
   type:
   - '&7&oGrondstof'
 IMPROVEMENT_CORE:
   description:
   - '&7Combineer hem met gereedschap in de Verbetersmederij om het te verbeteren.'
-  name: '&aVerbeterkern'
+  name: 'Verbeterkern'
   type:
   - '&7&oGrondstof'
 IMPROVEMENT_FORGE:
   description:
   - '&7Gebruikt om Slimefun-gereedschap, wapens en harnassen te verbeteren.'
-  name: '&bVerbetersmederij'
+  name: 'Verbetersmederij'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMachine'
 LIGHT_BOOTS:
-  name: '&eLichte Laarzen'
+  name: 'Lichte Laarzen'
   stats:
   - '&7Sprong I'
   - '&7Snelheid I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Vervaardigingsmateriaal'
-  name: '&fFrame voor Lichte Laarzen'
+  name: 'Frame voor Lichte Laarzen'
   type:
   - '&7&oGrondstof'
 MAGIC_LUMP_4:
-  name: '&6Magische Klomp &7- &eIV'
+  name: 'Magische Klomp IV'
   stats:
   - '&c&oRang: IV'
   type:
   - '&7&oGrondstof'
 MAGIC_LUMP_5:
-  name: '&6Magische Klomp &7- &eV'
+  name: 'Magische Klomp V'
   stats:
   - '&c&oRang: V'
   type:
   - '&7&oGrondstof'
 MAGMA_ESSENCE:
-  name: '&cMagma-essentie'
+  name: 'Magma-essentie'
   type:
   - '&7&oGrondstof'
 NUCLEAR_SALT:
-  name: '&aNucleair Zout'
+  name: 'Nucleair Zout'
   stats:
   - '&a☢&7 Stralingsniveau: &cZEER HOOG'
   type:
   - '&7&oGrondstof'
 PARROT_FEATHER:
-  name: '&aPapegaaienveer'
+  name: 'Papegaaienveer'
   type:
   - '&7&oGrondstof'
 PIXIE_DUST:
-  name: '&eElfjespoeder'
+  name: 'Elfjespoeder'
   stats:
   - '&7Kracht IV'
   type:
   - '&7&oVoedsel'
 PIXIE_QUEEN_HEART:
-  name: '&4Hart van de Elfjeskoningin'
+  name: 'Hart van de Elfjeskoningin'
   type:
   - '&7&oGrondstof'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aSpawnei van de Elfjeskoningin'
+  name: 'Spawnei van de Elfjeskoningin'
   type:
   - '&7&oOverig'
 POLAR_FOX_HIDE:
-  name: '&fPoolvossenvacht'
+  name: 'Poolvossenvacht'
   type:
   - '&7&oGrondstof'
 POSEIDONS_BLESSING:
-  name: '&bPoseidons Zegen'
+  name: 'Poseidons Zegen'
   type:
   - '&7&oGrondstof'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Kan speciale items vangen.'
-  name: '&bPoseidons Hengel'
+  name: 'Poseidons Hengel'
   stats:
   - '&7Poseidons Zegen'
   type:
   - '&7&oGereedschap'
 POSITION_SELECTOR:
-  name: '&ePositiekiezer'
+  name: 'Positiekiezer'
   stats:
   - '&8⇨ &e⚡ &7200 J Buffer'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Gebruikt om drankjes te mengen.'
-  name: '&bDrankjesmenger'
+  name: 'Drankjesmenger'
   stats:
   - '&8⇨ &e⚡ &728 J/s'
   type:
   - '&7&oMachine'
 PURE_BONE_DUST:
-  name: '&bZuiver Beenderpoeder'
+  name: 'Zuiver Beenderpoeder'
   type:
   - '&7&oGrondstof'
 PURIFIED_BONE:
-  name: '&bGezuiverd Bot'
+  name: 'Gezuiverd Bot'
   type:
   - '&7&oGrondstof'
 REINFORCED_STRING:
-  name: '&bVersterkt Touw'
+  name: 'Versterkt Touw'
   type:
   - '&7&oGrondstof'
 REMOTE_CONTROLLER:
   description:
   - '&7Stelt je in staat je Krachtveldkoepel op afstand te bedienen.'
-  name: '&cAfstandsbediening'
+  name: 'Afstandsbediening'
   stats:
   - '&8⇨ &e⚡ &71000 J Buffer'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Bind hem met Shift + Rechtsklik.'
 RESISTANT_CHESTPLATE:
-  name: '&aWeerstandige Borstplaat'
+  name: 'Weerstandige Borstplaat'
   stats:
   - '&7Weerstand I'
   - '&7Regeneratie I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Vervaardigingsmateriaal'
-  name: '&fFrame voor Weerstandige Borstplaat'
+  name: 'Frame voor Weerstandige Borstplaat'
   type:
   - '&7&oGrondstof'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Gebruikt als onderdeel van het Offeraltaar.'
-  name: '&fOfferstenen van Zwartsteen'
+  name: 'Offerstenen van Zwartsteen'
   type:
   - '&7&oMachine'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Gebruikt als onderdeel van het Offeraltaar.'
-  name: '&fOffertrap van Zwartsteen'
+  name: 'Offertrap van Zwartsteen'
   type:
   - '&7&oMachine'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Gebruikt als onderdeel van het Offeraltaar.'
-  name: '&fOffermuur van Zwartsteen'
+  name: 'Offermuur van Zwartsteen'
   type:
   - '&7&oMachine'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Gebruikt als onderdeel van het Offeraltaar.'
-  name: '&fOffermat'
+  name: 'Offermat'
   type:
   - '&7&oMachine'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Gebruikt als onderdeel van het Offeraltaar.'
-  name: '&fOfferzielfakkel'
+  name: 'Offerzielfakkel'
   type:
   - '&7&oMachine'
 SPONGE_WAND:
-  name: '&eSponsstaf'
+  name: 'Sponsstaf'
   stats:
   - '&8⇨ &e⚡ &72000 J Buffer'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7Een stabiel materiaal.'
-  name: '&bGestabiliseerd Blaartrekkend Blok'
+  name: 'Gestabiliseerd Blaartrekkend Blok'
   type:
   - '&7&oGrondstof'
 SWEETENED_SWEET_INGOT:
-  name: '&eGezoete Zoete Staaf'
+  name: 'Gezoete Zoete Staaf'
   type:
   - '&7&oGrondstof'
 SWEET_INGOT:
-  name: '&eZoete Staaf'
+  name: 'Zoete Staaf'
   type:
   - '&7&oGrondstof'
 TROPICAL_FISH_SCALE:
-  name: '&bTropische Visschub'
+  name: 'Tropische Visschub'
   type:
   - '&7&oGrondstof'
 UNBREAKABLE_RUNE:
-  name: '&7Oeroude Rune &8&l[&2&lOnbreekbaar&8&l]'
+  name: 'Oeroude Rune (Onbreekbaar)'
   type:
   - '&7&oOverig'
   usage:
   - '&eLaat deze rune op een gevallen item vallen om'
   - '&ehet &2onbreekbaar te maken'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cOnheilig Witherskeletbot'
+  name: 'Onheilig Witherskeletbot'
   type:
   - '&7&oGrondstof'
 VILE_PUMPKIN:
-  name: '&cSnode Pompoen'
+  name: 'Snode Pompoen'
   type:
   - '&7&oGrondstof'
 VILE_SEEDS:
-  name: '&cSnode Zaden'
+  name: 'Snode Zaden'
   stats:
   - '&7Levensboost V'
   type:
   - '&7&oVoedsel'
 WIRELESS_TRANSMITTER:
-  name: '&fDraadloze Zender'
+  name: 'Draadloze Zender'
   type:
   - '&7&oGrondstof'

@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eأكري أركوم'
+  name: 'أكري أركوم'
   stats:
   - '&7ضرر III'
   - '&7ثقب الدروع II'
   type:
   - '&7&oسلاح'
 AQUATIC_HELMET:
-  name: '&bخوذة مائية'
+  name: 'خوذة مائية'
   stats:
   - '&7التنفس تحت الماء'
   - '&7رؤية في الظلام'
   type:
   - '&7&oدرع'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bسبيكة نيثرايت مائية'
+  name: 'سبيكة نيثرايت مائية'
   type:
   - '&7&oمورد'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7يزيل الأشواك من شجيرات التوت الحلو.'
-  name: '&eمُقلّم شجيرات التوت الحلو'
+  name: 'مُقلّم شجيرات التوت الحلو'
   type:
   - '&7&oأداة'
 BLOOD:
-  name: '&cدم'
+  name: 'دم'
   type:
   - '&7&oمورد'
 BLOOD_INFUSED_SKULL:
-  name: '&cجمجمة مشبعة بالدم'
+  name: 'جمجمة مشبعة بالدم'
   type:
   - '&7&oمورد'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7تدعم 2.5x من السرعة.'
-  name: '&fسكة تنشيط مُسرّعة'
+  name: 'سكة تنشيط مُسرّعة'
   type:
   - '&7&oآلة'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7تدعم 2.5x من السرعة.'
-  name: '&fسكة كشف مُسرّعة'
+  name: 'سكة كشف مُسرّعة'
   type:
   - '&7&oآلة'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7تدعم 2.5x من السرعة.'
-  name: '&fسكة مُسرّعة مزوّدة بالطاقة'
+  name: 'سكة مُسرّعة مزوّدة بالطاقة'
   type:
   - '&7&oآلة'
 BOOSTED_RAIL:
   description:
   - '&7تدعم 2.5x من السرعة.'
-  name: '&fسكة مُسرّعة'
+  name: 'سكة مُسرّعة'
   type:
   - '&7&oآلة'
 BUCKET_OF_BLOOD:
-  name: '&cدلو دم'
+  name: 'دلو دم'
   type:
   - '&7&oمورد'
 CELESTIAL_SHARD:
   description:
   - '&7مادة صناعة'
   - '&7ستعيد ضبط مهمة عند إلقائها في مذبح...'
-  name: '&eشظية سماوية'
+  name: 'شظية سماوية'
   type:
   - '&7&oمورد'
 CELESTIAL_SWORD:
-  name: '&eسيف سماوي'
+  name: 'سيف سماوي'
   stats:
   - '&7صعقة إلهية II'
   - '&7اختراق الدروع V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7يُبقي القطاع مُحمّلًا.'
-  name: '&bمُحمّل القطاع'
+  name: 'مُحمّل القطاع'
   type:
   - '&7&oآلة'
 COMPRESSED_SPONGE:
-  name: '&fإسفنج مضغوط'
+  name: 'إسفنج مضغوط'
   type:
   - '&7&oمورد'
 CURSED_RABBIT_PAW:
-  name: '&cكف أرنب ملعون'
+  name: 'كف أرنب ملعون'
   type:
   - '&7&oمورد'
 CURSED_SHARD:
   description:
   - '&7مادة صناعة'
   - '&7ستعيد ضبط مهمة عند إلقائها في مذبح...'
-  name: '&cشظية ملعونة'
+  name: 'شظية ملعونة'
   type:
   - '&7&oمورد'
 CURSED_SWORD:
   description:
   - '&7يُربك الأعداء. ويزيد الضرر.'
   - '&7قد يؤثّر سلبًا على حامله.'
-  name: '&cسيف ملعون'
+  name: 'سيف ملعون'
   stats:
   - '&7سرقة الحياة I'
   - '&7اختراق الدروع I'
   type:
   - '&7&oسلاح'
 DAMIENIUM:
-  name: '&aداميينيوم'
+  name: 'داميينيوم'
   type:
   - '&7&oمورد'
 DEMONIC_INGOT:
-  name: '&cسبيكة شيطانية'
+  name: 'سبيكة شيطانية'
   type:
   - '&7&oمورد'
 DEMONIC_PLATE:
-  name: '&cصفيحة شيطانية'
+  name: 'صفيحة شيطانية'
   type:
   - '&7&oمورد'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7أشعل جحيمًا.'
-  name: '&4عصا النار الكهربائية'
+  name: 'عصا النار الكهربائية'
   stats:
   - '&8⇨ &e⚡ &7مخزن 100 جول'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7نار، نار، نار!'
-  name: '&4عصا النار الكهربائية &7- &eII'
+  name: 'عصا النار الكهربائية II'
   stats:
   - '&8⇨ &e⚡ &7مخزن 200 جول'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7تُنقّي غبار الذهب إلى سبائك ذهب.'
-  name: '&bمصفاة الذهب الكهربائية'
+  name: 'مصفاة الذهب الكهربائية'
   stats:
   - '&8⇨ &e⚡ &736 جول/ث'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7اركب الريح.'
-  name: '&bعصا الريح الكهربائية'
+  name: 'عصا الريح الكهربائية'
   stats:
   - '&8⇨ &e⚡ &7مخزن 100 جول'
   type:
   - '&7&oأداة'
 ELUCIDATOR:
-  name: '&bإلوسيديتور'
+  name: 'إلوسيديتور'
   stats:
   - '&7ضرر III'
   - '&7سرقة الحياة II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oسلاح'
 EQUANIMOUS_GEM:
-  name: '&aجوهرة الاتزان'
+  name: 'جوهرة الاتزان'
   type:
   - '&7&oمورد'
 FIERY_LEGGINGS:
-  name: '&cبنطال ناري'
+  name: 'بنطال ناري'
   stats:
   - '&7هالة نار II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7مادة صناعة'
-  name: '&fإطار البنطال الناري'
+  name: 'إطار البنطال الناري'
   type:
   - '&7&oمورد'
 FILL_WAND:
-  name: '&eعصا التعبئة'
+  name: 'عصا التعبئة'
   stats:
   - '&8⇨ &e⚡ &7مخزن 1000 جول'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7عند تزويدها بالطاقة، تنشئ حاجزًا واقيًا'
   - '&7بنطاق 32 كتلة.'
   - '&7يعود إلى حالته عند انقطاع الطاقة أو كسره'
-  name: '&4قبة مجال القوة'
+  name: 'قبة مجال القوة'
   stats:
   - '&8⇨ &e⚡ &76000 جول/ث'
   type:
   - '&7&oآلة'
 FORCEFIELD_ENGINE:
-  name: '&fمحرّك مجال القوة'
+  name: 'محرّك مجال القوة'
   type:
   - '&7&oمورد'
 FORCEFIELD_STABILIZER:
-  name: '&fمُثبّت مجال القوة'
+  name: 'مُثبّت مجال القوة'
   type:
   - '&7&oمورد'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7كتلة غير ملموسة.'
-  name: '&fكتلة شبح: &6%material%'
+  name: 'كتلة شبح (%material%)'
   type:
   - '&7&oجهاز'
 GHOST_BLOCK_REMOVER:
-  name: '&eمُزيل كتل الأشباح'
+  name: 'مُزيل كتل الأشباح'
   type:
   - '&7&oأداة'
   usage:
   - '&7انقر بالزر الأيمن لإزالة كتلة شبح.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cبيضة استدعاء الفارس المقطوع الرأس'
+  name: 'بيضة استدعاء الفارس المقطوع الرأس'
   type:
   - '&7&oمتنوع'
 HEALING_BOW:
   description:
   - '&8أخيرًا سلاح دعم.'
-  name: '&4قوس الشفاء'
+  name: 'قوس الشفاء'
   stats:
   - '&cشفاء II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7مادة صناعة'
-  name: '&fإطار الخوذة المائية'
+  name: 'إطار الخوذة المائية'
   type:
   - '&7&oمورد'
 HUMAN_SKULL:
-  name: '&cجمجمة بشرية'
+  name: 'جمجمة بشرية'
   type:
   - '&7&oمورد'
 IMPROVEMENT_CORE:
   description:
   - '&7اجمعها مع أداة في مصهر التحسين لتحسينها.'
-  name: '&aنواة التحسين'
+  name: 'نواة التحسين'
   type:
   - '&7&oمورد'
 IMPROVEMENT_FORGE:
   description:
   - '&7يُستخدم لتحسين أدوات Slimefun وأسلحتها ودروعها.'
-  name: '&bمصهر التحسين'
+  name: 'مصهر التحسين'
   stats:
   - '&8⇨ &e⚡ &7128 جول/ث'
   type:
   - '&7&oآلة'
 LIGHT_BOOTS:
-  name: '&eحذاء خفيف'
+  name: 'حذاء خفيف'
   stats:
   - '&7قفز I'
   - '&7سرعة I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7مادة صناعة'
-  name: '&fإطار الحذاء الخفيف'
+  name: 'إطار الحذاء الخفيف'
   type:
   - '&7&oمورد'
 MAGIC_LUMP_4:
-  name: '&6كتلة سحرية &7- &eIV'
+  name: 'كتلة سحرية IV'
   stats:
   - '&c&oالرتبة: IV'
   type:
   - '&7&oمورد'
 MAGIC_LUMP_5:
-  name: '&6كتلة سحرية &7- &eV'
+  name: 'كتلة سحرية V'
   stats:
   - '&c&oالرتبة: V'
   type:
   - '&7&oمورد'
 MAGMA_ESSENCE:
-  name: '&cجوهر الحمم'
+  name: 'جوهر الحمم'
   type:
   - '&7&oمورد'
 NUCLEAR_SALT:
-  name: '&aملح نووي'
+  name: 'ملح نووي'
   stats:
   - '&a☢&7 مستوى الإشعاع: &cمرتفع جدا'
   type:
   - '&7&oمورد'
 PARROT_FEATHER:
-  name: '&aريشة ببغاء'
+  name: 'ريشة ببغاء'
   type:
   - '&7&oمورد'
 PIXIE_DUST:
-  name: '&eغبار الجنيّات'
+  name: 'غبار الجنيّات'
   stats:
   - '&7قوة IV'
   type:
   - '&7&oطعام'
 PIXIE_QUEEN_HEART:
-  name: '&4قلب ملكة الجنيّات'
+  name: 'قلب ملكة الجنيّات'
   type:
   - '&7&oمورد'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aبيضة استدعاء ملكة الجنيّات'
+  name: 'بيضة استدعاء ملكة الجنيّات'
   type:
   - '&7&oمتنوع'
 POLAR_FOX_HIDE:
-  name: '&fجلد الثعلب القطبي'
+  name: 'جلد الثعلب القطبي'
   type:
   - '&7&oمورد'
 POSEIDONS_BLESSING:
-  name: '&bبركة بوسيدون'
+  name: 'بركة بوسيدون'
   type:
   - '&7&oمورد'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7تستطيع اصطياد عناصر خاصة.'
-  name: '&bصنارة بوسيدون'
+  name: 'صنارة بوسيدون'
   stats:
   - '&7بركة بوسيدون'
   type:
   - '&7&oأداة'
 POSITION_SELECTOR:
-  name: '&eمُحدّد الموضع'
+  name: 'مُحدّد الموضع'
   stats:
   - '&8⇨ &e⚡ &7مخزن 200 جول'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7يُستخدم لخلط الجرعات.'
-  name: '&bخلّاط الجرعات'
+  name: 'خلّاط الجرعات'
   stats:
   - '&8⇨ &e⚡ &728 جول/ث'
   type:
   - '&7&oآلة'
 PURE_BONE_DUST:
-  name: '&bغبار عظم نقي'
+  name: 'غبار عظم نقي'
   type:
   - '&7&oمورد'
 PURIFIED_BONE:
-  name: '&bعظم مُنقّى'
+  name: 'عظم مُنقّى'
   type:
   - '&7&oمورد'
 REINFORCED_STRING:
-  name: '&bخيط معزّز'
+  name: 'خيط معزّز'
   type:
   - '&7&oمورد'
 REMOTE_CONTROLLER:
   description:
   - '&7يسمح لك بالتحكم في قبة مجال القوة من بعيد.'
-  name: '&cمتحكّم بعيد'
+  name: 'متحكّم بعيد'
   stats:
   - '&8⇨ &e⚡ &7مخزن 1000 جول'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7اربطه باستخدام شِفت + الأيمن.'
 RESISTANT_CHESTPLATE:
-  name: '&aصدرية مقاومة'
+  name: 'صدرية مقاومة'
   stats:
   - '&7مقاومة I'
   - '&7تجدّد I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7مادة صناعة'
-  name: '&fإطار الصدرية المقاومة'
+  name: 'إطار الصدرية المقاومة'
   type:
   - '&7&oمورد'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7يُستخدم كجزء من المذبح القرباني.'
-  name: '&fطوب الحجر الأسود القرباني'
+  name: 'طوب الحجر الأسود القرباني'
   type:
   - '&7&oآلة'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7يُستخدم كجزء من المذبح القرباني.'
-  name: '&fدرج طوب الحجر الأسود القرباني'
+  name: 'درج طوب الحجر الأسود القرباني'
   type:
   - '&7&oآلة'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7يُستخدم كجزء من المذبح القرباني.'
-  name: '&fجدار طوب الحجر الأسود القرباني'
+  name: 'جدار طوب الحجر الأسود القرباني'
   type:
   - '&7&oآلة'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7يُستخدم كجزء من المذبح القرباني.'
-  name: '&fبساط قرباني'
+  name: 'بساط قرباني'
   type:
   - '&7&oآلة'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7يُستخدم كجزء من المذبح القرباني.'
-  name: '&fشعلة الروح القربانية'
+  name: 'شعلة الروح القربانية'
   type:
   - '&7&oآلة'
 SPONGE_WAND:
-  name: '&eعصا الإسفنج'
+  name: 'عصا الإسفنج'
   stats:
   - '&8⇨ &e⚡ &7مخزن 2000 جول'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7مادة مستقرة.'
-  name: '&bكتلة ملتهبة مُستقرة'
+  name: 'كتلة ملتهبة مُستقرة'
   type:
   - '&7&oمورد'
 SWEETENED_SWEET_INGOT:
-  name: '&eسبيكة حلوة مُحلّاة'
+  name: 'سبيكة حلوة مُحلّاة'
   type:
   - '&7&oمورد'
 SWEET_INGOT:
-  name: '&eسبيكة حلوة'
+  name: 'سبيكة حلوة'
   type:
   - '&7&oمورد'
 TROPICAL_FISH_SCALE:
-  name: '&bحرشفة سمكة استوائية'
+  name: 'حرشفة سمكة استوائية'
   type:
   - '&7&oمورد'
 UNBREAKABLE_RUNE:
-  name: '&7رونة قديمة &8&l[&2&lغير قابلة للكسر&8&l]'
+  name: 'رونة قديمة (غير قابلة للكسر)'
   type:
   - '&7&oمتنوع'
   usage:
   - '&eأسقط هذه الرونة على عنصر مُلقى كي'
   - '&eتجعله &2غير قابل للكسر'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cعظم هيكل ويثر دنس'
+  name: 'عظم هيكل ويثر دنس'
   type:
   - '&7&oمورد'
 VILE_PUMPKIN:
-  name: '&cيقطين خبيث'
+  name: 'يقطين خبيث'
   type:
   - '&7&oمورد'
 VILE_SEEDS:
-  name: '&cبذور خبيثة'
+  name: 'بذور خبيثة'
   stats:
   - '&7تعزيز الصحة V'
   type:
   - '&7&oطعام'
 WIRELESS_TRANSMITTER:
-  name: '&fمُرسل لاسلكي'
+  name: 'مُرسل لاسلكي'
   type:
   - '&7&oمورد'

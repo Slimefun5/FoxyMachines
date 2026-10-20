@@ -1,72 +1,72 @@
 ACRI_ARCUM:
-  name: '&eAcri Arcum'
+  name: 'Acri Arcum'
   stats:
   - '&7Poškození III'
   - '&7Probodávání brnění II'
   type:
   - '&7&oZbraň'
 AQUATIC_HELMET:
-  name: '&bVodní helma'
+  name: 'Vodní helma'
   stats:
   - '&7Dýchání pod vodou'
   - '&7Vidění ve tmě'
   type:
   - '&7&oBrnění'
 AQUATIC_NETHERITE_INGOT:
-  name: '&bVodní netheritový ingot'
+  name: 'Vodní netheritový ingot'
   type:
   - '&7&oSurovina'
 BERRY_BUSH_TRIMMER:
   description:
   - '&7Odstraňuje trny z keřů se sladkými bobulemi.'
-  name: '&eZastřihovač keřů se sladkými bobulemi'
+  name: 'Zastřihovač keřů se sladkými bobulemi'
   type:
   - '&7&oNástroj'
 BLOOD:
-  name: '&cKrev'
+  name: 'Krev'
   type:
   - '&7&oSurovina'
 BLOOD_INFUSED_SKULL:
-  name: '&cLebka nasáklá krví'
+  name: 'Lebka nasáklá krví'
   type:
   - '&7&oSurovina'
 BOOSTED_ACTIVATOR_RAIL:
   description:
   - '&7Zvládne 2.5x vyšší rychlost.'
-  name: '&fZrychlená aktivační kolej'
+  name: 'Zrychlená aktivační kolej'
   type:
   - '&7&oStroj'
 BOOSTED_DETECTOR_RAIL:
   description:
   - '&7Zvládne 2.5x vyšší rychlost.'
-  name: '&fZrychlená detekční kolej'
+  name: 'Zrychlená detekční kolej'
   type:
   - '&7&oStroj'
 BOOSTED_POWERED_RAIL:
   description:
   - '&7Zvládne 2.5x vyšší rychlost.'
-  name: '&fZrychlená napájená kolej'
+  name: 'Zrychlená napájená kolej'
   type:
   - '&7&oStroj'
 BOOSTED_RAIL:
   description:
   - '&7Zvládne 2.5x vyšší rychlost.'
-  name: '&fZrychlená kolej'
+  name: 'Zrychlená kolej'
   type:
   - '&7&oStroj'
 BUCKET_OF_BLOOD:
-  name: '&cKbelík krve'
+  name: 'Kbelík krve'
   type:
   - '&7&oSurovina'
 CELESTIAL_SHARD:
   description:
   - '&7Výrobní materiál'
   - '&7Po vhození do oltáře resetuje úkol...'
-  name: '&eNebeský střep'
+  name: 'Nebeský střep'
   type:
   - '&7&oSurovina'
 CELESTIAL_SWORD:
-  name: '&eNebeský meč'
+  name: 'Nebeský meč'
   stats:
   - '&7Božský úder II'
   - '&7Průraz brnění V'
@@ -75,50 +75,50 @@ CELESTIAL_SWORD:
 CHUNK_LOADER:
   description:
   - '&7Udržuje chunk načtený.'
-  name: '&bNačítač chunků'
+  name: 'Načítač chunků'
   type:
   - '&7&oStroj'
 COMPRESSED_SPONGE:
-  name: '&fStlačená houba'
+  name: 'Stlačená houba'
   type:
   - '&7&oSurovina'
 CURSED_RABBIT_PAW:
-  name: '&cProkletá králičí tlapka'
+  name: 'Prokletá králičí tlapka'
   type:
   - '&7&oSurovina'
 CURSED_SHARD:
   description:
   - '&7Výrobní materiál'
   - '&7Po vhození do oltáře resetuje úkol...'
-  name: '&cProkletý střep'
+  name: 'Prokletý střep'
   type:
   - '&7&oSurovina'
 CURSED_SWORD:
   description:
   - '&7Mate nepřátele. Zvyšuje poškození.'
   - '&7Může uškodit i tomu, kdo ho drží.'
-  name: '&cProkletý meč'
+  name: 'Prokletý meč'
   stats:
   - '&7Krádež života I'
   - '&7Průraz brnění I'
   type:
   - '&7&oZbraň'
 DAMIENIUM:
-  name: '&aDamienium'
+  name: 'Damienium'
   type:
   - '&7&oSurovina'
 DEMONIC_INGOT:
-  name: '&cDémonický ingot'
+  name: 'Démonický ingot'
   type:
   - '&7&oSurovina'
 DEMONIC_PLATE:
-  name: '&cDémonická deska'
+  name: 'Démonická deska'
   type:
   - '&7&oSurovina'
 ELECTRIC_FIRE_STAFF:
   description:
   - '&7Rozpoutá peklo.'
-  name: '&4Elektrická hůl ohně'
+  name: 'Elektrická hůl ohně'
   stats:
   - '&8⇨ &e⚡ &7100 J Zásobník'
   type:
@@ -126,7 +126,7 @@ ELECTRIC_FIRE_STAFF:
 ELECTRIC_FIRE_STAFF_II:
   description:
   - '&7Oheň, oheň, oheň!'
-  name: '&4Elektrická hůl ohně &7- &eII'
+  name: 'Elektrická hůl ohně II'
   stats:
   - '&8⇨ &e⚡ &7200 J Zásobník'
   type:
@@ -134,7 +134,7 @@ ELECTRIC_FIRE_STAFF_II:
 ELECTRIC_GOLD_REFINERY:
   description:
   - '&7Rafinuje zlatý prach na zlaté ingoty.'
-  name: '&bElektrická rafinerie zlata'
+  name: 'Elektrická rafinerie zlata'
   stats:
   - '&8⇨ &e⚡ &736 J/s'
   type:
@@ -142,13 +142,13 @@ ELECTRIC_GOLD_REFINERY:
 ELECTRIC_WIND_STAFF:
   description:
   - '&7Sveze se na větru.'
-  name: '&bElektrická hůl větru'
+  name: 'Elektrická hůl větru'
   stats:
   - '&8⇨ &e⚡ &7100 J Zásobník'
   type:
   - '&7&oNástroj'
 ELUCIDATOR:
-  name: '&bElucidator'
+  name: 'Elucidator'
   stats:
   - '&7Poškození III'
   - '&7Krádež života II'
@@ -157,11 +157,11 @@ ELUCIDATOR:
   type:
   - '&7&oZbraň'
 EQUANIMOUS_GEM:
-  name: '&aVyrovnaný drahokam'
+  name: 'Vyrovnaný drahokam'
   type:
   - '&7&oSurovina'
 FIERY_LEGGINGS:
-  name: '&cOhnivé nohavice'
+  name: 'Ohnivé nohavice'
   stats:
   - '&7Ohnivá aura II'
   type:
@@ -169,11 +169,11 @@ FIERY_LEGGINGS:
 FIERY_LEGGINGS_FRAME:
   description:
   - '&7Výrobní materiál'
-  name: '&fRám ohnivých nohavic'
+  name: 'Rám ohnivých nohavic'
   type:
   - '&7&oSurovina'
 FILL_WAND:
-  name: '&eHůlka vyplňování'
+  name: 'Hůlka vyplňování'
   stats:
   - '&8⇨ &e⚡ &71000 J Zásobník'
   type:
@@ -187,39 +187,39 @@ FORCEFIELD_DOME:
   - '&7Když je napájená, vytváří ochrannou bariéru'
   - '&7o okruhu 32 bloků.'
   - '&7Po odpojení nebo rozbití se vrátí zpět'
-  name: '&4Kupole silového pole'
+  name: 'Kupole silového pole'
   stats:
   - '&8⇨ &e⚡ &76000 J/s'
   type:
   - '&7&oStroj'
 FORCEFIELD_ENGINE:
-  name: '&fMotor silového pole'
+  name: 'Motor silového pole'
   type:
   - '&7&oSurovina'
 FORCEFIELD_STABILIZER:
-  name: '&fStabilizátor silového pole'
+  name: 'Stabilizátor silového pole'
   type:
   - '&7&oSurovina'
 GHOST_BLOCK_%MATERIAL%:
   description:
   - '&7Nehmotný blok.'
-  name: '&fBlok duch: &6%material%'
+  name: 'Blok duch (%material%)'
   type:
   - '&7&oPomůcka'
 GHOST_BLOCK_REMOVER:
-  name: '&eOdstraňovač bloků duchů'
+  name: 'Odstraňovač bloků duchů'
   type:
   - '&7&oNástroj'
   usage:
   - '&7Pravým klikem odstraníš blok ducha.'
 HEADLESS_HORSEMAN_SPAWN_EGG:
-  name: '&cVejce pro vyvolání bezhlavého jezdce'
+  name: 'Vejce pro vyvolání bezhlavého jezdce'
   type:
   - '&7&oRůzné'
 HEALING_BOW:
   description:
   - '&8Konečně podpůrná zbraň.'
-  name: '&4Léčivý luk'
+  name: 'Léčivý luk'
   stats:
   - '&cLéčení II'
   type:
@@ -227,29 +227,29 @@ HEALING_BOW:
 HELMET_FRAME:
   description:
   - '&7Výrobní materiál'
-  name: '&fRám vodní helmy'
+  name: 'Rám vodní helmy'
   type:
   - '&7&oSurovina'
 HUMAN_SKULL:
-  name: '&cLidská lebka'
+  name: 'Lidská lebka'
   type:
   - '&7&oSurovina'
 IMPROVEMENT_CORE:
   description:
   - '&7Spoj ho s nástrojem ve Vylepšovací kovárně a nástroj vylepšíš.'
-  name: '&aVylepšovací jádro'
+  name: 'Vylepšovací jádro'
   type:
   - '&7&oSurovina'
 IMPROVEMENT_FORGE:
   description:
   - '&7Slouží k vylepšování nástrojů, zbraní a brnění ze Slimefun.'
-  name: '&bVylepšovací kovárna'
+  name: 'Vylepšovací kovárna'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oStroj'
 LIGHT_BOOTS:
-  name: '&eLehké boty'
+  name: 'Lehké boty'
   stats:
   - '&7Skok I'
   - '&7Rychlost I'
@@ -259,67 +259,67 @@ LIGHT_BOOTS:
 LIGHT_BOOTS_FRAME:
   description:
   - '&7Výrobní materiál'
-  name: '&fRám lehkých bot'
+  name: 'Rám lehkých bot'
   type:
   - '&7&oSurovina'
 MAGIC_LUMP_4:
-  name: '&6Magická hrouda &7- &eIV'
+  name: 'Magická hrouda IV'
   stats:
   - '&c&oÚroveň: IV'
   type:
   - '&7&oSurovina'
 MAGIC_LUMP_5:
-  name: '&6Magická hrouda &7- &eV'
+  name: 'Magická hrouda V'
   stats:
   - '&c&oÚroveň: V'
   type:
   - '&7&oSurovina'
 MAGMA_ESSENCE:
-  name: '&cMagmatická esence'
+  name: 'Magmatická esence'
   type:
   - '&7&oSurovina'
 NUCLEAR_SALT:
-  name: '&aJaderná sůl'
+  name: 'Jaderná sůl'
   stats:
   - '&a☢&7 Úroveň radiace: &cVELMI VYSOKÁ'
   type:
   - '&7&oSurovina'
 PARROT_FEATHER:
-  name: '&aPapouščí pero'
+  name: 'Papouščí pero'
   type:
   - '&7&oSurovina'
 PIXIE_DUST:
-  name: '&eVílí prach'
+  name: 'Vílí prach'
   stats:
   - '&7Síla IV'
   type:
   - '&7&oJídlo'
 PIXIE_QUEEN_HEART:
-  name: '&4Srdce královny víl'
+  name: 'Srdce královny víl'
   type:
   - '&7&oSurovina'
 PIXIE_QUEEN_SPAWN_EGG:
-  name: '&aVejce pro vyvolání královny víl'
+  name: 'Vejce pro vyvolání královny víl'
   type:
   - '&7&oRůzné'
 POLAR_FOX_HIDE:
-  name: '&fKůže polární lišky'
+  name: 'Kůže polární lišky'
   type:
   - '&7&oSurovina'
 POSEIDONS_BLESSING:
-  name: '&bPoseidonovo požehnání'
+  name: 'Poseidonovo požehnání'
   type:
   - '&7&oSurovina'
 POSEIDONS_FISHING_ROD:
   description:
   - '&7Dokáže ulovit zvláštní předměty.'
-  name: '&bPoseidonův rybářský prut'
+  name: 'Poseidonův rybářský prut'
   stats:
   - '&7Poseidonovo požehnání'
   type:
   - '&7&oNástroj'
 POSITION_SELECTOR:
-  name: '&eVolič pozice'
+  name: 'Volič pozice'
   stats:
   - '&8⇨ &e⚡ &7200 J Zásobník'
   type:
@@ -330,27 +330,27 @@ POSITION_SELECTOR:
 POTION_MIXER:
   description:
   - '&7Slouží k míchání lektvarů.'
-  name: '&bMíchačka lektvarů'
+  name: 'Míchačka lektvarů'
   stats:
   - '&8⇨ &e⚡ &728 J/s'
   type:
   - '&7&oStroj'
 PURE_BONE_DUST:
-  name: '&bČistý kostní prach'
+  name: 'Čistý kostní prach'
   type:
   - '&7&oSurovina'
 PURIFIED_BONE:
-  name: '&bOčištěná kost'
+  name: 'Očištěná kost'
   type:
   - '&7&oSurovina'
 REINFORCED_STRING:
-  name: '&bZesílená tětiva'
+  name: 'Zesílená tětiva'
   type:
   - '&7&oSurovina'
 REMOTE_CONTROLLER:
   description:
   - '&7Umožňuje ovládat Kupoli silového pole na dálku.'
-  name: '&cDálkový ovladač'
+  name: 'Dálkový ovladač'
   stats:
   - '&8⇨ &e⚡ &71000 J Zásobník'
   type:
@@ -358,7 +358,7 @@ REMOTE_CONTROLLER:
   usage:
   - '&7Propojíš ho pomocí Shift + pravý klik.'
 RESISTANT_CHESTPLATE:
-  name: '&aOdolný kyrys'
+  name: 'Odolný kyrys'
   stats:
   - '&7Odolnost I'
   - '&7Regenerace I'
@@ -367,41 +367,41 @@ RESISTANT_CHESTPLATE:
 RESISTANT_CHESTPLATE_FRAME:
   description:
   - '&7Výrobní materiál'
-  name: '&fRám odolného kyrysu'
+  name: 'Rám odolného kyrysu'
   type:
   - '&7&oSurovina'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICKS:
   description:
   - '&7Používá se jako část Obětního oltáře.'
-  name: '&fObětní černokamenné cihly'
+  name: 'Obětní černokamenné cihly'
   type:
   - '&7&oStroj'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_STAIRS:
   description:
   - '&7Používá se jako část Obětního oltáře.'
-  name: '&fObětní schody z černokamenných cihel'
+  name: 'Obětní schody z černokamenných cihel'
   type:
   - '&7&oStroj'
 SACRIFICIAL_ALTAR_BLACKSTONE_BRICK_WALL:
   description:
   - '&7Používá se jako část Obětního oltáře.'
-  name: '&fObětní zeď z černokamenných cihel'
+  name: 'Obětní zeď z černokamenných cihel'
   type:
   - '&7&oStroj'
 SACRIFICIAL_ALTAR_BLACKSTONE_PRESSURE_PLATE:
   description:
   - '&7Používá se jako část Obětního oltáře.'
-  name: '&fObětní rohož'
+  name: 'Obětní rohož'
   type:
   - '&7&oStroj'
 SACRIFICIAL_ALTAR_SOUL_TORCH:
   description:
   - '&7Používá se jako část Obětního oltáře.'
-  name: '&fObětní pochodeň duší'
+  name: 'Obětní pochodeň duší'
   type:
   - '&7&oStroj'
 SPONGE_WAND:
-  name: '&eHoubová hůlka'
+  name: 'Houbová hůlka'
   stats:
   - '&8⇨ &e⚡ &72000 J Zásobník'
   type:
@@ -412,43 +412,43 @@ SPONGE_WAND:
 STABILIZED_BLISTERING_BLOCK:
   description:
   - '&7Stabilní materiál.'
-  name: '&bStabilizovaný žhnoucí blok'
+  name: 'Stabilizovaný žhnoucí blok'
   type:
   - '&7&oSurovina'
 SWEETENED_SWEET_INGOT:
-  name: '&eOslazený sladký ingot'
+  name: 'Oslazený sladký ingot'
   type:
   - '&7&oSurovina'
 SWEET_INGOT:
-  name: '&eSladký ingot'
+  name: 'Sladký ingot'
   type:
   - '&7&oSurovina'
 TROPICAL_FISH_SCALE:
-  name: '&bŠupina tropické ryby'
+  name: 'Šupina tropické ryby'
   type:
   - '&7&oSurovina'
 UNBREAKABLE_RUNE:
-  name: '&7Starodávná runa &8&l[&2&lNezničitelná&8&l]'
+  name: 'Starodávná runa (Nezničitelná)'
   type:
   - '&7&oRůzné'
   usage:
   - '&eHoď tuto runu na odhozený předmět a'
   - '&euděláš ho &2nezničitelným'
 UNHOLY_WITHER_SKELETON_BONE:
-  name: '&cNesvatá kost Wither kostlivce'
+  name: 'Nesvatá kost Wither kostlivce'
   type:
   - '&7&oSurovina'
 VILE_PUMPKIN:
-  name: '&cOdporná dýně'
+  name: 'Odporná dýně'
   type:
   - '&7&oSurovina'
 VILE_SEEDS:
-  name: '&cOdporná semena'
+  name: 'Odporná semena'
   stats:
   - '&7Posílení zdraví V'
   type:
   - '&7&oJídlo'
 WIRELESS_TRANSMITTER:
-  name: '&fBezdrátový vysílač'
+  name: 'Bezdrátový vysílač'
   type:
   - '&7&oSurovina'
