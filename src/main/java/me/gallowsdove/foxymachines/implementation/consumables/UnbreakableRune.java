@@ -33,6 +33,7 @@ import java.util.Set;
 import java.util.logging.Level;
 import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
 import me.gallowsdove.foxymachines.utils.MaterialCompat;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.EntityCompat;
 
 public class UnbreakableRune extends SimpleSlimefunItem<ItemDropHandler> {
 
@@ -89,7 +90,7 @@ public class UnbreakableRune extends SimpleSlimefunItem<ItemDropHandler> {
         }
 
         Location l = rune.getLocation();
-        Collection<Entity> entities = l.getWorld().getNearbyEntities(l, RANGE, RANGE, RANGE, entity -> findCompatibleItem(p, entity));
+        Collection<Entity> entities = EntityCompat.getNearbyEntities(l.getWorld(), l, RANGE, RANGE, RANGE, entity -> findCompatibleItem(p, entity));
         Optional<Entity> optional = entities.stream().findFirst();
 
         if (optional.isPresent()) {
