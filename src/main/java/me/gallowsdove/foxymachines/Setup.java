@@ -394,7 +394,7 @@ final class ItemSetup {
 
         if (FoxyMachines.getInstance().getConfig().getBoolean("ghost-blocks")) {
             for (Material material : Material.values()) {
-                if (material.isBlock() && material.isSolid() && material.isOccluding() && !GhostBlock.EXCLUDED.contains(material) && !GhostBlock.isLegacyLitState(material)) {
+                if (material.isBlock() && material.isSolid() && material.isOccluding() && !GhostBlock.EXCLUDED.contains(material) && GhostBlock.hasItemForm(material)) {
                     SlimefunItemStack stack = new SlimefunItemStack(
                             "GHOST_BLOCK_" + material.name().toUpperCase(),
                             material,

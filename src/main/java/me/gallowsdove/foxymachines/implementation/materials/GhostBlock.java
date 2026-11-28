@@ -39,14 +39,11 @@ public class GhostBlock extends SlimefunItem {
             MaterialCompat.safe(XMaterial.STRUCTURE_BLOCK), MaterialCompat.safe(XMaterial.REPEATING_COMMAND_BLOCK), MaterialCompat.safe(XMaterial.CHAIN_COMMAND_BLOCK), MaterialCompat.safe(XMaterial.JIGSAW))));
 
     /**
-     * @implNote Before 1.13 a lit block is its own material with no item form, so its ghost block could not be
-     *           crafted and would share its name with the idle block's.
+     * Whether a ghost block can be made of {@code material}: before 1.13 some blocks (lit furnaces and lamps, double
+     * slabs) have no item form, so their ghost block could not be crafted and reached every client as an empty slot.
      */
-    private static final Set<String> LEGACY_LIT_STATES = Collections.unmodifiableSet(new HashSet<>(Arrays.asList(
-            "BURNING_FURNACE", "GLOWING_REDSTONE_ORE", "REDSTONE_LAMP_ON")));
-
-    public static boolean isLegacyLitState(@Nonnull Material material) {
-        return LEGACY_LIT_STATES.contains(material.name());
+    public static boolean hasItemForm(@Nonnull Material material) {
+        return io.github.thebusybiscuit.slimefun5.utils.compatibility.MaterialCompat.isItem(material);
     }
 
     public static final Set<UUID> BLOCK_CACHE = new HashSet<>();
