@@ -1,11 +1,11 @@
 package me.gallowsdove.foxymachines.implementation.consumables;
 
-import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun5.api.items.groups.SubItemGroup;
 import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.core.handlers.ItemUseHandler;
 import io.github.thebusybiscuit.slimefun5.implementation.items.SimpleSlimefunItem;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import me.gallowsdove.foxymachines.Items;
 import me.gallowsdove.foxymachines.utils.CompatUtils;
 import org.bukkit.entity.Player;
