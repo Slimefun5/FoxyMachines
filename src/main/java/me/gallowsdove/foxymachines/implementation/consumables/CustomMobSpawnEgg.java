@@ -1,5 +1,6 @@
 package me.gallowsdove.foxymachines.implementation.consumables;
 
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun5.api.items.groups.SubItemGroup;
 import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
@@ -38,9 +39,8 @@ public class CustomMobSpawnEgg extends SimpleSlimefunItem<ItemUseHandler> {
                 return;
             }
 
-            ItemStack item = event.getItem();
             if (player.getGameMode() != GameMode.CREATIVE) {
-                item.setAmount(item.getAmount() - 1);
+                InventoryCompat.consumeHeldItem(player, event.getHand(), 1, false);
             }
 
             CustomMob mob = CustomMob.getById(this.id);

@@ -1,5 +1,6 @@
 package me.gallowsdove.foxymachines.implementation.consumables;
 
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun5.api.items.groups.SubItemGroup;
 import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
@@ -38,9 +39,7 @@ public class SimpleConsumable extends SimpleSlimefunItem<ItemUseHandler> {
             e.cancel();
             Player p = e.getPlayer();
 
-            ItemStack item = e.getInteractEvent().getItem();
-
-            item.setAmount(item.getAmount() - 1);
+            InventoryCompat.consumeHeldItem(p, e.getHand(), 1, false);
 
             double health = p.getHealth();
             p.addPotionEffects(Arrays.asList(effects));
