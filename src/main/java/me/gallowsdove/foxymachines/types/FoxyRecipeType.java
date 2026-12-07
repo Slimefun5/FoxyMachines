@@ -24,8 +24,8 @@ public class FoxyRecipeType {
             CustomItemStack.create(MaterialCompat.safe(XMaterial.POLISHED_BLACKSTONE_BRICKS), "&cSacrificial Altar", "", "&e&oSacrifice the mob in the Sacrificial Altar",
                     "&e&oUse &c/foxy altar &e&oto view the multiblock."));
     public static RecipeType FISHING = new RecipeType(new NamespacedKey(FoxyMachines.getInstance(), "fishing"),
-            CustomItemStack.create(MaterialCompat.safe(XMaterial.FISHING_ROD), "&bFishing", "", "&e&oGet this as a fishing loot."));
-    public static RecipeType QUEST = new RecipeType(new NamespacedKey(FoxyMachines.getInstance(), "quest"), QUEST_ITEM);
+            CustomItemStack.create(MaterialCompat.safe(XMaterial.FISHING_ROD), "&bFishing", "", "&e&oGet this as a fishing loot.")).markObtainedInWorld();
+    public static RecipeType QUEST = new RecipeType(new NamespacedKey(FoxyMachines.getInstance(), "quest"), QUEST_ITEM).markObtainedInWorld();
     public static RecipeType CUSTOM_MOB_DROP = new RecipeType(new NamespacedKey(FoxyMachines.getInstance(), "mob_drop"),
-            CustomItemStack.create(MaterialCompat.safe(XMaterial.DIAMOND_SWORD), "&aUnique Mob Drop", "", "&e&oObtained by killing the specified mob."));
+            CustomItemStack.create(MaterialCompat.safe(XMaterial.DIAMOND_SWORD), "&aUnique Mob Drop", "", "&e&oObtained by killing the specified mob.")).markObtainedInWorld();
 }
