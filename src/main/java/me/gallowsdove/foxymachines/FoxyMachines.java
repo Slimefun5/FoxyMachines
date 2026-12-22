@@ -38,6 +38,11 @@ public class FoxyMachines extends AbstractAddon {
     @Override
     @SneakyThrows
     public void enable() {
+        if (!RequiredSlimefun.isPresent()) {
+            RequiredSlimefun.disable(this);
+            return;
+        }
+
         instance = this;
 
         Events.registerListener(new ChunkLoadListener());
@@ -90,6 +95,10 @@ public class FoxyMachines extends AbstractAddon {
     @SneakyThrows
     @Override
     public void disable() {
+        if (folderPath == null) {
+            return;
+        }
+
         BerryBushTrimmer.saveTrimmedBlocks();
         ForcefieldDome.saveDomeLocations();
         if (getConfig().getBoolean("custom-mobs") && CompatUtils.customMobsSupported()) {
